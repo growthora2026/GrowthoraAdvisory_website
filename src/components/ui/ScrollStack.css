@@ -1,0 +1,80 @@
+/* ── Sticky section - extra scroll height drives the animation ──────────── */
+.scroll-stack-section {
+  position: relative;
+  /* (n-1) transitions × 0.7vh each + 1 viewport to display first card + 0.4 buffer */
+  height: calc((var(--card-count, 1) * 0.7 + 0.8) * 100vh);
+}
+
+/* ── Sticky viewport - offset clears the floating nav (20px offset + 72px pill) ── */
+.scroll-stack-sticky {
+  position: sticky;
+  top: 5.75rem;
+  height: calc(100vh - 5.75rem);
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+}
+
+/* ── Each card: absolutely layered, full sticky height ───────────────────── */
+.scroll-stack-item {
+  position: absolute;
+  inset: 1rem 1.25rem;
+  /* overflow: clip prevents the card from becoming a scroll container,
+     so wheel events always pass through to the page. */
+  overflow: clip;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  -webkit-font-smoothing: antialiased;
+  transform-origin: center center;
+  border-radius: 40px;
+  /* No box-shadow here - the <article> inside already carries its own shadow */
+}
+
+/* Inner article fills the card - remove extra top/bottom padding */
+.scroll-stack-item > article {
+  min-height: 100%;
+}
+
+/* Compact vertical rhythm inside scroll cards */
+.scroll-stack-item .scroll-card-inner {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* ── Scroll progress track - thin line on right edge ────────────────────── */
+.scroll-stack-track {
+  position: absolute;
+  right: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 120px;
+  border-radius: 2px;
+  background: oklch(0.85 0.008 315);
+  z-index: 200;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.scroll-stack-fill {
+  position: absolute;
+  inset: 0 0 auto 0;
+  background: oklch(0.65 0.16 52);
+  border-radius: 2px;
+  height: 0%;
+  transition: height 0.1s linear;
+}
+
+/* ── Responsive ──────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .scroll-stack-item {
+    inset: 0.5rem;
+    border-radius: 24px;
+  }
+
+  .scroll-stack-track {
+    right: 0.75rem;
+    height: 80px;
+  }
+}

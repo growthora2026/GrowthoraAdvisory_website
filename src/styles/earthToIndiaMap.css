@@ -1,0 +1,559 @@
+/* ==========================================================================
+   GROWTHORA 3D EARTH-TO-INDIA SUCCESS MAP ANIMATION
+   Cinematic WebGL & 3D Vector transformation from Earth Globe to India Network
+   ========================================================================== */
+
+.e2i-root {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 620 / 680;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 20px;
+  user-select: none;
+  -webkit-user-select: none;
+  background: radial-gradient(circle at center, rgba(255, 240, 229, 0.45) 0%, rgba(255, 249, 245, 0) 70%);
+}
+
+/* 1. 3D WebGL Canvas (Earth Globe) */
+.e2i-webgl-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 2;
+  cursor: grab;
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.e2i-webgl-canvas:active {
+  cursor: grabbing;
+}
+
+.e2i-webgl-canvas.is-active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1);
+}
+
+.e2i-webgl-canvas.is-faded {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(1.18);
+}
+
+/* 2. Pulsing India Boundary Glow Overlay on Globe (Stage 02) */
+.e2i-india-globe-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: e2iFadePulse 1.5s infinite alternate ease-in-out;
+}
+
+.e2i-glow-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.8px solid #FF6B00;
+  box-shadow: 0 0 24px rgba(255, 107, 0, 0.65), inset 0 0 16px rgba(255, 107, 0, 0.35);
+}
+
+.e2i-glow-ring.ring-1 {
+  width: 90px;
+  height: 90px;
+  animation: e2iRippleSpread 1.8s infinite ease-out;
+}
+
+.e2i-glow-ring.ring-2 {
+  width: 120px;
+  height: 120px;
+  border-style: dashed;
+  opacity: 0.7;
+  animation: e2iRippleSpread 2.2s infinite ease-out 0.4s;
+}
+
+.e2i-glow-label {
+  position: absolute;
+  bottom: -22px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FF6B00;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 3px 8px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(255, 107, 0, 0.25);
+  border: 1px solid rgba(255, 107, 0, 0.35);
+}
+
+@keyframes e2iRippleSpread {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes e2iFadePulse {
+  0% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* 3. 3D Extruded Branded India Map Container (Stages 03, 04, 05) */
+.e2i-india-map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 4;
+  filter: drop-shadow(0 14px 32px rgba(53, 16, 68, 0.07));
+  transform-origin: center center;
+}
+
+.e2i-india-map-container.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.5s ease-out;
+}
+
+.e2i-india-map-container.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.e2i-india-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.e2i-ambient-shadow {
+  filter: blur(10px);
+}
+
+/* 4. Animated Progressive Connection Line */
+.e2i-network-path {
+  transition: stroke-dashoffset 0.8s ease-out, opacity 0.4s ease;
+  animation: e2iDashShift 20s linear infinite;
+}
+
+@keyframes e2iDashShift {
+  from {
+    stroke-dashoffset: 200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* 5. City Hub Pin Markers */
+.e2i-hub-pin-group {
+  outline: none;
+  cursor: pointer;
+  transition: opacity 0.35s ease;
+}
+
+.e2i-hub-pin-group.is-hidden-pin {
+  opacity: 0;
+  transform: scale(0.3);
+  pointer-events: none;
+}
+
+.e2i-hub-pin-group.is-revealed {
+  opacity: 1;
+  animation: e2iPinDrop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes e2iPinDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-24px) scale(0.4);
+  }
+  70% {
+    transform: translateY(2px) scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.e2i-pin-marker {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.e2i-hub-pin-group:hover .e2i-pin-marker,
+.e2i-hub-pin-group.is-selected .e2i-pin-marker {
+  transform: scale(1.18) translateY(-3px);
+}
+
+/* Ground Ripple Waves */
+.e2i-ripple.outer {
+  fill: none;
+  stroke: #FF6B00;
+  stroke-width: 1.5;
+  opacity: 0.35;
+  stroke-dasharray: 4 4;
+  transform-origin: center;
+  animation: e2iGroundWave 3s infinite ease-out;
+}
+
+.e2i-ripple.inner {
+  fill: rgba(255, 107, 0, 0.12);
+  stroke: #FF6B00;
+  stroke-width: 1.5;
+  opacity: 0.7;
+}
+
+.e2i-ripple.outer.active {
+  stroke: #FF6B00;
+  stroke-width: 2.2;
+  opacity: 0.75;
+  animation: e2iGroundWave 2s infinite ease-out;
+}
+
+.e2i-ripple.inner.active {
+  fill: rgba(255, 107, 0, 0.28);
+  stroke: #FF6B00;
+  stroke-width: 2;
+}
+
+@keyframes e2iGroundWave {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+/* Pill Label Tag */
+.e2i-pill-tag {
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+
+.e2i-hub-pin-group:hover .e2i-pill-tag {
+  transform: translateY(-3px);
+}
+
+.e2i-pill-tag.selected rect {
+  fill: #FF6B00;
+  stroke: #FFFFFF;
+  stroke-width: 1.6;
+}
+
+/* ==========================================================================
+   STAGE 06: CIRCULAR LOCATION CLOSE-UP VIGNETTE (Matching Reference Panel 06)
+   ========================================================================== */
+
+.e2i-closeup-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  background: rgba(255, 248, 243, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: e2iFadeIn 0.35s ease-out;
+}
+
+@keyframes e2iFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.e2i-closeup-card {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.e2i-closeup-back-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #FFD3B8;
+  color: #351044;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(53, 16, 68, 0.06);
+  transition: all 0.2s ease;
+}
+
+.e2i-closeup-back-btn:hover {
+  background: #FF6B00;
+  color: #FFFFFF;
+  border-color: #FF6B00;
+  transform: translateX(-2px);
+}
+
+/* The Iconic Circular Portal from Reference Stage 06 */
+.e2i-circular-portal {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 3.5px solid #FF6B00;
+  box-shadow: 0 0 0 6px rgba(255, 107, 0, 0.18), 0 16px 40px rgba(53, 16, 68, 0.16);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #351044;
+}
+
+.e2i-portal-pin-badge {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #FF6B00;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 3;
+}
+
+.e2i-portal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.e2i-circular-portal:hover .e2i-portal-img {
+  transform: scale(1.08);
+}
+
+.e2i-portal-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(53, 16, 68, 0.1) 0%, rgba(53, 16, 68, 0.3) 45%, rgba(53, 16, 68, 0.88) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.e2i-portal-caption {
+  position: absolute;
+  bottom: 18px;
+  left: 12px;
+  right: 12px;
+  text-align: center;
+  z-index: 2;
+  color: #FFFFFF;
+}
+
+.e2i-portal-city {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.e2i-portal-sub {
+  display: block;
+  font-size: 10px;
+  color: #FFD3B8;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.e2i-closeup-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.e2i-closeup-meta-row {
+  display: flex;
+  gap: 8px;
+}
+
+.e2i-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #FFFFFF;
+  border: 1px solid #FFE0D0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #351044;
+}
+
+.e2i-meta-pill svg {
+  color: #FF6B00;
+}
+
+.e2i-closeup-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: #FF6B00;
+  color: #FFFFFF;
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(255, 107, 0, 0.35);
+  transition: all 0.2s ease;
+}
+
+.e2i-closeup-explore-btn:hover {
+  background: #E65100;
+  transform: translateY(-1.5px);
+  box-shadow: 0 6px 18px rgba(255, 107, 0, 0.45);
+}
+
+/* ==========================================================================
+   FLOATING CONTROLS (Replay 3D Intro & City Zoom)
+   ========================================================================== */
+
+.e2i-controls-bar {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.e2i-btn-ctrl {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 107, 0, 0.3);
+  color: #75665B;
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(53, 16, 68, 0.08);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: all 0.2s ease;
+}
+
+.e2i-btn-ctrl:hover {
+  background: #FF6B00;
+  color: #FFFFFF;
+  border-color: #FF6B00;
+  transform: translateY(-1px);
+}
+
+.e2i-btn-ctrl svg {
+  color: #FF6B00;
+  transition: color 0.2s ease;
+}
+
+.e2i-btn-ctrl:hover svg {
+  color: #FFFFFF;
+}
+
+.e2i-btn-highlight {
+  background: #FFF0E5;
+  border-color: #FF6B00;
+  color: #FF6B00;
+}
+
+/* ==========================================================================
+   RESPONSIVE TUNING
+   ========================================================================== */
+
+@media (max-width: 980px) {
+  .e2i-root {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .e2i-root {
+    max-width: 360px;
+    aspect-ratio: 1 / 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .e2i-root {
+    max-width: 320px;
+  }
+  .e2i-circular-portal {
+    width: 200px;
+    height: 200px;
+  }
+  .e2i-portal-city {
+    font-size: 13px;
+  }
+  .e2i-controls-bar {
+    bottom: 4px;
+    left: 4px;
+    right: 4px;
+  }
+  .e2i-btn-ctrl {
+    font-size: 9.5px;
+    padding: 3px 8px;
+  }
+}

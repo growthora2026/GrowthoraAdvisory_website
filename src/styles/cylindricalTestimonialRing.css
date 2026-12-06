@@ -1,0 +1,404 @@
+/* ==========================================================================
+   GROWTHORA 3D CYLINDRICAL TESTIMONIAL RING
+   Premium 360-degree cylindrical card carousel with authentic spatial depth
+   Hold 3s -> Smooth 900ms Cinematic Slide -> Hold 3s -> Repeat
+   ========================================================================== */
+
+.ctr-root {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  -webkit-user-select: none;
+  outline: none;
+  box-sizing: border-box;
+  margin-top: 14px;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+/* Accessible Keyboard-Only Skip/Pause Button (visible on focus-visible only) */
+.ctr-sr-btn {
+  position: absolute;
+  top: -12px;
+  right: 8px;
+  opacity: 0;
+  pointer-events: none;
+  background: #FF6B00;
+  color: #FFFFFF;
+  border: 1.5px solid #FFFFFF;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  z-index: 100;
+  box-shadow: 0 4px 14px rgba(255, 107, 0, 0.4);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.ctr-sr-btn:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  outline: 2px solid #302219;
+  outline-offset: 2px;
+}
+
+/* 3D Cylindrical Stage */
+.ctr-stage {
+  position: relative;
+  width: 100%;
+  height: 295px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1100px;
+  perspective-origin: center 46%;
+  transform-style: preserve-3d;
+  cursor: default;
+  touch-action: pan-y;
+  overflow: visible;
+}
+
+/* Subtle glowing elliptical floor shadow beneath the ring */
+.ctr-floor-shadow {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 82%;
+  height: 52px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 107, 0, 0.18) 0%,
+    rgba(255, 226, 204, 0.28) 45%,
+    rgba(255, 247, 240, 0) 75%
+  );
+  filter: blur(10px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Cylinder Canvas holding cards */
+.ctr-cylinder {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform-style: preserve-3d;
+  z-index: 5;
+}
+
+/* Individual 3D Card Container */
+.ctr-card-3d {
+  position: absolute;
+  top: 15px;
+  width: 142px;
+  height: 236px;
+  transform-style: preserve-3d;
+  will-change: transform, opacity, filter;
+  transition: box-shadow 0.35s ease, border-color 0.35s ease;
+  box-sizing: border-box;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Card Inner Surface */
+.ctr-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  border: 1.5px solid #FFD3B5;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 10px 24px -6px rgba(232, 93, 22, 0.12);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Front Active Card */
+.ctr-card-3d.is-active-client .ctr-card-inner {
+  border-color: #FF6B00;
+  box-shadow: 0 14px 32px -6px rgba(255, 107, 0, 0.28), 0 0 0 1.5px #FF6B00;
+}
+
+/* Hover State - Slight step forward, subtle tilt, clear orange border highlight & glow */
+.ctr-card-3d:hover .ctr-card-inner,
+.ctr-card-3d.is-hovered .ctr-card-inner {
+  border-color: #FF6B00;
+  box-shadow: 0 18px 44px -6px rgba(255, 107, 0, 0.44), 0 0 0 2px #FF6B00;
+}
+
+/* Card Header */
+.ctr-card-head {
+  padding: 8px 10px 4px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: linear-gradient(180deg, #FFF7F0 0%, #FFFFFF 100%);
+  border-bottom: 1px solid rgba(255, 211, 181, 0.4);
+}
+
+.ctr-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ctr-brand-logo-icon {
+  display: flex;
+  align-items: center;
+  color: #FF6B00;
+}
+
+.ctr-brand-text {
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #FF6B00;
+}
+
+.ctr-card-badge-title {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #302219;
+  letter-spacing: -0.01em;
+}
+
+/* Card Quote Box */
+.ctr-card-quote-box {
+  padding: 6px 10px 4px;
+  flex: 1;
+  position: relative;
+  min-height: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.ctr-quote-mark {
+  color: #FF6B00;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.ctr-quote-text {
+  margin: 0;
+  font-size: 9.5px;
+  line-height: 1.35;
+  color: #75665B;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Center Play Trigger */
+.ctr-play-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: -14px auto 0;
+  z-index: 5;
+}
+
+.ctr-card-play-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #FFFFFF;
+  background: #FF6B00;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(255, 107, 0, 0.4);
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+  padding: 0;
+}
+
+.ctr-card-play-btn svg {
+  margin-left: 1.5px;
+}
+
+.ctr-card-3d:hover .ctr-card-play-btn,
+.ctr-card-3d.is-hovered .ctr-card-play-btn {
+  transform: scale(1.15);
+  background: #E85D00;
+  box-shadow: 0 6px 16px rgba(255, 107, 0, 0.55);
+}
+
+/* Bottom Portrait Box */
+.ctr-card-portrait-box {
+  position: relative;
+  width: 100%;
+  height: 108px;
+  overflow: hidden;
+  background-color: #241A15;
+  border-radius: 0 0 14px 14px;
+}
+
+.ctr-card-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.ctr-card-3d:hover .ctr-card-photo {
+  transform: scale(1.06);
+}
+
+/* Inline Video Preview (played on hover directly inside card) */
+.ctr-card-inline-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  z-index: 1;
+  pointer-events: none;
+  background-color: #241A15;
+  border-radius: 0 0 14px 14px;
+}
+
+.ctr-card-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(24, 15, 10, 0.08) 0%,
+    rgba(24, 15, 10, 0.42) 50%,
+    rgba(24, 15, 10, 0.90) 100%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Meta: Name and Tag */
+.ctr-card-meta {
+  position: absolute;
+  bottom: 6px;
+  left: 8px;
+  right: 8px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+}
+
+.ctr-card-name {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ctr-card-tag {
+  font-size: 8.5px;
+  color: #FFE2CC;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 1px;
+}
+
+/* Hide any old visible controls */
+.ctr-accessibility-bar {
+  display: none !important;
+}
+
+/* ==========================================================================
+   RESPONSIVE TUNING
+   ========================================================================== */
+
+@media (max-width: 1280px) {
+  .ctr-stage {
+    height: 285px;
+  }
+  .ctr-card-3d {
+    width: 134px;
+    height: 226px;
+  }
+  .ctr-card-portrait-box {
+    height: 100px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .ctr-stage {
+    height: 275px;
+  }
+  .ctr-card-3d {
+    width: 126px;
+    height: 215px;
+  }
+  .ctr-card-portrait-box {
+    height: 94px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ctr-stage {
+    height: 260px;
+  }
+  .ctr-card-3d {
+    width: 118px;
+    height: 202px;
+  }
+  .ctr-card-portrait-box {
+    height: 88px;
+  }
+  .ctr-card-name {
+    font-size: 10.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ctr-stage {
+    height: 235px;
+  }
+  .ctr-card-3d {
+    width: 106px;
+    height: 182px;
+  }
+  .ctr-card-head {
+    padding: 6px 8px 3px 8px;
+  }
+  .ctr-card-quote-box {
+    padding: 4px 8px 2px;
+  }
+  .ctr-quote-text {
+    -webkit-line-clamp: 2;
+    font-size: 8.5px;
+  }
+  .ctr-card-portrait-box {
+    height: 78px;
+  }
+  .ctr-play-wrapper {
+    margin: -11px auto 0;
+  }
+  .ctr-card-play-btn {
+    width: 22px;
+    height: 22px;
+  }
+}

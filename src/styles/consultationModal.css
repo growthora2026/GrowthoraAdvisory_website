@@ -1,0 +1,1201 @@
+/* =============================================================
+   GROWTHORA ADVISORY — PREMIUM 4-STEP CONSULTATION WIZARD MODAL
+   Designed to match exact corporate luxury advisory reference UI
+============================================================= */
+
+.growthora-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(11, 15, 25, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow: hidden;
+  animation: modalOverlayFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes modalOverlayFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.growthora-modal-container {
+  position: relative;
+  width: 100%;
+  max-width: 1040px;
+  height: 640px;
+  max-height: calc(100vh - 24px);
+  background: #FFFFFF;
+  border-radius: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 30px 90px -15px rgba(0, 0, 0, 0.45), 0 0 50px rgba(107, 59, 167, 0.08);
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  overflow: hidden;
+  margin: auto;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  animation: modalBoxPop 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes modalBoxPop {
+  from { opacity: 0; transform: scale(0.96) translateY(10px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* -------------------------------------------------------------
+   LEFT BRANDING & VISUAL ARTWORK PANEL (IMAGE 1 EXACT DESIGN MATCH)
+------------------------------------------------------------- */
+.growthora-modal-left.light-theme {
+  background: linear-gradient(180deg, #FBF9F4 0%, #F4ECE1 100%);
+  padding: 1.1rem 1.25rem 0rem 1.25rem;
+  color: #1A102F;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden; /* NO SCROLLBAR ON LEFT PANEL */
+  border-right: 1px solid #E5DDCF;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.modal-brand-logo-img.light-bg {
+  background: #FFFFFF;
+  border: 1px solid #E8E0D2;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  padding: 3px;
+  border-radius: 9px;
+  height: 32px;
+  width: auto;
+}
+
+.modal-brand-name.dark-text {
+  color: #1E1035;
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+}
+
+.modal-brand-tagline.dark-sub {
+  color: #71717A;
+  font-size: 0.68rem;
+  font-weight: 500;
+}
+
+.img1-hero-header {
+  margin-top: 0.2rem;
+  margin-bottom: 0.35rem;
+}
+
+.img1-main-headline {
+  font-size: 1.48rem;
+  font-weight: 800;
+  color: #1A102F;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.img1-purple-text {
+  color: #6B3BA7;
+  display: block;
+}
+
+.img1-main-subhead {
+  font-size: 0.76rem;
+  color: #52525B;
+  margin-top: 0.15rem;
+  margin-bottom: 0;
+  font-weight: 400;
+}
+
+/* Timeline + Winding Path Split Container */
+.img1-journey-split-container {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  gap: 6px;
+  align-items: center;
+  position: relative;
+  margin-top: 0.15rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Left Vertical Timeline */
+.img1-vertical-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding-left: 2px;
+}
+
+.img1-timeline-line {
+  position: absolute;
+  left: 15px;
+  top: 14px;
+  bottom: 14px;
+  width: 2px;
+  background: #CBD5E1;
+  z-index: 1;
+}
+
+.img1-timeline-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.img1-step-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.72rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.img1-step-badge.done {
+  background: #1F1138;
+  color: #FFFFFF;
+}
+
+.img1-step-badge.active-orange {
+  background: #FF7200;
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(255, 114, 0, 0.4);
+}
+
+.img1-step-badge.upcoming {
+  background: #E2E8F0;
+  color: #64748B;
+  border: 1px solid #CBD5E1;
+}
+
+.img1-step-content-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #1A102F;
+  line-height: 1.1;
+}
+
+.img1-step-content-sub {
+  font-size: 0.65rem;
+  color: #64748B;
+  font-weight: 500;
+}
+
+/* Right 3D Winding Pathway Artwork */
+.img1-winding-artwork {
+  position: relative;
+  background: linear-gradient(180deg, #F5EDE2 0%, #EAE0D2 100%);
+  border-radius: 14px;
+  padding: 8px 6px;
+  border: 1px solid #E2D5C3;
+  overflow: hidden;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.03), 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.img1-archway-header {
+  background: linear-gradient(180deg, #FDF4E3 0%, #F5C97A 60%, #D97706 100%);
+  border-radius: 40px 40px 0 0;
+  padding: 6px 4px 4px 4px;
+  text-align: center;
+  border: 1px solid #F59E0B;
+  box-shadow: 0 4px 10px rgba(217, 119, 6, 0.15);
+  position: relative;
+  z-index: 2;
+}
+
+.img1-archway-title {
+  font-size: 0.54rem;
+  font-weight: 800;
+  color: #451A03;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+/* 3D Ecosystem Visual Graphic Container */
+.img1-3d-graphic-wrapper {
+  position: relative;
+  width: 100%;
+  height: 60px;
+  margin-top: 4px;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.img1-3d-graphic-img {
+  max-width: 95%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.18));
+  transition: transform 0.3s ease;
+}
+
+.img1-winding-artwork:hover .img1-3d-graphic-img {
+  transform: scale(1.04);
+}
+
+/* Winding 3D Road Blocks Stack */
+.img1-road-blocks-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+  position: relative;
+  z-index: 2;
+}
+
+.img1-road-card {
+  background: #FFFFFF;
+  border-radius: 8px;
+  padding: 4px 6px;
+  box-shadow: 0 4px 10px rgba(26, 16, 47, 0.06);
+  border: 1px solid #EAE2D5;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: transform 0.2s ease;
+}
+
+.img1-road-card:hover {
+  transform: translateY(-1px);
+}
+
+.img1-road-card-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.img1-road-card-title {
+  font-size: 0.64rem;
+  font-weight: 800;
+  color: #1A102F;
+  line-height: 1;
+}
+
+.img1-road-card-sub {
+  font-size: 0.54rem;
+  color: #64748B;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Cursive Handwritten Tag */
+.img1-cursive-tag-container {
+  text-align: right;
+  margin-top: 0.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.img1-cursive-text {
+  font-family: 'Caveat', cursive, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1A102F;
+  position: relative;
+  display: inline-block;
+}
+
+.img1-cursive-text::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2.5px;
+  background: #FF7200;
+  border-radius: 2px;
+}
+
+/* Bottom Trust Features List */
+.img1-trust-features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 0.05rem;
+  margin-bottom: 0.35rem;
+  border-top: 1px dashed #E2D7C7;
+  padding-top: 0.45rem;
+}
+
+.img1-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.img1-trust-icon-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #FDF0ED;
+  color: #991B1B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.img1-trust-title {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #1A102F;
+  line-height: 1.1;
+}
+
+.img1-trust-sub {
+  font-size: 0.62rem;
+  color: #64748B;
+  font-weight: 500;
+}
+
+/* Dark Security Footer Bar */
+.img1-dark-bottom-bar {
+  background: #1C0F35;
+  color: #FFFFFF;
+  margin-left: -1.25rem;
+  margin-right: -1.25rem;
+  padding: 0.6rem 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 0.68rem;
+  font-weight: 600;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.img1-dark-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #F3E8FF;
+}
+
+.img1-dark-bar-divider {
+  opacity: 0.3;
+  color: #A78BFA;
+}
+
+.img1-dark-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #F3E8FF;
+}
+
+.img1-dark-bar-divider {
+  opacity: 0.3;
+  color: #A78BFA;
+}
+
+.growthora-modal-left::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  left: -120px;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(255, 114, 0, 0.22) 0%, transparent 70%);
+  filter: blur(50px);
+  pointer-events: none;
+}
+
+.growthora-modal-left::after {
+  content: '';
+  position: absolute;
+  bottom: -100px;
+  right: -100px;
+  width: 280px;
+  height: 280px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.25) 0%, transparent 70%);
+  filter: blur(50px);
+  pointer-events: none;
+}
+
+.modal-brand-header-group {
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 3;
+}
+
+.modal-brand-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.modal-brand-logo-img {
+  height: 34px;
+  width: auto;
+  border-radius: 6px;
+  background: #FFFFFF;
+  padding: 3px;
+}
+
+.modal-brand-name {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+.modal-brand-tagline {
+  font-size: 0.72rem;
+  color: #94A3B8;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.modal-left-main-content {
+  position: relative;
+  z-index: 3;
+  margin-bottom: 1.5rem;
+}
+
+.modal-left-headline {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.modal-left-subhead {
+  font-size: 0.85rem;
+  color: #94A3B8;
+  line-height: 1.45;
+  margin-bottom: 1.5rem;
+}
+
+/* Cursive Accent Typography */
+.cursive-highlight-tag {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  color: #FFB37C;
+  margin-top: 1rem;
+  display: block;
+  transform: rotate(-2deg);
+}
+
+/* Step 1: 4-Block Staircase Art */
+.staircase-visual-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 1.25rem 0;
+}
+
+.stair-block-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.stair-block-item.active {
+  background: rgba(255, 114, 0, 0.15);
+  border-color: rgba(255, 114, 0, 0.6);
+  box-shadow: 0 4px 15px rgba(255, 114, 0, 0.2);
+}
+
+.stair-num-badge {
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #FFFFFF;
+}
+
+.stair-block-item.active .stair-num-badge {
+  background: #FF7200;
+}
+
+.stair-label-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.stair-label-sub {
+  font-size: 0.72rem;
+  color: #94A3B8;
+  margin-left: auto;
+}
+
+/* Step 2: Workstation Graphic Card */
+.workstation-visual-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 1.25rem 0;
+  position: relative;
+}
+
+.notepad-art-box {
+  background: #1E2438;
+  border-radius: 10px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.notepad-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #FF7200;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.notepad-check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: #E2E8F0;
+}
+
+/* Step 3: Rocket Visual Card */
+.rocket-visual-card {
+  background: linear-gradient(180deg, rgba(139, 92, 246, 0.15) 0%, rgba(255, 114, 0, 0.15) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  margin: 1.25rem 0;
+}
+
+.rocket-icon-pulse {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FF7200 0%, #8B5CF6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  box-shadow: 0 0 25px rgba(255, 114, 0, 0.5);
+  color: #FFFFFF;
+}
+
+/* Step 4: Handshake Visual Card */
+.handshake-visual-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 1.25rem 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Left Bottom Trust Footer */
+.modal-left-trust-bar {
+  position: relative;
+  z-index: 3;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.trust-pill-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: #CBD5E1;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.trust-pill-tag svg {
+  color: #FF7200;
+}
+
+/* -------------------------------------------------------------
+   RIGHT CONTENT & FORM WIZARD PANEL
+------------------------------------------------------------- */
+.growthora-modal-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2.25rem 2.5rem;
+  overflow-y: auto;
+  position: relative;
+  background: #FFFFFF;
+}
+
+.modal-close-icon-btn {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.modal-close-icon-btn:hover {
+  background: #0F172A;
+  color: #FFFFFF;
+}
+
+/* Stepper Header Row */
+.stepper-header-wrapper {
+  margin-bottom: 1.75rem;
+}
+
+.stepper-top-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.step-indicator-text {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #FF7200;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.step-percent-text {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #64748B;
+}
+
+/* Stepper Dots Track */
+.stepper-track-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 0 10px;
+}
+
+.stepper-track-line {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  right: 20px;
+  height: 3px;
+  background: #E2E8F0;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.stepper-track-progress {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  height: 3px;
+  background: linear-gradient(90deg, #FF7200 0%, #8B5CF6 100%);
+  transform: translateY(-50%);
+  z-index: 2;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stepper-dot-item {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 3px solid #CBD5E1;
+  position: relative;
+  z-index: 3;
+  transition: all 0.3s ease;
+}
+
+.stepper-dot-item.active {
+  border-color: #FF7200;
+  background: #FF7200;
+  box-shadow: 0 0 0 4px rgba(255, 114, 0, 0.2);
+}
+
+.stepper-dot-item.completed {
+  border-color: #8B5CF6;
+  background: #8B5CF6;
+}
+
+/* Step Main Titles */
+.wizard-step-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+
+.wizard-step-subtitle {
+  font-size: 0.88rem;
+  color: #64748B;
+  margin-bottom: 1.5rem;
+}
+
+/* -------------------------------------------------------------
+   STEP 1: 3x3 GRID CARDS (Exact match to reference UI)
+------------------------------------------------------------- */
+.step1-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.step1-card-item {
+  background: #FFFFFF;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  text-align: left;
+  position: relative;
+}
+
+.step1-card-item:hover {
+  border-color: rgba(255, 114, 0, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.step1-card-item.selected {
+  border-color: #FF7200;
+  background: rgba(255, 114, 0, 0.04);
+  box-shadow: 0 0 0 3px rgba(255, 114, 0, 0.15);
+}
+
+.step1-icon-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.step1-card-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.2;
+}
+
+.step1-card-desc {
+  font-size: 0.76rem;
+  color: #64748B;
+  line-height: 1.35;
+}
+
+/* -------------------------------------------------------------
+   STEP 2: BUSINESS PROFILE SELECTORS
+------------------------------------------------------------- */
+.profile-group-container {
+  margin-bottom: 1.25rem;
+}
+
+.profile-group-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.profile-buttons-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.profile-select-btn {
+  padding: 9px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #E2E8F0;
+  background: #FFFFFF;
+  color: #475569;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.profile-select-btn:hover {
+  border-color: rgba(255, 114, 0, 0.4);
+  background: #F8FAFC;
+}
+
+.profile-select-btn.selected {
+  background: #0F172A;
+  color: #FFFFFF;
+  border-color: #0F172A;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+/* -------------------------------------------------------------
+   STEP 3: 2-COLUMN REQUIREMENT CARDS
+------------------------------------------------------------- */
+.step3-req-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.step3-req-card {
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: 1.5px solid #E2E8F0;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-size: 0.88rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.step3-req-card:hover {
+  border-color: rgba(255, 114, 0, 0.4);
+}
+
+.step3-req-card.selected {
+  border-color: #FF7200;
+  background: rgba(255, 114, 0, 0.05);
+  color: #FF7200;
+}
+
+.step3-req-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+/* -------------------------------------------------------------
+   STEP 4: CONTACT INPUT FORM
+------------------------------------------------------------- */
+.step4-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.step4-field-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.step4-field-block label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.step4-input-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #CBD5E1;
+  background: #FFFFFF;
+  transition: all 0.2s ease;
+}
+
+.step4-input-box:focus-within {
+  border-color: #FF7200;
+  box-shadow: 0 0 0 3px rgba(255, 114, 0, 0.15);
+}
+
+.step4-input-box input,
+.step4-input-box select {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 0.9rem;
+  color: #0F172A;
+  background: transparent;
+  font-family: inherit;
+}
+
+.step4-agree-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 1.25rem;
+  font-size: 0.82rem;
+  color: #475569;
+}
+
+.step4-agree-row input {
+  width: 18px;
+  height: 18px;
+  accent-color: #FF7200;
+  cursor: pointer;
+}
+
+/* -------------------------------------------------------------
+   WIZARD BOTTOM FOOTER BAR
+------------------------------------------------------------- */
+.wizard-footer-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 0.85rem;
+  border-top: 1px solid #F1F5F9;
+  margin-top: 0.75rem;
+  flex-shrink: 0;
+}
+
+.wizard-footer-trust-notes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.75rem;
+  color: #64748B;
+  font-weight: 600;
+}
+
+.trust-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #F8FAFC;
+  padding: 3px 9px;
+  border-radius: 20px;
+  border: 1px solid #E2E8F0;
+  color: #475569;
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+
+.trust-dot {
+  color: #CBD5E1;
+  font-size: 0.7rem;
+}
+
+.wizard-footer-btn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btn-wizard-back-ghost {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1.5px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #475569;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-wizard-back-ghost:hover {
+  background: #F1F5F9;
+  color: #0F172A;
+  border-color: #94A3B8;
+}
+
+.btn-wizard-continue {
+  padding: 12px 28px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #FF7200 0%, #E05D00 100%);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 15px rgba(255, 114, 0, 0.3);
+}
+
+.btn-wizard-continue.primary-cta {
+  padding: 12px 30px;
+  font-size: 0.94rem;
+  background: linear-gradient(135deg, #FF7200 0%, #EA580C 100%);
+  box-shadow: 0 6px 20px rgba(255, 114, 0, 0.35);
+}
+
+.btn-wizard-continue:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(255, 114, 0, 0.45);
+}
+
+.btn-wizard-continue:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* -------------------------------------------------------------
+   SUCCESS OVERLAY MODAL CARD
+------------------------------------------------------------- */
+.success-card-centered {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto 0;
+}
+
+.success-badge-circle {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.12);
+  color: #10B981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.success-main-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.75rem;
+}
+
+.success-main-desc {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.6;
+  max-width: 460px;
+  margin-bottom: 1.25rem;
+}
+
+.success-status-pill {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  color: #059669;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.btn-back-to-site {
+  padding: 12px 32px;
+  border-radius: 10px;
+  border: none;
+  background: #0F172A;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-back-to-site:hover {
+  background: #1E293B;
+}
+
+/* Responsive Rules */
+@media (max-width: 920px) {
+  .growthora-modal-container {
+    grid-template-columns: 1fr;
+    max-height: 95vh;
+  }
+  .growthora-modal-left {
+    display: none;
+  }
+  .step1-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .step3-req-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .growthora-modal-right {
+    padding: 1.5rem;
+  }
+  .step1-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .step4-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .wizard-footer-trust-notes {
+    display: none;
+  }
+}

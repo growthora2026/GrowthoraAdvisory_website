@@ -1,0 +1,421 @@
+/* ==========================================================================
+   GROWTHORA HERO TESTIMONIAL 3D CURVED CARD TUNNEL
+   Cinematic continuous 3D perspective gallery tailored for hero right showcase
+   ========================================================================== */
+
+.htt-showcase {
+  position: relative;
+  width: 100%;
+  max-width: 740px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  -webkit-user-select: none;
+  box-sizing: border-box;
+  padding-bottom: 0;
+}
+
+/* 3D Perspective Stage Container */
+.htt-stage {
+  position: relative;
+  width: 100%;
+  height: 388px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1200px;
+  perspective-origin: center 48%;
+  transform-style: preserve-3d;
+  cursor: grab;
+  touch-action: pan-y;
+  overflow: visible;
+}
+
+.htt-stage:active {
+  cursor: grabbing;
+}
+
+/* Background Architectural Perspective Curves */
+.htt-bg-curves {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Glowing floor platform disc */
+.htt-floor-disc {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 78%;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(255, 105, 0, 0.22) 0%, rgba(255, 216, 184, 0.28) 45%, rgba(255, 248, 242, 0) 75%);
+  filter: blur(8px);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* 3D Track */
+.htt-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform-style: preserve-3d;
+  z-index: 10;
+}
+
+/* Individual Card 3D Wrapper */
+.htt-card-wrap {
+  position: absolute;
+  top: 8px;
+  width: 226px;
+  height: 366px;
+  transition: transform 0.48s cubic-bezier(0.2, 0.85, 0.25, 1),
+              opacity 0.48s cubic-bezier(0.2, 0.85, 0.25, 1),
+              filter 0.48s cubic-bezier(0.2, 0.85, 0.25, 1),
+              box-shadow 0.48s ease;
+  transform-style: preserve-3d;
+  will-change: transform, opacity;
+  box-sizing: border-box;
+  outline: none;
+}
+
+/* Card Surface Styling */
+.htt-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  border: 3.5px solid #FFFFFF;
+  background-color: #FFF0E3;
+  overflow: hidden;
+  box-shadow: 0 16px 36px -8px rgba(232, 93, 22, 0.16);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.35s ease, border-color 0.35s ease, transform 0.35s ease;
+  box-sizing: border-box;
+}
+
+/* Active Center Card Highlight */
+.htt-card-wrap.is-center-active .htt-card {
+  border-color: #FFFFFF;
+  box-shadow: 0 20px 42px -6px rgba(255, 105, 0, 0.26),
+              0 0 0 2px #FF6900;
+}
+
+/* Smart Hover State on Card */
+.htt-card-wrap:hover .htt-card,
+.htt-card-wrap.is-card-hovered .htt-card {
+  border-color: #FFFFFF;
+  box-shadow: 0 22px 48px -6px rgba(255, 105, 0, 0.36),
+              0 0 0 2.5px #FF6900;
+}
+
+/* Upper Poster Area (~68% height) */
+.htt-poster-wrap {
+  position: relative;
+  width: 100%;
+  height: 68%;
+  overflow: hidden;
+  background-color: #241A15;
+}
+
+.htt-poster-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.htt-card-wrap:hover .htt-poster-img,
+.htt-card-wrap.is-card-hovered .htt-poster-img {
+  transform: scale(1.04);
+}
+
+/* Poster Gradient */
+.htt-poster-grad {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(15, 7, 24, 0.32) 0%,
+    rgba(15, 7, 24, 0.05) 35%,
+    rgba(15, 7, 24, 0.18) 70%,
+    rgba(15, 7, 24, 0.78) 100%
+  );
+  pointer-events: none;
+}
+
+/* Top-Right Duration Pill */
+.htt-duration-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(22, 10, 32, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  z-index: 3;
+}
+
+/* Center Frosted Play Button */
+.htt-play-trigger {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FF6900;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              background 0.3s ease,
+              box-shadow 0.3s ease,
+              opacity 0.25s ease;
+  z-index: 4;
+  padding: 0;
+  opacity: 0.92;
+}
+
+.htt-play-trigger svg {
+  margin-left: 2px;
+}
+
+.htt-card-wrap:hover .htt-play-trigger,
+.htt-card-wrap.is-card-hovered .htt-play-trigger {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.14);
+  background: #FFFFFF;
+  box-shadow: 0 10px 28px rgba(255, 105, 0, 0.44);
+}
+
+/* Bottom-Left Quote Badge */
+.htt-quote-badge {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(53, 13, 70, 0.82);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #FFFFFF;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.htt-quote-mark {
+  color: #FF8C42;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.htt-quote-text {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #F8F5F2;
+}
+
+/* Lower Information Panel (~32% height) */
+.htt-info-panel {
+  position: relative;
+  flex: 1;
+  background: #350D46;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+/* Category row */
+.htt-cat-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #FF8C42;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.htt-cat-icon {
+  display: flex;
+  align-items: center;
+  color: #FF8C42;
+}
+
+.htt-cat-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Client meta row */
+.htt-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.htt-name-box {
+  min-width: 0;
+  flex: 1;
+}
+
+.htt-client-name {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.htt-client-sub {
+  margin: 1px 0 0 0;
+  font-size: 11px;
+  color: #D6C2E2;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Arrow action button */
+.htt-arrow-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: none;
+  background: #FF6900;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background 0.25s ease;
+  padding: 0;
+}
+
+.htt-card-wrap:hover .htt-arrow-btn,
+.htt-card-wrap.is-card-hovered .htt-arrow-btn {
+  transform: scale(1.1);
+  background: #FF8C42;
+}
+
+/* ==========================================================================
+   RESPONSIVE TUNING
+   ========================================================================== */
+
+@media (max-width: 1280px) {
+  .htt-stage {
+    height: 375px;
+  }
+  .htt-card-wrap {
+    width: 215px;
+    height: 350px;
+    top: 6px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .htt-showcase {
+    max-width: 100%;
+  }
+  .htt-stage {
+    height: 365px;
+  }
+  .htt-card-wrap {
+    width: 205px;
+    height: 338px;
+    top: 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .htt-showcase {
+    max-width: 520px;
+    margin: 16px auto 0 auto;
+  }
+  .htt-stage {
+    height: 355px;
+  }
+  .htt-card-wrap {
+    width: 200px;
+    height: 330px;
+    top: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .htt-showcase {
+    max-width: 100%;
+    margin-top: 10px;
+  }
+  .htt-stage {
+    height: 330px;
+  }
+  .htt-card-wrap {
+    width: 180px;
+    height: 305px;
+    top: 4px;
+  }
+  .htt-client-name {
+    font-size: 13px;
+  }
+  .htt-client-sub {
+    font-size: 10px;
+  }
+  .htt-info-panel {
+    padding: 8px 10px;
+  }
+  .htt-play-trigger {
+    width: 38px;
+    height: 38px;
+  }
+}

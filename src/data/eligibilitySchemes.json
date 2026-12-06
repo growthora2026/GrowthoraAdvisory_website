@@ -1,0 +1,5574 @@
+[
+  {
+    "schemeId": "SCH001",
+    "name": "PMEGP",
+    "category": "Self Employment",
+    "level": "Central",
+    "ministryAgency": "KVIC / DIC / KVIB",
+    "ministry": "KVIC / DIC / KVIB",
+    "targetApplicant": "New entrepreneurs",
+    "eligibleEntity": [
+      "Individual",
+      "SHG/FPO",
+      "Trust/Society",
+      "Cooperative"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy"
+    ],
+    "minProject": 100000.0,
+    "maxProject": 5000000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Project report; Aadhaar/PAN; age 18+; 8th pass for large projects; EDP training",
+    "notes": "Project report; Aadhaar/PAN; age 18+; 8th pass for large projects; EDP training",
+    "benefits": [
+      "Credit-linked subsidy of 15-35% of project cost (higher for special categories/rural). Project cost cap: Rs 50 lakh manufacturing, Rs 20 lakh service."
+    ],
+    "documentsRequired": [
+      "Project report",
+      "Aadhaar/PAN",
+      "age 18+",
+      "8th pass for large projects",
+      "EDP training"
+    ],
+    "officialUrl": "https://www.kviconline.gov.in/pmegpeportal",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH002",
+    "name": "PMMY (Mudra)",
+    "category": "Credit",
+    "level": "Central",
+    "ministryAgency": "Banks / NBFC / MFI",
+    "ministry": "Banks / NBFC / MFI",
+    "targetApplicant": "Micro enterprises",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Working Capital",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 2000000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "KYC; business proof; quotation; bank statements; Shishu/Kishor/Tarun/Tarun Plus",
+    "notes": "KYC; business proof; quotation; bank statements; Shishu/Kishor/Tarun/Tarun Plus",
+    "benefits": [
+      "Collateral-free loans to non-farm micro enterprises: Shishu up to Rs 50k, Kishor to Rs 5 lakh, Tarun to Rs 10 lakh, Tarun Plus to Rs 20 lakh."
+    ],
+    "documentsRequired": [
+      "KYC",
+      "business proof",
+      "quotation",
+      "bank statements",
+      "Shishu/Kishor/Tarun/Tarun Plus"
+    ],
+    "officialUrl": "https://www.mudra.org.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH003",
+    "name": "Stand-Up India",
+    "category": "Entrepreneurship Credit",
+    "level": "Central",
+    "ministryAgency": "SIDBI / Banks",
+    "ministry": "SIDBI / Banks",
+    "targetApplicant": "Women / SC / ST greenfield",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "Women",
+      "SC",
+      "ST"
+    ],
+    "promoterFit": [
+      "Women",
+      "SC",
+      "ST"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Capex",
+      "Working Capital"
+    ],
+    "minProject": 1000000.0,
+    "maxProject": 10000000.0,
+    "baseWeight": 9.0,
+    "docsNotes": "Greenfield project; 51% held by SC/ST/woman; age 18+; not a defaulter",
+    "notes": "Greenfield project; 51% held by SC/ST/woman; age 18+; not a defaulter",
+    "benefits": [
+      "Bank loan of Rs 10 lakh to Rs 1 crore for a first enterprise in manufacturing, services, trading or agri-allied. VERIFY current validity after FY2024-25."
+    ],
+    "documentsRequired": [
+      "Greenfield project",
+      "51% held by SC/ST/woman",
+      "age 18+",
+      "not a defaulter"
+    ],
+    "officialUrl": "https://www.standupmitra.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH004",
+    "name": "CGTMSE",
+    "category": "Credit Guarantee",
+    "level": "Central",
+    "ministryAgency": "CGTMSE / SIDBI / Banks",
+    "ministry": "CGTMSE / SIDBI / Banks",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Working Capital",
+      "Capex"
+    ],
+    "minProject": 100000.0,
+    "maxProject": 50000000.0,
+    "baseWeight": 10.0,
+    "docsNotes": "Udyam; loan sanction from member lending institution; no collateral/third-party guarantee",
+    "notes": "Udyam; loan sanction from member lending institution; no collateral/third-party guarantee",
+    "benefits": [
+      "Collateral-free credit guarantee cover for micro and small enterprises (limit Rs 5 crore",
+      "Budget 2025 announced higher cover - VERIFY)."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "loan sanction from member lending institution",
+      "no collateral/third-party guarantee"
+    ],
+    "officialUrl": "https://www.cgtmse.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH005",
+    "name": "Startup India DPIIT Recognition",
+    "category": "Startup",
+    "level": "Central",
+    "ministryAgency": "DPIIT",
+    "ministry": "DPIIT",
+    "targetApplicant": "Innovative startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Innovation",
+      "Grant"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 9.0,
+    "docsNotes": "Certificate of incorporation; business description; website/pitch; <10 years old; turnover under Rs 100 crore",
+    "notes": "Certificate of incorporation; business description; website/pitch; <10 years old; turnover under Rs 100 crore",
+    "benefits": [
+      "Recognition unlocks tax benefit, IPR rebates, procurement relaxation, Fund of Funds and seed funding access."
+    ],
+    "documentsRequired": [
+      "Certificate of incorporation",
+      "business description",
+      "website/pitch",
+      "<10 years old",
+      "turnover under Rs 100 crore"
+    ],
+    "officialUrl": "https://www.startupindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH006",
+    "name": "Startup India Seed Fund Scheme",
+    "category": "Startup Grant",
+    "level": "Central",
+    "ministryAgency": "DPIIT / Incubators",
+    "ministry": "DPIIT / Incubators",
+    "targetApplicant": "DPIIT startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 5000000.0,
+    "baseWeight": 10.0,
+    "docsNotes": "DPIIT certificate; incorporated under 2 years; pitch deck; incubator application",
+    "notes": "DPIIT certificate; incorporated under 2 years; pitch deck; incubator application",
+    "benefits": [
+      "Up to Rs 20 lakh grant for proof of concept/prototype and up to Rs 50 lakh convertible debenture/debt for market entry, through selected incubators."
+    ],
+    "documentsRequired": [
+      "DPIIT certificate",
+      "incorporated under 2 years",
+      "pitch deck",
+      "incubator application"
+    ],
+    "officialUrl": "https://seedfund.startupindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH007",
+    "name": "MSME ZED Certification",
+    "category": "Quality",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME / QCI",
+    "ministry": "Ministry of MSME / QCI",
+    "targetApplicant": "Manufacturing MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Certification",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; ZED registration; factory details; self-assessment",
+    "notes": "Udyam; ZED registration; factory details; self-assessment",
+    "benefits": [
+      "Subsidy on ZED certification cost: 80% Micro, 60% Small, 50% Medium, with extra 10% for women/SC/ST/NER promoters."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "ZED registration",
+      "factory details",
+      "self-assessment"
+    ],
+    "officialUrl": "https://zed.msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH008",
+    "name": "MSME Lean Scheme",
+    "category": "Productivity",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "Manufacturing MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Certification"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; enterprise profile; consent for lean consultant visit",
+    "notes": "Udyam; enterprise profile; consent for lean consultant visit",
+    "benefits": [
+      "Government-funded lean manufacturing consultancy to cut waste and improve productivity (support share varies by enterprise size)."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "enterprise profile",
+      "consent for lean consultant visit"
+    ],
+    "officialUrl": "https://lean.msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH009",
+    "name": "MSME Design Scheme",
+    "category": "Competitiveness",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME / NID",
+    "ministry": "Ministry of MSME / NID",
+    "targetApplicant": "Product MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "Services"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Grant"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; product details; design brief",
+    "notes": "Udyam; product details; design brief",
+    "benefits": [
+      "Design clinics and subsidised design intervention to improve product design and competitiveness."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "product details",
+      "design brief"
+    ],
+    "officialUrl": "https://design.msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH010",
+    "name": "MSME IPR Scheme",
+    "category": "IP Support",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; IP filing documents (patent/trademark/design/GI)",
+    "notes": "Udyam; IP filing documents (patent/trademark/design/GI)",
+    "benefits": [
+      "Support for IP awareness and filing costs of patents, trademarks, designs and GI."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "IP filing documents (patent/trademark/design/GI)"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH011",
+    "name": "MSME Incubation Scheme",
+    "category": "Incubation",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "Innovators and host institutes",
+    "eligibleEntity": [
+      "Individual",
+      "Private Limited",
+      "LLP",
+      "Trust/Society"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Idea note; host institute tie-up; Udyam if registered",
+    "notes": "Idea note; host institute tie-up; Udyam if registered",
+    "benefits": [
+      "Support for host institutes and innovative business ideas incubated under the MSME Ministry's incubation programme."
+    ],
+    "documentsRequired": [
+      "Idea note",
+      "host institute tie-up",
+      "Udyam if registered"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH012",
+    "name": "MSME Cluster Development Programme",
+    "category": "Cluster",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "Clusters / SPVs / associations",
+    "eligibleEntity": [
+      "Trust/Society",
+      "Cooperative",
+      "SHG/FPO",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "None",
+    "preferredReg": "None",
+    "fundingFit": [
+      "Grant",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Cluster diagnostic study; DPR; SPV/association registration",
+    "notes": "Cluster diagnostic study; DPR; SPV/association registration",
+    "benefits": [
+      "MSE-CDP grants for common facility centres and infrastructure in clusters (higher grant share for women/SC/ST/NE clusters)."
+    ],
+    "documentsRequired": [
+      "Cluster diagnostic study",
+      "DPR",
+      "SPV/association registration"
+    ],
+    "officialUrl": "https://my.msme.gov.in/mse-cdp",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH013",
+    "name": "Procurement & Marketing Support Scheme",
+    "category": "Marketing",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME / NSIC",
+    "ministry": "Ministry of MSME / NSIC",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; exhibition participation proof; invoices",
+    "notes": "Udyam; exhibition participation proof; invoices",
+    "benefits": [
+      "Subsidy for participation in domestic trade fairs/exhibitions and buyer-seller meets."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "exhibition participation proof",
+      "invoices"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH014",
+    "name": "International Cooperation Scheme",
+    "category": "Export",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "Export-oriented MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Export"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; IEC; event/delegation details",
+    "notes": "Udyam; IEC; event/delegation details",
+    "benefits": [
+      "Assistance for MSME delegations, international exhibitions and technology tie-ups abroad."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "IEC",
+      "event/delegation details"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH015",
+    "name": "Tool Rooms & Technology Centres",
+    "category": "Technology",
+    "level": "Central",
+    "ministryAgency": "MSME Tech Centres",
+    "ministry": "MSME Tech Centres",
+    "targetApplicant": "Manufacturing MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Certification",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Udyam; training/design/tooling requirement",
+    "notes": "Udyam; training/design/tooling requirement",
+    "benefits": [
+      "Access to tool design, tooling, testing and skill-training services through MSME Technology Centres."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "training/design/tooling requirement"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH016",
+    "name": "RAMP",
+    "category": "MSME Performance",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME (World Bank assisted)",
+    "ministry": "Ministry of MSME (World Bank assisted)",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Certification"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; programme-specific forms",
+    "notes": "Udyam; GST; programme-specific forms",
+    "benefits": [
+      "Raising and Accelerating MSME Performance: improves credit access, delayed-payment resolution and capacity through linked programmes."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "programme-specific forms"
+    ],
+    "officialUrl": "https://ramp.msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH017",
+    "name": "Interest Subvention Scheme for MSMEs",
+    "category": "Credit",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME / Banks",
+    "ministry": "Ministry of MSME / Banks",
+    "targetApplicant": "GST-registered MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "GST",
+    "mustHaveReg": "GST",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 10000000.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Udyam; GST; loan sanction letter",
+    "notes": "Udyam; GST; loan sanction letter",
+    "benefits": [
+      "Interest relief on fresh/incremental MSME loans. VERIFY: earlier 2% scheme may have ended",
+      "confirm current window."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "loan sanction letter"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH018",
+    "name": "PM Vishwakarma",
+    "category": "Artisan Support",
+    "level": "Central",
+    "ministryAgency": "MSME / Skill Ministries",
+    "ministry": "MSME / Skill Ministries",
+    "targetApplicant": "Traditional artisans (18 trades)",
+    "eligibleEntity": [
+      "Individual"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "Artisan"
+    ],
+    "promoterFit": [
+      "Artisan"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy",
+      "Grant"
+    ],
+    "minProject": 0.0,
+    "maxProject": 300000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Aadhaar; mobile-linked bank account; trade proof; one registration per family",
+    "notes": "Aadhaar; mobile-linked bank account; trade proof; one registration per family",
+    "benefits": [
+      "PM Vishwakarma ID, Rs 15,000 toolkit incentive, skill training with stipend, and collateral-free credit (Rs 1 lakh then Rs 2 lakh) at concessional rate."
+    ],
+    "documentsRequired": [
+      "Aadhaar",
+      "mobile-linked bank account",
+      "trade proof",
+      "one registration per family"
+    ],
+    "officialUrl": "https://pmvishwakarma.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH019",
+    "name": "PM SVANidhi",
+    "category": "Street Vendor Credit",
+    "level": "Central",
+    "ministryAgency": "MoHUA / SIDBI / Banks",
+    "ministry": "MoHUA / SIDBI / Banks",
+    "targetApplicant": "Street vendors",
+    "eligibleEntity": [
+      "Individual"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Working Capital",
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 50000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Certificate of Vending / LoR; Aadhaar; bank account",
+    "notes": "Certificate of Vending / LoR; Aadhaar; bank account",
+    "benefits": [
+      "Collateral-free working-capital loans in tranches with interest subsidy and digital-payment incentives. VERIFY latest tranche amounts."
+    ],
+    "documentsRequired": [
+      "Certificate of Vending / LoR",
+      "Aadhaar",
+      "bank account"
+    ],
+    "officialUrl": "https://pmsvanidhi.mohua.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH020",
+    "name": "National SC-ST Hub",
+    "category": "Social Inclusion",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME / NSIC",
+    "ministry": "Ministry of MSME / NSIC",
+    "targetApplicant": "SC/ST entrepreneurs",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "SC",
+      "ST"
+    ],
+    "promoterFit": [
+      "SC",
+      "ST"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Procurement",
+      "Certification"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Caste certificate; Udyam; business documents",
+    "notes": "Caste certificate; Udyam; business documents",
+    "benefits": [
+      "Vendor development, finance facilitation and support to meet the 4% government procurement target from SC/ST-owned MSEs."
+    ],
+    "documentsRequired": [
+      "Caste certificate",
+      "Udyam",
+      "business documents"
+    ],
+    "officialUrl": "https://nsslh.msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH021",
+    "name": "NSIC SPRS",
+    "category": "Procurement",
+    "level": "Central",
+    "ministryAgency": "NSIC",
+    "ministry": "NSIC",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Procurement"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; PAN; GST; product/service details",
+    "notes": "Udyam; PAN; GST; product/service details",
+    "benefits": [
+      "Single Point Registration: exemption from EMD and tender fee in central government purchases."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "PAN",
+      "GST",
+      "product/service details"
+    ],
+    "officialUrl": "https://www.nsic.co.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH022",
+    "name": "NSIC Raw Material Assistance",
+    "category": "Working Capital",
+    "level": "Central",
+    "ministryAgency": "NSIC",
+    "ministry": "NSIC",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Working Capital",
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "NSIC registration; purchase orders; financials",
+    "notes": "NSIC registration; purchase orders; financials",
+    "benefits": [
+      "Finance for raw material purchase (domestic and imported) to fulfil orders."
+    ],
+    "documentsRequired": [
+      "NSIC registration",
+      "purchase orders",
+      "financials"
+    ],
+    "officialUrl": "https://www.nsic.co.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH023",
+    "name": "NSIC Bill Discounting",
+    "category": "Working Capital",
+    "level": "Central",
+    "ministryAgency": "NSIC / Banks",
+    "ministry": "NSIC / Banks",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Working Capital"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Invoices; buyer details; NSIC registration",
+    "notes": "Invoices; buyer details; NSIC registration",
+    "benefits": [
+      "Bill discounting facility for MSME supplies to government departments and large buyers."
+    ],
+    "documentsRequired": [
+      "Invoices",
+      "buyer details",
+      "NSIC registration"
+    ],
+    "officialUrl": "https://www.nsic.co.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH024",
+    "name": "Performance & Credit Rating Scheme",
+    "category": "Rating",
+    "level": "Central",
+    "ministryAgency": "NSIC",
+    "ministry": "NSIC",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Certification",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; rating agency invoice; financials",
+    "notes": "Udyam; rating agency invoice; financials",
+    "benefits": [
+      "Subsidy on fee for performance/credit rating from empanelled agencies (subject to cap). VERIFY current percentage."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "rating agency invoice",
+      "financials"
+    ],
+    "officialUrl": "https://www.nsic.co.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH025",
+    "name": "Digital MSME",
+    "category": "Digital Adoption",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General",
+      "Services"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Certification"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Udyam; ICT adoption plan; vendor invoices",
+    "notes": "Udyam; ICT adoption plan; vendor invoices",
+    "benefits": [
+      "Support for adoption of ICT, cloud and digital tools by MSMEs. VERIFY current availability."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "ICT adoption plan",
+      "vendor invoices"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH026",
+    "name": "Coir Vikas Yojana",
+    "category": "Coir",
+    "level": "Central",
+    "ministryAgency": "Coir Board",
+    "ministry": "Coir Board",
+    "targetApplicant": "Coir units / artisans",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "Private Limited",
+      "Cooperative",
+      "SHG/FPO"
+    ],
+    "sectorFit": [
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Grant"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; project report; Coir Board forms",
+    "notes": "Udyam; project report; Coir Board forms",
+    "benefits": [
+      "Skill development, technology upgrade, export promotion and market support for coir industry units."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "project report",
+      "Coir Board forms"
+    ],
+    "officialUrl": "https://coirboard.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH027",
+    "name": "Mahila Coir Yojana",
+    "category": "Coir",
+    "level": "Central",
+    "ministryAgency": "Coir Board",
+    "ministry": "Coir Board",
+    "targetApplicant": "Women coir artisans",
+    "eligibleEntity": [
+      "Individual",
+      "SHG/FPO",
+      "Cooperative"
+    ],
+    "sectorFit": [
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "Women"
+    ],
+    "promoterFit": [
+      "Women"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Subsidy",
+      "Grant"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Aadhaar; training certificate; Coir Board application",
+    "notes": "Aadhaar; training certificate; Coir Board application",
+    "benefits": [
+      "Training and subsidised motorised spinning equipment for women coir artisans."
+    ],
+    "documentsRequired": [
+      "Aadhaar",
+      "training certificate",
+      "Coir Board application"
+    ],
+    "officialUrl": "https://coirboard.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH028",
+    "name": "PMFME",
+    "category": "Food Processing",
+    "level": "Central/State",
+    "ministryAgency": "Ministry of Food Processing Industries",
+    "ministry": "Ministry of Food Processing Industries",
+    "targetApplicant": "Micro food processing units",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "Private Limited",
+      "SHG/FPO",
+      "Cooperative"
+    ],
+    "sectorFit": [
+      "Food Processing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "FSSAI",
+    "mustHaveReg": "FSSAI",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Subsidy",
+      "Loan",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 3000000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "FSSAI; Udyam; bank loan documents; project plan; Aadhaar/PAN",
+    "notes": "FSSAI; Udyam; bank loan documents; project plan; Aadhaar/PAN",
+    "benefits": [
+      "35% credit-linked subsidy up to Rs 10 lakh per micro unit",
+      "seed capital for SHG members",
+      "ODOP focus."
+    ],
+    "documentsRequired": [
+      "FSSAI",
+      "Udyam",
+      "bank loan documents",
+      "project plan",
+      "Aadhaar/PAN"
+    ],
+    "officialUrl": "https://pmfme.mofpi.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH029",
+    "name": "PMKSY Food Processing",
+    "category": "Food Processing",
+    "level": "Central",
+    "ministryAgency": "Ministry of Food Processing Industries",
+    "ministry": "Ministry of Food Processing Industries",
+    "targetApplicant": "Food processing and cold-chain projects",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership",
+      "Cooperative",
+      "SHG/FPO",
+      "Trust/Society"
+    ],
+    "sectorFit": [
+      "Food Processing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "FSSAI",
+    "mustHaveReg": "FSSAI",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "FSSAI; DPR; land documents; bank appraisal",
+    "notes": "FSSAI; DPR; land documents; bank appraisal",
+    "benefits": [
+      "Grant-in-aid for food processing units, cold chains and infrastructure (typically 35% general / 50% difficult areas)."
+    ],
+    "documentsRequired": [
+      "FSSAI",
+      "DPR",
+      "land documents",
+      "bank appraisal"
+    ],
+    "officialUrl": "https://www.mofpi.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH030",
+    "name": "Agri-Clinics & Agri-Business Centres",
+    "category": "Agri Entrepreneurship",
+    "level": "Central",
+    "ministryAgency": "MANAGE / NABARD",
+    "ministry": "MANAGE / NABARD",
+    "targetApplicant": "Agriculture graduates",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "Private Limited",
+      "SHG/FPO"
+    ],
+    "sectorFit": [
+      "Agri"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 10000000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Agri qualification; MANAGE training certificate; project report",
+    "notes": "Agri qualification; MANAGE training certificate; project report",
+    "benefits": [
+      "Training plus bank loan with credit-linked back-ended subsidy for agri-entrepreneurs (higher for women/SC/ST)."
+    ],
+    "documentsRequired": [
+      "Agri qualification",
+      "MANAGE training certificate",
+      "project report"
+    ],
+    "officialUrl": "https://www.manage.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH031",
+    "name": "AHIDF",
+    "category": "Animal Husbandry",
+    "level": "Central",
+    "ministryAgency": "DAHD / NABARD",
+    "ministry": "DAHD / NABARD",
+    "targetApplicant": "Dairy, meat and feed units",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "Private Limited",
+      "LLP",
+      "SHG/FPO",
+      "Cooperative"
+    ],
+    "sectorFit": [
+      "Agri"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; DPR; bank loan application",
+    "notes": "Udyam; DPR; bank loan application",
+    "benefits": [
+      "3% interest subvention on loans for dairy, meat processing and animal-feed plants, with credit guarantee support."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "DPR",
+      "bank loan application"
+    ],
+    "officialUrl": "https://ahidf.udyamimitra.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH032",
+    "name": "FIDF/AIF linked support",
+    "category": "Agri Infrastructure",
+    "level": "Central",
+    "ministryAgency": "DA&FW / DoF / Banks",
+    "ministry": "DA&FW / DoF / Banks",
+    "targetApplicant": "Agri and fisheries infrastructure",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "Private Limited",
+      "LLP",
+      "SHG/FPO",
+      "Cooperative"
+    ],
+    "sectorFit": [
+      "Agri"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Farmer",
+      "FPO"
+    ],
+    "promoterFit": [
+      "General",
+      "Farmer",
+      "FPO"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Capex",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 20000000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "DPR; land documents; bank sanction",
+    "notes": "DPR; land documents; bank sanction",
+    "benefits": [
+      "3% interest subvention (up to Rs 2 crore loans) under Agriculture Infrastructure Fund",
+      "similar support for fisheries via FIDF."
+    ],
+    "documentsRequired": [
+      "DPR",
+      "land documents",
+      "bank sanction"
+    ],
+    "officialUrl": "https://agriinfra.dac.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH033",
+    "name": "TIDE 2.0",
+    "category": "Tech Incubation",
+    "level": "Central",
+    "ministryAgency": "MeitY",
+    "ministry": "MeitY",
+    "targetApplicant": "ICT / ESDM startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "Technology",
+      "Electronics"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "DPIIT; pitch deck; incubator application",
+    "notes": "DPIIT; pitch deck; incubator application",
+    "benefits": [
+      "Seed support for ICT/ESDM, IoT and AI startups through MeitY-supported incubators."
+    ],
+    "documentsRequired": [
+      "DPIIT",
+      "pitch deck",
+      "incubator application"
+    ],
+    "officialUrl": "https://msh.meity.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH034",
+    "name": "SAMRIDH",
+    "category": "Tech Accelerator",
+    "level": "Central",
+    "ministryAgency": "MeitY Startup Hub",
+    "ministry": "MeitY Startup Hub",
+    "targetApplicant": "Software product startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Technology"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "DPIIT; product/traction proof; accelerator application",
+    "notes": "DPIIT; product/traction proof; accelerator application",
+    "benefits": [
+      "Accelerator-led programme with customer-validation, mentoring and co-investment support for software product startups."
+    ],
+    "documentsRequired": [
+      "DPIIT",
+      "product/traction proof",
+      "accelerator application"
+    ],
+    "officialUrl": "https://samridh.msh.meity.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH035",
+    "name": "GENESIS",
+    "category": "Tech Startup",
+    "level": "Central",
+    "ministryAgency": "MeitY Startup Hub",
+    "ministry": "MeitY Startup Hub",
+    "targetApplicant": "Tier-2/3 tech startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Technology"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "DPIIT; pitch deck; prototype proof",
+    "notes": "DPIIT; pitch deck; prototype proof",
+    "benefits": [
+      "Gen-Next Support for Innovative Startups: funding and mentoring for deep-tech startups outside metro hubs."
+    ],
+    "documentsRequired": [
+      "DPIIT",
+      "pitch deck",
+      "prototype proof"
+    ],
+    "officialUrl": "https://msh.meity.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH036",
+    "name": "Atal Innovation Mission",
+    "category": "Innovation",
+    "level": "Central",
+    "ministryAgency": "NITI Aayog",
+    "ministry": "NITI Aayog",
+    "targetApplicant": "Innovators / incubators",
+    "eligibleEntity": [
+      "Individual",
+      "Private Limited",
+      "LLP",
+      "Partnership",
+      "Trust/Society"
+    ],
+    "sectorFit": [
+      "Technology",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Application to Atal Incubation Centre; idea/prototype details",
+    "notes": "Application to Atal Incubation Centre; idea/prototype details",
+    "benefits": [
+      "Incubation, mentoring and grants via Atal Incubation Centres and innovation programmes."
+    ],
+    "documentsRequired": [
+      "Application to Atal Incubation Centre",
+      "idea/prototype details"
+    ],
+    "officialUrl": "https://aim.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH037",
+    "name": "NIDHI PRAYAS",
+    "category": "Prototype Grant",
+    "level": "Central",
+    "ministryAgency": "DST",
+    "ministry": "DST",
+    "targetApplicant": "Innovators with prototype ideas",
+    "eligibleEntity": [
+      "Individual"
+    ],
+    "sectorFit": [
+      "Technology",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 1000000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Idea/prototype proposal; PRAYAS centre application",
+    "notes": "Idea/prototype proposal; PRAYAS centre application",
+    "benefits": [
+      "Prototype development grant (up to about Rs 10 lakh) through PRAYAS centres."
+    ],
+    "documentsRequired": [
+      "Idea/prototype proposal",
+      "PRAYAS centre application"
+    ],
+    "officialUrl": "https://nidhi-prayas.org",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH038",
+    "name": "NIDHI EIR",
+    "category": "Fellowship",
+    "level": "Central",
+    "ministryAgency": "DST",
+    "ministry": "DST",
+    "targetApplicant": "Aspiring entrepreneurs / graduates",
+    "eligibleEntity": [
+      "Individual"
+    ],
+    "sectorFit": [
+      "Technology",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 360000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Graduate degree; idea; incubator selection",
+    "notes": "Graduate degree; idea; incubator selection",
+    "benefits": [
+      "Entrepreneur-in-Residence fellowship (about Rs 30,000/month for up to 12 months)."
+    ],
+    "documentsRequired": [
+      "Graduate degree",
+      "idea",
+      "incubator selection"
+    ],
+    "officialUrl": "https://www.nidhi-eir.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH039",
+    "name": "NIDHI Seed Support",
+    "category": "Seed Fund",
+    "level": "Central",
+    "ministryAgency": "DST / TBIs",
+    "ministry": "DST / TBIs",
+    "targetApplicant": "Incubated startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "Technology",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 5000000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Incubator affiliation; pitch deck; business plan",
+    "notes": "Incubator affiliation; pitch deck; business plan",
+    "benefits": [
+      "Seed funding up to about Rs 50 lakh for startups incubated at DST-supported TBIs."
+    ],
+    "documentsRequired": [
+      "Incubator affiliation",
+      "pitch deck",
+      "business plan"
+    ],
+    "officialUrl": "https://www.nidhi-sss.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH040",
+    "name": "BIRAC BIG",
+    "category": "Biotech Grant",
+    "level": "Central",
+    "ministryAgency": "BIRAC",
+    "ministry": "BIRAC",
+    "targetApplicant": "Biotech startups and innovators",
+    "eligibleEntity": [
+      "Individual",
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Pharma/MedTech",
+      "Technology"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 5000000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Proposal; scientific validation; company registration",
+    "notes": "Proposal; scientific validation; company registration",
+    "benefits": [
+      "Biotechnology Ignition Grant of up to about Rs 50 lakh for proof of concept (during open calls)."
+    ],
+    "documentsRequired": [
+      "Proposal",
+      "scientific validation",
+      "company registration"
+    ],
+    "officialUrl": "https://birac.nic.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH041",
+    "name": "BIRAC SEED",
+    "category": "Biotech Seed",
+    "level": "Central",
+    "ministryAgency": "BIRAC",
+    "ministry": "BIRAC",
+    "targetApplicant": "Biotech startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Pharma/MedTech",
+      "Technology"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 5000000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Company documents; technology validation; proposal",
+    "notes": "Company documents; technology validation; proposal",
+    "benefits": [
+      "Seed support for early-stage biotech and life-science startups (during open calls)."
+    ],
+    "documentsRequired": [
+      "Company documents",
+      "technology validation",
+      "proposal"
+    ],
+    "officialUrl": "https://birac.nic.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH042",
+    "name": "TDB Support",
+    "category": "Technology Commercialisation",
+    "level": "Central",
+    "ministryAgency": "Technology Development Board (DST)",
+    "ministry": "Technology Development Board (DST)",
+    "targetApplicant": "Companies commercialising Indian technology",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "Technology",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Project report; technology proof; promoter financials",
+    "notes": "Project report; technology proof; promoter financials",
+    "benefits": [
+      "Financial assistance (loan/equity) for commercialising indigenous technology."
+    ],
+    "documentsRequired": [
+      "Project report",
+      "technology proof",
+      "promoter financials"
+    ],
+    "officialUrl": "https://tdb.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH043",
+    "name": "Electronics Development Fund (EDF)",
+    "category": "Venture Funding",
+    "level": "Central",
+    "ministryAgency": "MeitY / daughter funds",
+    "ministry": "MeitY / daughter funds",
+    "targetApplicant": "Electronics and IT startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Electronics",
+      "Technology"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Innovation",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Pitch deck; financials; investor application",
+    "notes": "Pitch deck; financials; investor application",
+    "benefits": [
+      "Invests through daughter venture funds",
+      "startups apply to the funds. VERIFY - original matrix listed only 'EDF'."
+    ],
+    "documentsRequired": [
+      "Pitch deck",
+      "financials",
+      "investor application"
+    ],
+    "officialUrl": "https://meity.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH044",
+    "name": "PLI Electronics",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "MeitY",
+    "ministry": "MeitY",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Electronics",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH045",
+    "name": "PLI IT Hardware",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "MeitY",
+    "ministry": "MeitY",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Electronics",
+      "Technology",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH046",
+    "name": "PLI Telecom",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "DoT",
+    "ministry": "DoT",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Electronics",
+      "Technology",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH047",
+    "name": "PLI Drones",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "MoCA",
+    "ministry": "MoCA",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "Technology",
+      "Electronics"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH048",
+    "name": "PLI White Goods",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "DPIIT",
+    "ministry": "DPIIT",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "Electronics"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH049",
+    "name": "PLI Medical Devices",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "Dept of Pharmaceuticals",
+    "ministry": "Dept of Pharmaceuticals",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Pharma/MedTech",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH050",
+    "name": "PLI Pharma",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "Dept of Pharmaceuticals",
+    "ministry": "Dept of Pharmaceuticals",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Pharma/MedTech",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH051",
+    "name": "PLI Food Processing",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "MoFPI",
+    "ministry": "MoFPI",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Food Processing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "FSSAI",
+    "mustHaveReg": "FSSAI",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH052",
+    "name": "PLI Textiles",
+    "category": "PLI",
+    "level": "Central",
+    "ministryAgency": "Ministry of Textiles",
+    "ministry": "Ministry of Textiles",
+    "targetApplicant": "Large-scale manufacturers",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "Textile",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 100000000.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "notes": "Net worth/turnover proof; investment commitment; scheme application window",
+    "benefits": [
+      "Production Linked Incentive on incremental sales",
+      "indicative minimum investment Rs 10 crore (thresholds vary). VERIFY if window is open."
+    ],
+    "documentsRequired": [
+      "Net worth/turnover proof",
+      "investment commitment",
+      "scheme application window"
+    ],
+    "officialUrl": "https://www.investindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH053",
+    "name": "Gujarat Startup Assistance",
+    "category": "Startup Support",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "State startup policy support: sustenance allowance, seed/loan assistance and mentoring for DPIIT startups in Gujarat."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH054",
+    "name": "Gujarat Student Startup Policy",
+    "category": "Student Startup",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Individual",
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "SSIP support for student innovators and startups: incubation, prototyping and seed grants via Gujarat institutions."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH055",
+    "name": "Gujarat Aatmanirbhar MSME Subsidy",
+    "category": "MSME Subsidy",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Atmanirbhar Gujarat scheme for MSMEs: interest and/or capital subsidy on term loans."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH056",
+    "name": "Gujarat Capital Investment Subsidy",
+    "category": "MSME Subsidy",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Capital investment subsidy on term loan for new/expanding MSME units (rate depends on taluka category)."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH057",
+    "name": "Gujarat Quality Certification Assistance",
+    "category": "Certification",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Certification",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Reimbursement of cost of quality certifications such as ISO, BIS and similar standards."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH058",
+    "name": "Gujarat Patent Assistance",
+    "category": "IP Support",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Assistance for patent filing and related IP costs."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH059",
+    "name": "Gujarat Technology Acquisition",
+    "category": "Technology",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Assistance for technology acquisition/upgradation cost."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH060",
+    "name": "Gujarat ICT Assistance",
+    "category": "Digital Adoption",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Assistance for adopting ICT/software and digital tools."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH061",
+    "name": "Gujarat EPF Reimbursement",
+    "category": "Employment Support",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Reimbursement of employer EPF contribution for new employees (subject to scheme limits)."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH062",
+    "name": "Gujarat CGTMSE Fee Reimbursement",
+    "category": "Credit Support",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "State reimbursement of CGTMSE guarantee fee paid on collateral-free loans."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH063",
+    "name": "Gujarat Energy Audit Assistance",
+    "category": "Energy Efficiency",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Certification"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "Assistance for energy-audit cost and efficiency improvements."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH064",
+    "name": "Gujarat ZED Support",
+    "category": "Quality",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Certification",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "State support for ZED certification (up to about Rs 50,000 under related Gujarat scheme components)."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH065",
+    "name": "Gujarat Cluster Development",
+    "category": "Cluster",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "Gujarat enterprises",
+    "eligibleEntity": [
+      "Trust/Society",
+      "Cooperative",
+      "SHG/FPO",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "notes": "Udyam; GST; project/bill documents; apply on Gujarat government portal",
+    "benefits": [
+      "State assistance for common facilities and infrastructure in MSME clusters."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "project/bill documents",
+      "apply on Gujarat government portal"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH066",
+    "name": "Dr Babasaheb Ambedkar Udyog Uday Yojana",
+    "category": "SC/ST Entrepreneurship",
+    "level": "State",
+    "ministryAgency": "Industries & Mines Dept, Gujarat",
+    "ministry": "Industries & Mines Dept, Gujarat",
+    "targetApplicant": "SC/ST entrepreneurs in Gujarat",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "SC",
+      "ST"
+    ],
+    "promoterFit": [
+      "SC",
+      "ST"
+    ],
+    "stageFit": [
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "Gujarat",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Loan",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Caste certificate; Udyam; term loan sanction letter; disbursement certificate",
+    "notes": "Caste certificate; Udyam; term loan sanction letter; disbursement certificate",
+    "benefits": [
+      "Gujarat umbrella scheme: capital investment subsidy (about 15-30% of term loan) and interest subsidy (about 6-8%) for SC/ST entrepreneurs."
+    ],
+    "documentsRequired": [
+      "Caste certificate",
+      "Udyam",
+      "term loan sanction letter",
+      "disbursement certificate"
+    ],
+    "officialUrl": "https://www.myscheme.gov.in/schemes/bauuycis",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH067",
+    "name": "NSFDC Direct Finance",
+    "category": "SC Finance",
+    "level": "Central",
+    "ministryAgency": "NSFDC",
+    "ministry": "NSFDC",
+    "targetApplicant": "Scheduled Caste entrepreneurs",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "SC"
+    ],
+    "promoterFit": [
+      "SC"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Caste certificate; project report; income proof",
+    "notes": "Caste certificate; project report; income proof",
+    "benefits": [
+      "Concessional term loans for income-generating activities of SC beneficiaries via State Channelising Agencies."
+    ],
+    "documentsRequired": [
+      "Caste certificate",
+      "project report",
+      "income proof"
+    ],
+    "officialUrl": "https://nsfdc.nic.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH068",
+    "name": "NSTFDC Self Employment",
+    "category": "ST Finance",
+    "level": "Central",
+    "ministryAgency": "NSTFDC",
+    "ministry": "NSTFDC",
+    "targetApplicant": "Scheduled Tribe entrepreneurs",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "ST"
+    ],
+    "promoterFit": [
+      "ST"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "ST certificate; project report; income proof",
+    "notes": "ST certificate; project report; income proof",
+    "benefits": [
+      "Concessional loans for self-employment of ST beneficiaries via State Channelising Agencies."
+    ],
+    "documentsRequired": [
+      "ST certificate",
+      "project report",
+      "income proof"
+    ],
+    "officialUrl": "https://nstfdc.dtd.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH069",
+    "name": "New Swarnima for Women",
+    "category": "Women Finance",
+    "level": "Central",
+    "ministryAgency": "NBCFDC",
+    "ministry": "NBCFDC",
+    "targetApplicant": "Women from backward classes",
+    "eligibleEntity": [
+      "Individual",
+      "SHG/FPO"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "Women"
+    ],
+    "promoterFit": [
+      "Women"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 200000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Caste/income certificate; project report; KYC",
+    "notes": "Caste/income certificate; project report; KYC",
+    "benefits": [
+      "Concessional loans (about up to Rs 2 lakh) for women entrepreneurs of backward classes via State Channelising Agencies. VERIFY limits."
+    ],
+    "documentsRequired": [
+      "Caste/income certificate",
+      "project report",
+      "KYC"
+    ],
+    "officialUrl": "https://nbcfdc.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH070",
+    "name": "Credit Enhancement Guarantee for SC",
+    "category": "SC Credit Guarantee",
+    "level": "Central",
+    "ministryAgency": "MoSJE / IFCI",
+    "ministry": "MoSJE / IFCI",
+    "targetApplicant": "SC entrepreneurs / startups",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "SC"
+    ],
+    "promoterFit": [
+      "SC"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Capex",
+      "Working Capital"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Caste certificate; Udyam; bank loan documents",
+    "notes": "Caste certificate; Udyam; bank loan documents",
+    "benefits": [
+      "Credit guarantee support to banks for loans to SC entrepreneurs, reducing the collateral burden."
+    ],
+    "documentsRequired": [
+      "Caste certificate",
+      "Udyam",
+      "bank loan documents"
+    ],
+    "officialUrl": "https://www.msje.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH071",
+    "name": "Women Entrepreneurship Platform",
+    "category": "Women Enterprise",
+    "level": "Central",
+    "ministryAgency": "NITI Aayog",
+    "ministry": "NITI Aayog",
+    "targetApplicant": "Women entrepreneurs",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited",
+      "SHG/FPO"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "Women"
+    ],
+    "promoterFit": [
+      "Women"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Registration on WEP portal; business profile",
+    "notes": "Registration on WEP portal; business profile",
+    "benefits": [
+      "Platform for mentoring, networking, funding connections and training for women entrepreneurs (not a direct grant)."
+    ],
+    "documentsRequired": [
+      "Registration on WEP portal",
+      "business profile"
+    ],
+    "officialUrl": "https://wep.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH072",
+    "name": "Mahila Samriddhi",
+    "category": "Women Microfinance",
+    "level": "Central",
+    "ministryAgency": "NSFDC / NBCFDC channel partners",
+    "ministry": "NSFDC / NBCFDC channel partners",
+    "targetApplicant": "Women micro-entrepreneurs",
+    "eligibleEntity": [
+      "Individual",
+      "SHG/FPO"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "Women"
+    ],
+    "promoterFit": [
+      "Women"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "KYC; income/caste certificate; SHG details",
+    "notes": "KYC; income/caste certificate; SHG details",
+    "benefits": [
+      "Micro-finance loans to women for small income-generating activities via channel partners. VERIFY implementing agency and limits."
+    ],
+    "documentsRequired": [
+      "KYC",
+      "income/caste certificate",
+      "SHG details"
+    ],
+    "officialUrl": "https://nbcfdc.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH073",
+    "name": "SIDBI Udyami Mitra Loan Support",
+    "category": "Credit Access",
+    "level": "Central",
+    "ministryAgency": "SIDBI",
+    "ministry": "SIDBI",
+    "targetApplicant": "MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Working Capital",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; KYC; financials; project report",
+    "notes": "Udyam; KYC; financials; project report",
+    "benefits": [
+      "Online loan application and tracking portal connecting MSMEs to banks and financial institutions. (Replaces duplicate SMILE entry.)"
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "KYC",
+      "financials",
+      "project report"
+    ],
+    "officialUrl": "https://udyamimitra.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH074",
+    "name": "SIDBI Make in India Soft Loan Fund (SMILE)",
+    "category": "Soft Loan",
+    "level": "Central",
+    "ministryAgency": "SIDBI",
+    "ministry": "SIDBI",
+    "targetApplicant": "MSMEs / manufacturers",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; project report; financials",
+    "notes": "Udyam; project report; financials",
+    "benefits": [
+      "Soft loan (quasi-equity) support for MSMEs under SIDBI's Make in India initiative. VERIFY current availability."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "project report",
+      "financials"
+    ],
+    "officialUrl": "https://www.sidbi.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH075",
+    "name": "RoDTEP",
+    "category": "Export Incentive",
+    "level": "Central",
+    "ministryAgency": "DGFT / CBIC",
+    "ministry": "DGFT / CBIC",
+    "targetApplicant": "Exporters",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "IEC",
+    "mustHaveReg": "IEC",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Export",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "IEC; GST; shipping bills; export invoices",
+    "notes": "IEC; GST; shipping bills; export invoices",
+    "benefits": [
+      "Refund of embedded central/state taxes and levies on exported goods as scrips/credit."
+    ],
+    "documentsRequired": [
+      "IEC",
+      "GST",
+      "shipping bills",
+      "export invoices"
+    ],
+    "officialUrl": "https://www.dgft.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH076",
+    "name": "RoSCTL",
+    "category": "Export Incentive",
+    "level": "Central",
+    "ministryAgency": "Ministry of Textiles / DGFT",
+    "ministry": "Ministry of Textiles / DGFT",
+    "targetApplicant": "Apparel and made-up exporters",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Textile"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "IEC",
+    "mustHaveReg": "IEC",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Export",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "IEC; GST; shipping bills",
+    "notes": "IEC; GST; shipping bills",
+    "benefits": [
+      "Rebate of state and central taxes/levies on garment and made-up exports. VERIFY extension period."
+    ],
+    "documentsRequired": [
+      "IEC",
+      "GST",
+      "shipping bills"
+    ],
+    "officialUrl": "https://www.dgft.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH077",
+    "name": "Market Access Initiative",
+    "category": "Export Promotion",
+    "level": "Central",
+    "ministryAgency": "Dept of Commerce",
+    "ministry": "Dept of Commerce",
+    "targetApplicant": "Exporters via EPCs / associations",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited",
+      "Trust/Society"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "IEC",
+    "mustHaveReg": "IEC",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Export",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "IEC; EPC/association membership; event details",
+    "notes": "IEC; EPC/association membership; event details",
+    "benefits": [
+      "Assistance for market studies, fairs and promotion abroad, mostly routed via Export Promotion Councils."
+    ],
+    "documentsRequired": [
+      "IEC",
+      "EPC/association membership",
+      "event details"
+    ],
+    "officialUrl": "https://commerce.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH078",
+    "name": "District as Export Hub",
+    "category": "Export Promotion",
+    "level": "Central",
+    "ministryAgency": "DGFT",
+    "ministry": "DGFT",
+    "targetApplicant": "District producers and exporters",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited",
+      "SHG/FPO",
+      "Cooperative"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Export",
+      "Certification"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "District Export Action Plan participation; IEC (for exporting)",
+    "notes": "District Export Action Plan participation; IEC (for exporting)",
+    "benefits": [
+      "District-level export handholding, product identification and capacity building."
+    ],
+    "documentsRequired": [
+      "District Export Action Plan participation",
+      "IEC (for exporting)"
+    ],
+    "officialUrl": "https://www.dgft.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH079",
+    "name": "Export Promotion Capital Goods",
+    "category": "Export Incentive",
+    "level": "Central",
+    "ministryAgency": "DGFT",
+    "ministry": "DGFT",
+    "targetApplicant": "Manufacturer exporters",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "IEC",
+    "mustHaveReg": "IEC",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Export",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "IEC; machinery invoices; export obligation undertaking",
+    "notes": "IEC; machinery invoices; export obligation undertaking",
+    "benefits": [
+      "EPCG authorisation: import capital goods at zero customs duty against an export obligation (6x duty saved over 6 years)."
+    ],
+    "documentsRequired": [
+      "IEC",
+      "machinery invoices",
+      "export obligation undertaking"
+    ],
+    "officialUrl": "https://www.dgft.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH080",
+    "name": "Transport & Marketing Assistance",
+    "category": "Export Promotion",
+    "level": "Central",
+    "ministryAgency": "Dept of Commerce",
+    "ministry": "Dept of Commerce",
+    "targetApplicant": "Exporters of specified agri products",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited",
+      "Cooperative",
+      "SHG/FPO"
+    ],
+    "sectorFit": [
+      "Agri",
+      "Food Processing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "IEC",
+    "mustHaveReg": "IEC",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Export",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 5.0,
+    "docsNotes": "IEC; shipping documents; freight invoices",
+    "notes": "IEC; shipping documents; freight invoices",
+    "benefits": [
+      "Freight and marketing assistance for specified agricultural product exports. VERIFY whether currently operational."
+    ],
+    "documentsRequired": [
+      "IEC",
+      "shipping documents",
+      "freight invoices"
+    ],
+    "officialUrl": "https://commerce.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH081",
+    "name": "PM ELI for MSME hiring",
+    "category": "Employment Incentive",
+    "level": "Central",
+    "ministryAgency": "Ministry of Labour / EPFO",
+    "ministry": "Ministry of Labour / EPFO",
+    "targetApplicant": "Employers creating new jobs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "EPFO registration; Udyam; employee UAN details",
+    "notes": "EPFO registration; Udyam; employee UAN details",
+    "benefits": [
+      "Employment-linked incentive: employer support up to Rs 3,000/month per new hire",
+      "first-time employees receive a one-month wage incentive (scheme period 2025-2027). VERIFY."
+    ],
+    "documentsRequired": [
+      "EPFO registration",
+      "Udyam",
+      "employee UAN details"
+    ],
+    "officialUrl": "https://pmvbry.labour.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH082",
+    "name": "Credit Guarantee Scheme for Startups (CGSS)",
+    "category": "Startup Credit",
+    "level": "Central",
+    "ministryAgency": "DPIIT / SIDBI",
+    "ministry": "DPIIT / SIDBI",
+    "targetApplicant": "DPIIT startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Loan",
+      "Working Capital",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 100000000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "DPIIT certificate; loan application; financials",
+    "notes": "DPIIT certificate; loan application; financials",
+    "benefits": [
+      "Credit guarantee for collateral-free loans to DPIIT-recognised startups from member lenders (cover cap per borrower - VERIFY)."
+    ],
+    "documentsRequired": [
+      "DPIIT certificate",
+      "loan application",
+      "financials"
+    ],
+    "officialUrl": "https://www.startupindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH083",
+    "name": "Fund of Funds for Startups (FFS)",
+    "category": "Venture Funding",
+    "level": "Central",
+    "ministryAgency": "SIDBI / DPIIT",
+    "ministry": "SIDBI / DPIIT",
+    "targetApplicant": "DPIIT startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "DPIIT; pitch deck; investor presentation",
+    "notes": "DPIIT; pitch deck; investor presentation",
+    "benefits": [
+      "Government corpus invests in SEBI-registered AIFs which invest in startups",
+      "startups approach the funds (no direct grant)."
+    ],
+    "documentsRequired": [
+      "DPIIT",
+      "pitch deck",
+      "investor presentation"
+    ],
+    "officialUrl": "https://www.sidbi.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH084",
+    "name": "Startup India Income Tax Exemption (80-IAC)",
+    "category": "Tax Benefit",
+    "level": "Central",
+    "ministryAgency": "DPIIT / CBDT",
+    "ministry": "DPIIT / CBDT",
+    "targetApplicant": "DPIIT startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 8.0,
+    "docsNotes": "DPIIT; Inter-Ministerial Board certificate; ITR; incorporation proof",
+    "notes": "DPIIT; Inter-Ministerial Board certificate; ITR; incorporation proof",
+    "benefits": [
+      "Income-tax holiday for 3 consecutive years out of the first 10 for eligible startups (turnover under Rs 100 crore)."
+    ],
+    "documentsRequired": [
+      "DPIIT",
+      "Inter-Ministerial Board certificate",
+      "ITR",
+      "incorporation proof"
+    ],
+    "officialUrl": "https://www.startupindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH085",
+    "name": "Startup IPR Fee Rebate",
+    "category": "IP Support",
+    "level": "Central",
+    "ministryAgency": "DPIIT / IPO",
+    "ministry": "DPIIT / IPO",
+    "targetApplicant": "DPIIT startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Certification",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "DPIIT certificate; patent/trademark filing documents",
+    "notes": "DPIIT certificate; patent/trademark filing documents",
+    "benefits": [
+      "80% rebate on patent filing fees and 50% on trademark filing fees for recognised startups."
+    ],
+    "documentsRequired": [
+      "DPIIT certificate",
+      "patent/trademark filing documents"
+    ],
+    "officialUrl": "https://www.startupindia.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH086",
+    "name": "Public Procurement Relaxation for Startups",
+    "category": "Procurement",
+    "level": "Central",
+    "ministryAgency": "DPIIT / GeM",
+    "ministry": "DPIIT / GeM",
+    "targetApplicant": "DPIIT startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Procurement"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "DPIIT; GeM profile; product details",
+    "notes": "DPIIT; GeM profile; product details",
+    "benefits": [
+      "Exemption from prior experience and turnover requirements in government tenders for recognised startups."
+    ],
+    "documentsRequired": [
+      "DPIIT",
+      "GeM profile",
+      "product details"
+    ],
+    "officialUrl": "https://gem.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH087",
+    "name": "GeM Seller Registration",
+    "category": "Market Access",
+    "level": "Central",
+    "ministryAgency": "GeM",
+    "ministry": "GeM",
+    "targetApplicant": "Sellers to government",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Procurement"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "PAN; Aadhaar; bank account; Udyam/GST (as applicable); product catalogue",
+    "notes": "PAN; Aadhaar; bank account; Udyam/GST (as applicable); product catalogue",
+    "benefits": [
+      "Register as a seller on Government e-Marketplace to supply to central and state departments."
+    ],
+    "documentsRequired": [
+      "PAN",
+      "Aadhaar",
+      "bank account",
+      "Udyam/GST (as applicable)",
+      "product catalogue"
+    ],
+    "officialUrl": "https://gem.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH088",
+    "name": "Public Procurement Policy for MSEs",
+    "category": "Procurement",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "Micro and small enterprises",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Women",
+      "SC",
+      "ST"
+    ],
+    "promoterFit": [
+      "General",
+      "Women",
+      "SC",
+      "ST"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Procurement"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; GeM/NSIC registration; product listing",
+    "notes": "Udyam; GeM/NSIC registration; product listing",
+    "benefits": [
+      "Central ministries target 25% annual purchases from MSEs, with sub-targets of 4% for SC/ST-owned and 3% for women-owned MSEs."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GeM/NSIC registration",
+      "product listing"
+    ],
+    "officialUrl": "https://msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH089",
+    "name": "TReDS Invoice Discounting",
+    "category": "Working Capital",
+    "level": "Central",
+    "ministryAgency": "RBI-approved TReDS platforms",
+    "ministry": "RBI-approved TReDS platforms",
+    "targetApplicant": "MSME suppliers to large buyers",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Working Capital"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; GST; PAN; invoice details; platform onboarding",
+    "notes": "Udyam; GST; PAN; invoice details; platform onboarding",
+    "benefits": [
+      "Sell invoices on TReDS platforms to get early payment from financiers without collateral."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "GST",
+      "PAN",
+      "invoice details",
+      "platform onboarding"
+    ],
+    "officialUrl": "https://www.rbi.org.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH090",
+    "name": "MSME Samadhaan Delayed Payment",
+    "category": "Dispute Resolution",
+    "level": "Central",
+    "ministryAgency": "Ministry of MSME",
+    "ministry": "Ministry of MSME",
+    "targetApplicant": "MSMEs with unpaid dues",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Working Capital"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "Udyam; invoices; purchase orders; correspondence",
+    "notes": "Udyam; invoices; purchase orders; correspondence",
+    "benefits": [
+      "File delayed-payment claims against buyers",
+      "MSMED Act provides statutory interest on dues beyond the agreed/45-day period."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "invoices",
+      "purchase orders",
+      "correspondence"
+    ],
+    "officialUrl": "https://samadhaan.msme.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH091",
+    "name": "FPO Promotion Scheme (10,000 FPOs)",
+    "category": "Agri Collective",
+    "level": "Central",
+    "ministryAgency": "DA&FW / SFAC / NABARD",
+    "ministry": "DA&FW / SFAC / NABARD",
+    "targetApplicant": "Farmer Producer Organisations",
+    "eligibleEntity": [
+      "SHG/FPO",
+      "Cooperative",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Agri"
+    ],
+    "promoterCategoryFit": [
+      "Farmer",
+      "FPO",
+      "General"
+    ],
+    "promoterFit": [
+      "Farmer",
+      "FPO",
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 8.0,
+    "docsNotes": "FPO registration; member list; business plan; bank account",
+    "notes": "FPO registration; member list; business plan; bank account",
+    "benefits": [
+      "Handholding, up to about Rs 18 lakh support over 3 years, matching equity grant and credit guarantee for FPOs."
+    ],
+    "documentsRequired": [
+      "FPO registration",
+      "member list",
+      "business plan",
+      "bank account"
+    ],
+    "officialUrl": "https://www.sfacindia.com",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH092",
+    "name": "National Handloom Development Programme",
+    "category": "Handloom",
+    "level": "Central",
+    "ministryAgency": "Ministry of Textiles",
+    "ministry": "Ministry of Textiles",
+    "targetApplicant": "Handloom weavers and agencies",
+    "eligibleEntity": [
+      "Individual",
+      "SHG/FPO",
+      "Cooperative",
+      "Trust/Society"
+    ],
+    "sectorFit": [
+      "Textile"
+    ],
+    "promoterCategoryFit": [
+      "Artisan",
+      "General"
+    ],
+    "promoterFit": [
+      "Artisan",
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Subsidy",
+      "Grant",
+      "Loan"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Weaver ID card; Aadhaar; bank account; society registration",
+    "notes": "Weaver ID card; Aadhaar; bank account; society registration",
+    "benefits": [
+      "Support for looms, raw material, design, marketing and Weaver MUDRA loans."
+    ],
+    "documentsRequired": [
+      "Weaver ID card",
+      "Aadhaar",
+      "bank account",
+      "society registration"
+    ],
+    "officialUrl": "https://handlooms.nic.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH093",
+    "name": "Comprehensive Handicraft Cluster Development",
+    "category": "Handicraft",
+    "level": "Central",
+    "ministryAgency": "Development Commissioner (Handicrafts)",
+    "ministry": "Development Commissioner (Handicrafts)",
+    "targetApplicant": "Artisan clusters",
+    "eligibleEntity": [
+      "Individual",
+      "SHG/FPO",
+      "Cooperative",
+      "Trust/Society"
+    ],
+    "sectorFit": [
+      "General",
+      "Textile"
+    ],
+    "promoterCategoryFit": [
+      "Artisan",
+      "General"
+    ],
+    "promoterFit": [
+      "Artisan",
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "All",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Grant",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Artisan card; cluster details; SPV/society documents",
+    "notes": "Artisan card; cluster details; SPV/society documents",
+    "benefits": [
+      "Grants for common facility centres, design, tools and market linkage in handicraft clusters."
+    ],
+    "documentsRequired": [
+      "Artisan card",
+      "cluster details",
+      "SPV/society documents"
+    ],
+    "officialUrl": "https://handicrafts.nic.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH094",
+    "name": "Elevate Karnataka Startup Grant",
+    "category": "Startup Grant",
+    "level": "State",
+    "ministryAgency": "Karnataka Innovation & Technology Society",
+    "ministry": "Karnataka Innovation & Technology Society",
+    "targetApplicant": "Karnataka tech startups",
+    "eligibleEntity": [
+      "Private Limited",
+      "LLP",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "Technology",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "promoterFit": [
+      "General",
+      "Startup Founder"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "Karnataka",
+    "mustHaveRegn": "DPIIT",
+    "mustHaveReg": "DPIIT",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Grant",
+      "Innovation"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 8.0,
+    "docsNotes": "DPIIT; Karnataka registration; pitch deck",
+    "notes": "DPIIT; Karnataka registration; pitch deck",
+    "benefits": [
+      "Grant-in-aid (up to about Rs 50 lakh, varies by cohort) for early-stage startups in Karnataka. VERIFY current call."
+    ],
+    "documentsRequired": [
+      "DPIIT",
+      "Karnataka registration",
+      "pitch deck"
+    ],
+    "officialUrl": "https://startup.karnataka.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH095",
+    "name": "Karnataka Industrial Policy Capital Subsidy",
+    "category": "MSME Subsidy",
+    "level": "State",
+    "ministryAgency": "Dept of Industries & Commerce, Karnataka",
+    "ministry": "Dept of Industries & Commerce, Karnataka",
+    "targetApplicant": "Karnataka MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "Manufacturing",
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Karnataka",
+    "mustHaveRegn": "Udyam",
+    "mustHaveReg": "Udyam",
+    "preferredRegn": "GST",
+    "preferredReg": "GST",
+    "fundingFit": [
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Udyam; project report; term loan sanction; investment proof",
+    "notes": "Udyam; project report; term loan sanction; investment proof",
+    "benefits": [
+      "Investment/capital subsidy and incentives for new and expanding units under the state industrial policy. VERIFY policy period."
+    ],
+    "documentsRequired": [
+      "Udyam",
+      "project report",
+      "term loan sanction",
+      "investment proof"
+    ],
+    "officialUrl": "https://industries.karnataka.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH096",
+    "name": "KSFC Loan for MSMEs",
+    "category": "State Finance",
+    "level": "State",
+    "ministryAgency": "Karnataka State Financial Corporation",
+    "ministry": "Karnataka State Financial Corporation",
+    "targetApplicant": "Karnataka MSMEs",
+    "eligibleEntity": [
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "New",
+      "Existing",
+      "Growth"
+    ],
+    "stateFilter": "Karnataka",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Capex",
+      "Working Capital"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 6.0,
+    "docsNotes": "KYC; project report; financials; collateral/security as applicable",
+    "notes": "KYC; project report; financials; collateral/security as applicable",
+    "benefits": [
+      "Term loans for industrial, service and trade units from the state financial corporation."
+    ],
+    "documentsRequired": [
+      "KYC",
+      "project report",
+      "financials",
+      "collateral/security as applicable"
+    ],
+    "officialUrl": "https://www.ksfc.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH097",
+    "name": "Maharashtra CMEGP",
+    "category": "Self Employment",
+    "level": "State",
+    "ministryAgency": "MSME Dept / DIC, Maharashtra",
+    "ministry": "MSME Dept / DIC, Maharashtra",
+    "targetApplicant": "New entrepreneurs in Maharashtra",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "SHG/FPO",
+      "Cooperative"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "Maharashtra",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 5000000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Aadhaar; PAN; project report; qualification proof; domicile",
+    "notes": "Aadhaar; PAN; project report; qualification proof; domicile",
+    "benefits": [
+      "Chief Minister's Employment Generation Programme: bank loan with margin-money subsidy for new micro units (structure similar to PMEGP). VERIFY limits."
+    ],
+    "documentsRequired": [
+      "Aadhaar",
+      "PAN",
+      "project report",
+      "qualification proof",
+      "domicile"
+    ],
+    "officialUrl": "https://cmegp.maharashtra.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH098",
+    "name": "Tamil Nadu NEEDS",
+    "category": "Entrepreneurship",
+    "level": "State",
+    "ministryAgency": "Dept of MSME, Tamil Nadu",
+    "ministry": "Dept of MSME, Tamil Nadu",
+    "targetApplicant": "First-generation entrepreneurs in Tamil Nadu",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "LLP",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "Tamil Nadu",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy",
+      "Capex"
+    ],
+    "minProject": 0.0,
+    "maxProject": 0.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Degree/diploma; age proof; project report; bank loan sanction",
+    "notes": "Degree/diploma; age proof; project report; bank loan sanction",
+    "benefits": [
+      "New Entrepreneur-cum-Enterprise Development Scheme: capital subsidy (about 25%, capped) plus interest subvention for first-generation entrepreneurs. VERIFY."
+    ],
+    "documentsRequired": [
+      "Degree/diploma",
+      "age proof",
+      "project report",
+      "bank loan sanction"
+    ],
+    "officialUrl": "https://www.msmeonline.tn.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH099",
+    "name": "Tamil Nadu UYEGP",
+    "category": "Self Employment",
+    "level": "State",
+    "ministryAgency": "Dept of MSME, Tamil Nadu",
+    "ministry": "Dept of MSME, Tamil Nadu",
+    "targetApplicant": "Unemployed youth in Tamil Nadu",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership"
+    ],
+    "sectorFit": [
+      "General"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New"
+    ],
+    "stateFilter": "Tamil Nadu",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 1500000.0,
+    "baseWeight": 7.0,
+    "docsNotes": "Age 18-45; education proof; community certificate; project report",
+    "notes": "Age 18-45; education proof; community certificate; project report",
+    "benefits": [
+      "Unemployed Youth Employment Generation Programme: bank loan with 25% subsidy (capped) for new micro units. VERIFY."
+    ],
+    "documentsRequired": [
+      "Age 18-45",
+      "education proof",
+      "community certificate",
+      "project report"
+    ],
+    "officialUrl": "https://www.msmeonline.tn.gov.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  },
+  {
+    "schemeId": "SCH100",
+    "name": "UP ODOP Margin Money Scheme",
+    "category": "Self Employment",
+    "level": "State",
+    "ministryAgency": "Dept of MSME & Export Promotion, Uttar Pradesh",
+    "ministry": "Dept of MSME & Export Promotion, Uttar Pradesh",
+    "targetApplicant": "ODOP entrepreneurs in Uttar Pradesh",
+    "eligibleEntity": [
+      "Individual",
+      "Proprietorship",
+      "Partnership",
+      "Private Limited"
+    ],
+    "sectorFit": [
+      "General",
+      "Manufacturing"
+    ],
+    "promoterCategoryFit": [
+      "General"
+    ],
+    "promoterFit": [
+      "General"
+    ],
+    "stageFit": [
+      "Idea",
+      "New",
+      "Existing"
+    ],
+    "stateFilter": "Uttar Pradesh",
+    "mustHaveRegn": "None",
+    "mustHaveReg": "None",
+    "preferredRegn": "Udyam",
+    "preferredReg": "Udyam",
+    "fundingFit": [
+      "Loan",
+      "Subsidy"
+    ],
+    "minProject": 0.0,
+    "maxProject": 2500000.0,
+    "baseWeight": 8.0,
+    "docsNotes": "Aadhaar; PAN; project report; ODOP trade proof; bank loan documents",
+    "notes": "Aadhaar; PAN; project report; ODOP trade proof; bank loan documents",
+    "benefits": [
+      "Loan up to about Rs 25 lakh with margin-money subsidy (about 25%, capped) for One District One Product units. VERIFY."
+    ],
+    "documentsRequired": [
+      "Aadhaar",
+      "PAN",
+      "project report",
+      "ODOP trade proof",
+      "bank loan documents"
+    ],
+    "officialUrl": "https://odopup.in",
+    "isActive": true,
+    "isPublished": true,
+    "isComplete": true
+  }
+]

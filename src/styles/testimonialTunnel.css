@@ -1,0 +1,696 @@
+/* ==========================================================================
+   GROWTHORA CLIENT VIDEO TESTIMONIALS — 3D CURVED CARD TUNNEL EXPERIENCE
+   ========================================================================== */
+
+/* Section Outer Container */
+.tt-testimonial-section {
+  position: relative;
+  width: 100%;
+  background: #FFF8F2;
+  padding: 64px 0 52px 0;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 1. Section Header */
+.tt-head-wrap {
+  text-align: center;
+  max-width: 840px;
+  margin: 0 auto 36px auto;
+  padding: 0 24px;
+  position: relative;
+  z-index: 20;
+}
+
+/* Badge */
+.tt-section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #FFFFFF;
+  border: 1.5px solid #FFD8B8;
+  padding: 6px 18px;
+  border-radius: 50px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 14px rgba(255, 105, 0, 0.08);
+}
+
+.tt-badge-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FF6900;
+}
+
+.tt-badge-text {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #350D46;
+}
+
+/* Main Heading */
+.tt-main-heading {
+  font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-weight: 800;
+  color: #350D46;
+  line-height: 1.22;
+  letter-spacing: -0.6px;
+  margin: 0 0 14px 0;
+}
+
+.tt-heading-highlight {
+  position: relative;
+  display: inline-block;
+  color: #FF6900;
+  white-space: nowrap;
+}
+
+.tt-heading-underline {
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 14px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* Subtitle */
+.tt-subtitle {
+  font-size: clamp(1rem, 1.4vw, 1.12rem);
+  color: #7D687A;
+  font-weight: 450;
+  line-height: 1.6;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* 2. 3D Curved Tunnel Stage */
+.tt-stage-container {
+  position: relative;
+  width: 100%;
+  max-width: 1540px;
+  height: 520px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1600px;
+  perspective-origin: 50% 50%;
+  cursor: grab;
+  /* Edge fade for smooth infinite tunnel feel */
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 7%,
+    black 93%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 7%,
+    black 93%,
+    transparent 100%
+  );
+}
+
+.tt-stage-container:active {
+  cursor: grabbing;
+}
+
+/* Background Perspective Arches SVG */
+.tt-bg-perspective-curves {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Minimal Glowing Elliptical Platform beneath cards */
+.tt-elliptical-platform {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 720px;
+  height: 140px;
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(255, 105, 0, 0.24) 0%,
+    rgba(255, 216, 184, 0.38) 35%,
+    rgba(255, 248, 242, 0) 70%
+  );
+  border-radius: 50%;
+  filter: blur(16px);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* 3D Track */
+.tt-tunnel-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-style: preserve-3d;
+  z-index: 10;
+}
+
+/* Card Wrapper in 3D Space */
+.tt-card-wrapper {
+  position: absolute;
+  width: 290px;
+  height: 440px;
+  transform-style: preserve-3d;
+  will-change: transform, opacity, filter;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.65s ease,
+    filter 0.65s ease;
+  outline: none;
+}
+
+/* Active Center Card Enhancements */
+.tt-card-wrapper.is-active-center {
+  filter: none !important;
+}
+
+.tt-card-wrapper.is-active-center .tt-card {
+  box-shadow: 0 28px 60px -14px rgba(53, 13, 70, 0.18),
+    0 14px 28px -8px rgba(255, 105, 0, 0.16),
+    0 0 0 1.5px rgba(255, 105, 0, 0.28);
+}
+
+.tt-card-wrapper.is-active-center:hover .tt-card {
+  transform: translateY(-4px);
+  box-shadow: 0 32px 70px -14px rgba(53, 13, 70, 0.22),
+    0 16px 32px -8px rgba(255, 105, 0, 0.22);
+}
+
+/* Side Cards Hover Hint */
+.tt-card-wrapper.is-side-card:hover {
+  filter: brightness(1.02) !important;
+}
+
+/* Main Card Body */
+.tt-card {
+  width: 100%;
+  height: 100%;
+  background: #FFFFFF;
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid rgba(255, 230, 215, 0.85);
+  box-shadow: 0 16px 36px -10px rgba(53, 13, 70, 0.12),
+    0 6px 18px -6px rgba(255, 105, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  position: relative;
+}
+
+/* 3. Top Poster Area */
+.tt-card-poster {
+  position: relative;
+  width: 100%;
+  height: 275px;
+  background: #250A32;
+  overflow: hidden;
+}
+
+.tt-poster-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.5s ease;
+}
+
+.tt-card-wrapper:hover .tt-poster-img {
+  transform: scale(1.04);
+}
+
+/* Dark Gradient Vignette at Bottom of Photo */
+.tt-poster-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 55%;
+  background: linear-gradient(
+    to top,
+    rgba(25, 7, 34, 0.85) 0%,
+    rgba(25, 7, 34, 0.3) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Top Right Duration Pill */
+.tt-duration-pill {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(22, 10, 30, 0.68);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  padding: 4px 10px;
+  border-radius: 14px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  z-index: 5;
+}
+
+/* Frosted Glass Play Button */
+.tt-play-btn {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  color: #FF6900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+    background 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+  z-index: 5;
+  padding: 0;
+}
+
+.tt-play-btn svg {
+  margin-left: 3px; /* visual center for play icon */
+}
+
+.tt-card-wrapper:hover .tt-play-btn {
+  transform: translate(-50%, -50%) scale(1.12);
+  background: #FF6900;
+  color: #FFFFFF;
+  border-color: #FF8C42;
+  box-shadow: 0 10px 28px rgba(255, 105, 0, 0.45);
+}
+
+/* Bottom Left Quote Tag "Client Testimonial" */
+.tt-quote-tag {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(90deg, #350D46 0%, #521868 100%);
+  color: #FFFFFF;
+  padding: 6px 14px 6px 12px;
+  border-radius: 0 14px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 5;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.tt-quote-symbol {
+  color: #FF8C42;
+  font-size: 1.15rem;
+  line-height: 1;
+  font-family: Georgia, serif;
+  font-weight: 700;
+}
+
+.tt-quote-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: capitalize;
+}
+
+/* 4. Bottom Info Area */
+.tt-card-info {
+  padding: 16px 20px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  position: relative;
+  background: #FFFFFF;
+}
+
+/* Category Row */
+.tt-category-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #FF6900;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  margin-bottom: 4px;
+}
+
+.tt-category-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Client Name */
+.tt-client-name {
+  font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #350D46;
+  margin: 0 0 2px 0;
+  line-height: 1.25;
+  letter-spacing: -0.2px;
+}
+
+/* Company / Subtitle */
+.tt-client-company {
+  font-size: 0.86rem;
+  color: #7D6B7A;
+  font-weight: 500;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 190px;
+}
+
+/* Bottom Right Arrow Action Button */
+.tt-arrow-action-btn {
+  position: absolute;
+  bottom: 18px;
+  right: 18px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #FF6900;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 12px rgba(255, 105, 0, 0.3);
+}
+
+.tt-card-wrapper:hover .tt-arrow-action-btn {
+  background: #E05800;
+  transform: scale(1.08) translate(1px, -1px);
+  box-shadow: 0 6px 16px rgba(255, 105, 0, 0.45);
+}
+
+/* 5. Minimal Bottom Navigation Controls */
+.tt-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+  position: relative;
+  z-index: 30;
+}
+
+/* Navigation Arrow Buttons */
+.tt-nav-arrow-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1.5px solid #FFD8B8;
+  color: #350D46;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(53, 13, 70, 0.06);
+  padding: 0;
+}
+
+.tt-nav-arrow-btn:hover {
+  border-color: #FF6900;
+  color: #FF6900;
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(255, 105, 0, 0.18);
+}
+
+.tt-nav-arrow-btn:active {
+  transform: scale(0.96);
+}
+
+/* Pagination Dots Wrapper */
+.tt-pagination-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  background: rgba(255, 233, 214, 0.55);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 216, 184, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.tt-page-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #FFD8B8;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.tt-page-dot:hover {
+  background: #FF8C42;
+}
+
+.tt-page-dot.is-active {
+  width: 24px;
+  border-radius: 6px;
+  background: #FF6900;
+  box-shadow: 0 2px 8px rgba(255, 105, 0, 0.35);
+}
+
+/* Autoplay Play/Pause Toggle */
+.tt-autoplay-toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1.5px solid #FFD8B8;
+  color: #7D687A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  padding: 0;
+  margin-left: 4px;
+}
+
+.tt-autoplay-toggle:hover {
+  border-color: #FF6900;
+  color: #FF6900;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN SYSTEM (BREAKPOINTS)
+   ========================================================================== */
+
+/* Laptop / Medium Desktops (1024px – 1280px) */
+@media (max-width: 1280px) {
+  .tt-stage-container {
+    height: 490px;
+    perspective: 1400px;
+  }
+
+  .tt-card-wrapper {
+    width: 275px;
+    height: 420px;
+  }
+
+  .tt-card-poster {
+    height: 260px;
+  }
+
+  .tt-client-name {
+    font-size: 1.18rem;
+  }
+
+  .tt-elliptical-platform {
+    width: 600px;
+    height: 120px;
+  }
+}
+
+/* Tablets (769px – 1023px) */
+@media (max-width: 1023px) {
+  .tt-testimonial-section {
+    padding: 52px 0 44px 0;
+  }
+
+  .tt-stage-container {
+    height: 470px;
+    perspective: 1200px;
+  }
+
+  .tt-card-wrapper {
+    width: 260px;
+    height: 400px;
+  }
+
+  .tt-card-poster {
+    height: 245px;
+  }
+
+  .tt-client-name {
+    font-size: 1.12rem;
+  }
+
+  .tt-category-row {
+    font-size: 0.75rem;
+  }
+
+  .tt-elliptical-platform {
+    width: 500px;
+    height: 100px;
+  }
+}
+
+/* Mobile Devices (≤ 768px) */
+@media (max-width: 768px) {
+  .tt-testimonial-section {
+    padding: 44px 0 36px 0;
+  }
+
+  .tt-head-wrap {
+    margin-bottom: 26px;
+    padding: 0 16px;
+  }
+
+  .tt-main-heading {
+    font-size: 1.85rem;
+  }
+
+  .tt-subtitle {
+    font-size: 0.94rem;
+  }
+
+  .tt-stage-container {
+    height: 440px;
+    perspective: 1000px;
+    /* Broader mask so side peek cards are visible */
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      black 4%,
+      black 96%,
+      transparent 100%
+    );
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      black 4%,
+      black 96%,
+      transparent 100%
+    );
+  }
+
+  .tt-card-wrapper {
+    width: 250px;
+    height: 390px;
+  }
+
+  .tt-card-poster {
+    height: 240px;
+  }
+
+  .tt-client-name {
+    font-size: 1.1rem;
+  }
+
+  .tt-elliptical-platform {
+    width: 380px;
+    height: 80px;
+  }
+
+  .tt-controls-bar {
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .tt-nav-arrow-btn {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* Small Mobile (≤ 480px) */
+@media (max-width: 480px) {
+  .tt-stage-container {
+    height: 420px;
+    perspective: 850px;
+  }
+
+  .tt-card-wrapper {
+    width: 235px;
+    height: 375px;
+  }
+
+  .tt-card-poster {
+    height: 230px;
+  }
+
+  .tt-play-btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  .tt-client-name {
+    font-size: 1.05rem;
+  }
+
+  .tt-card-info {
+    padding: 12px 14px 14px 14px;
+  }
+
+  .tt-arrow-action-btn {
+    bottom: 14px;
+    right: 14px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .tt-page-dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  .tt-page-dot.is-active {
+    width: 18px;
+  }
+}
