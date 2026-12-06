@@ -74,6 +74,9 @@ export const metadata: Metadata = {
     shortcut: [{ url: "/favicon.ico", type: "image/x-icon" }],
     apple: [{ url: "/favicon.png", type: "image/png", sizes: "64x64" }],
   },
+  verification: {
+    google: "ocH-dwQhGP6SvXcL3qUUXzRzs_QcvQ9k-UVQG2y7U_w",
+  },
   robots: { index: true, follow: true },
 };
 
