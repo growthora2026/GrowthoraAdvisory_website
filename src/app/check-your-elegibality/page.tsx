@@ -23,7 +23,7 @@ const eligibilityJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'Growthora Government Scheme Eligibility Checker',
-  url: 'https://growthora.co.in/check-your-elegibality',
+  url: 'https://growthoraadvisory.com/check-your-elegibality',
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'All',
   offers: {

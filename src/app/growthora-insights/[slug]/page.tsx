@@ -34,12 +34,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = seoData ? seoData.title : ((article as any)?.title || 'Growthora Insights');
   const description = seoData ? seoData.description : ((article as any)?.description || (article as any)?.summary || '');
-  const canonical = seoData ? seoData.canonical : `https://growthora.co.in/growthora-insights/${slug}`;
+  const canonical = seoData ? seoData.canonical : `https://growthoraadvisory.com/growthora-insights/${slug}`;
 
   const rawImage = (article as any)?.image || (article as any)?.bannerImage?.url || '/services/card_reg_pvt_ltd.jpg';
   const imageUrl = rawImage.startsWith('http')
     ? rawImage
-    : `https://growthora.co.in${rawImage}`;
+    : `https://growthoraadvisory.com${rawImage}`;
 
   return {
     title: {

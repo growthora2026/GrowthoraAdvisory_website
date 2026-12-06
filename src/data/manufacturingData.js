@@ -154,7 +154,7 @@ export const MANUFACTURING_PAGE_DATA = {
 
   schemes: {
     heading: 'Schemes that fit manufacturing.',
-    allSchemesUrl: 'https://growthora.co.in/govtschemes',
+    allSchemesUrl: 'https://growthoraadvisory.com/govtschemes',
     items: [
       {
         id: 'mfg-scheme-1',
@@ -164,7 +164,7 @@ export const MANUFACTURING_PAGE_DATA = {
         authority: 'Private Investor scheme run by Zerodha.',
         coverage: 'Open pan-India.',
         amount: 'Up To INR 20 Lakh Grant',
-        externalUrl: 'https://growthora.co.in/govtschemes/young-innovators-grant',
+        externalUrl: 'https://growthoraadvisory.com/govtschemes/young-innovators-grant',
         route: '/services/finance-funding'
       },
       {
@@ -175,7 +175,7 @@ export const MANUFACTURING_PAGE_DATA = {
         authority: 'Government Authorized Incubator Scheme run by GUIITAR Council.',
         coverage: 'Open to applicants in Gujarat Only.',
         amount: 'Grant support: Up to ₹30 lakh',
-        externalUrl: 'https://growthora.co.in/govtschemes/funding-support-guj',
+        externalUrl: 'https://growthoraadvisory.com/govtschemes/funding-support-guj',
         route: '/services/finance-funding'
       },
       {

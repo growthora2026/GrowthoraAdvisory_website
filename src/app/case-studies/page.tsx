@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Business Case Studies & Client Results | Growthora",
     description:
       "Read Growthora case studies showing how businesses used funding, CGTMSE, subsidies, registrations and advisory support to solve real growth challenges.",
-    url: "https://growthora.co.in/case-studies",
+    url: "https://growthoraadvisory.com/case-studies",
     type: "website",
   },
 };
@@ -23,11 +23,11 @@ const caseStudiesJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://growthora.co.in/#organization",
+      "@id": "https://growthoraadvisory.com/#organization",
       "name": "Growthora",
       "legalName": "Growthora Advisory Private Limited",
-      "url": "https://growthora.co.in/",
-      "email": "info@growthora.co.in",
+      "url": "https://growthoraadvisory.com/",
+      "email": "info@growthoraadvisory.com",
       "telephone": "+91 90054 27979",
       "sameAs": [
         "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -39,55 +39,55 @@ const caseStudiesJsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://growthora.co.in/#website",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#website",
+      "url": "https://growthoraadvisory.com/",
       "name": "Growthora",
       "publisher": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "CollectionPage",
-      "@id": "https://growthora.co.in/case-studies#webpage",
-      "url": "https://growthora.co.in/case-studies",
+      "@id": "https://growthoraadvisory.com/case-studies#webpage",
+      "url": "https://growthoraadvisory.com/case-studies",
       "name": "Business Case Studies & Client Results | Growthora",
       "description": "Read Growthora case studies showing how businesses used funding, CGTMSE, subsidies, registrations and advisory support to solve real growth challenges.",
       "isPartOf": {
-        "@id": "https://growthora.co.in/#website"
+        "@id": "https://growthoraadvisory.com/#website"
       },
       "about": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN",
       "breadcrumb": {
-        "@id": "https://growthora.co.in/case-studies#breadcrumb"
+        "@id": "https://growthoraadvisory.com/case-studies#breadcrumb"
       },
       "mainEntity": {
-        "@id": "https://growthora.co.in/case-studies#case-list"
+        "@id": "https://growthoraadvisory.com/case-studies#case-list"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://growthora.co.in/case-studies#breadcrumb",
+      "@id": "https://growthoraadvisory.com/case-studies#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://growthora.co.in/"
+          "item": "https://growthoraadvisory.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Case Studies",
-          "item": "https://growthora.co.in/case-studies"
+          "item": "https://growthoraadvisory.com/case-studies"
         }
       ]
     },
     {
       "@type": "ItemList",
-      "@id": "https://growthora.co.in/case-studies#case-list",
+      "@id": "https://growthoraadvisory.com/case-studies#case-list",
       "name": "Growthora Case Studies",
       "numberOfItems": 6,
       "itemListElement": [

@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "About Growthora Advisory | MSME & Startup Partner",
     description:
       "Learn about Growthora Advisory, its leadership, mission, vision and approach to helping startups and MSMEs access funding, compliance and growth support.",
-    url: "https://growthora.co.in/about",
+    url: "https://growthoraadvisory.com/about",
     type: "website",
   },
 };
@@ -48,11 +48,11 @@ const aboutJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://growthora.co.in/#organization",
+      "@id": "https://growthoraadvisory.com/#organization",
       "name": "Growthora",
       "legalName": "Growthora Advisory Private Limited",
-      "url": "https://growthora.co.in/",
-      "email": "info@growthora.co.in",
+      "url": "https://growthoraadvisory.com/",
+      "email": "info@growthoraadvisory.com",
       "telephone": "+91 90054 27979",
       "sameAs": [
         "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -62,90 +62,90 @@ const aboutJsonLd = {
         "name": "India"
       },
       "founder": {
-        "@id": "https://growthora.co.in/about#nikhil-sankhala"
+        "@id": "https://growthoraadvisory.com/about#nikhil-sankhala"
       },
       "employee": [
         {
-          "@id": "https://growthora.co.in/about#nikhil-sankhala"
+          "@id": "https://growthoraadvisory.com/about#nikhil-sankhala"
         },
         {
-          "@id": "https://growthora.co.in/about#shashank-singh"
+          "@id": "https://growthoraadvisory.com/about#shashank-singh"
         },
         {
-          "@id": "https://growthora.co.in/about#raval-kunal"
+          "@id": "https://growthoraadvisory.com/about#raval-kunal"
         }
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "https://growthora.co.in/#website",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#website",
+      "url": "https://growthoraadvisory.com/",
       "name": "Growthora",
       "publisher": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "AboutPage",
-      "@id": "https://growthora.co.in/about#webpage",
-      "url": "https://growthora.co.in/about",
+      "@id": "https://growthoraadvisory.com/about#webpage",
+      "url": "https://growthoraadvisory.com/about",
       "name": "About Growthora Advisory | MSME & Startup Partner",
       "description": "Learn about Growthora Advisory, its leadership, mission, vision and approach to helping startups and MSMEs access funding, compliance and growth support.",
       "isPartOf": {
-        "@id": "https://growthora.co.in/#website"
+        "@id": "https://growthoraadvisory.com/#website"
       },
       "about": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN",
       "breadcrumb": {
-        "@id": "https://growthora.co.in/about#breadcrumb"
+        "@id": "https://growthoraadvisory.com/about#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://growthora.co.in/about#breadcrumb",
+      "@id": "https://growthoraadvisory.com/about#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://growthora.co.in/"
+          "item": "https://growthoraadvisory.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "About",
-          "item": "https://growthora.co.in/about"
+          "item": "https://growthoraadvisory.com/about"
         }
       ]
     },
     {
       "@type": "Person",
-      "@id": "https://growthora.co.in/about#nikhil-sankhala",
+      "@id": "https://growthoraadvisory.com/about#nikhil-sankhala",
       "name": "Nikhil Sankhala",
       "jobTitle": "Founder & CEO",
       "worksFor": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       }
     },
     // {
     //   "@type": "Person",
-    //   "@id": "https://growthora.co.in/about#shashank-singh",
+    //   "@id": "https://growthoraadvisory.com/about#shashank-singh",
     //   "name": "Shashank Singh",
     //   "jobTitle": "Director - Strategy",
     //   "worksFor": {
-    //     "@id": "https://growthora.co.in/#organization"
+    //     "@id": "https://growthoraadvisory.com/#organization"
     //   }
     // },
     // {
     //   "@type": "Person",
-    //   "@id": "https://growthora.co.in/about#raval-kunal",
+    //   "@id": "https://growthoraadvisory.com/about#raval-kunal",
     //   "name": "Raval Kunal",
     //   "jobTitle": "Director - Technology",
     //   "worksFor": {
-    //     "@id": "https://growthora.co.in/#organization"
+    //     "@id": "https://growthoraadvisory.com/#organization"
     //   }
     // }
   ]

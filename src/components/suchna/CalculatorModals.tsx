@@ -194,7 +194,7 @@ export function CalculatorModals({ activeModal, modalData, onClose }: Calculator
       ? `MSME Government Summit Registration - ${currentSummit.title}`
       : (modalData?.title || `Business Suchna - ${activeModal}`);
 
-    const origin = typeof window !== "undefined" ? window.location.origin : "https://growthora.co.in";
+    const origin = typeof window !== "undefined" ? window.location.origin : "https://growthoraadvisory.com";
     const sourceUrl = `${origin}/business-suchna/${slug}`;
 
     try {

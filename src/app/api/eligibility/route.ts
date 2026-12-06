@@ -81,7 +81,7 @@ export async function POST(request: Request) {
     // Email validation if provided
     const userEmail = email && typeof email === "string" && email.trim().length > 0
       ? email.trim()
-      : `${cleanPhone}@lead.growthora.co.in`;
+      : `${cleanPhone}@lead.growthoraadvisory.com`;
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
     if (email && !emailRegex.test(userEmail)) {

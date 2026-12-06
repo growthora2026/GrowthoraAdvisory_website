@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "Government Schemes for Businesses | Growthora",
     description:
       "Explore Growthora's government schemes hub for funding, subsidies, grants and support opportunities for MSMEs, startups and growing businesses in India.",
-    url: "https://growthora.co.in/govtschemes",
+    url: "https://growthoraadvisory.com/govtschemes",
     type: "website",
   },
 };
@@ -19,11 +19,11 @@ const govtschemesJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://growthora.co.in/#organization",
+      "@id": "https://growthoraadvisory.com/#organization",
       "name": "Growthora",
       "legalName": "Growthora Advisory Private Limited",
-      "url": "https://growthora.co.in/",
-      "email": "info@growthora.co.in",
+      "url": "https://growthoraadvisory.com/",
+      "email": "info@growthoraadvisory.com",
       "telephone": "+91 90054 27979",
       "sameAs": [
         "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -35,46 +35,46 @@ const govtschemesJsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://growthora.co.in/#website",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#website",
+      "url": "https://growthoraadvisory.com/",
       "name": "Growthora",
       "publisher": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "CollectionPage",
-      "@id": "https://growthora.co.in/govtschemes#webpage",
-      "url": "https://growthora.co.in/govtschemes",
+      "@id": "https://growthoraadvisory.com/govtschemes#webpage",
+      "url": "https://growthoraadvisory.com/govtschemes",
       "name": "Government Schemes for Businesses | Growthora",
       "description": "Explore Growthora's government schemes hub for funding, subsidies, grants and support opportunities for MSMEs, startups and growing businesses in India.",
       "isPartOf": {
-        "@id": "https://growthora.co.in/#website"
+        "@id": "https://growthoraadvisory.com/#website"
       },
       "about": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN",
       "breadcrumb": {
-        "@id": "https://growthora.co.in/govtschemes#breadcrumb"
+        "@id": "https://growthoraadvisory.com/govtschemes#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://growthora.co.in/govtschemes#breadcrumb",
+      "@id": "https://growthoraadvisory.com/govtschemes#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://growthora.co.in/"
+          "item": "https://growthoraadvisory.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Govt Schemes",
-          "item": "https://growthora.co.in/govtschemes"
+          "item": "https://growthoraadvisory.com/govtschemes"
         }
       ]
     }

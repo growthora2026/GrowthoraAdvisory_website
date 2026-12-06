@@ -30,11 +30,11 @@ export default function SuccessStoriesPage() {
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://growthora.co.in/#organization",
+        "@id": "https://growthoraadvisory.com/#organization",
         "name": "Growthora",
         "legalName": "Growthora Advisory Private Limited",
-        "url": "https://growthora.co.in/",
-        "email": "info@growthora.co.in",
+        "url": "https://growthoraadvisory.com/",
+        "email": "info@growthoraadvisory.com",
         "telephone": "+91 90054 27979",
         "sameAs": [
           "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -46,55 +46,55 @@ export default function SuccessStoriesPage() {
       },
       {
         "@type": "WebSite",
-        "@id": "https://growthora.co.in/#website",
-        "url": "https://growthora.co.in/",
+        "@id": "https://growthoraadvisory.com/#website",
+        "url": "https://growthoraadvisory.com/",
         "name": "Growthora",
         "publisher": {
-          "@id": "https://growthora.co.in/#organization"
+          "@id": "https://growthoraadvisory.com/#organization"
         },
         "inLanguage": "en-IN"
       },
       {
         "@type": "CollectionPage",
-        "@id": "https://growthora.co.in/success-stories#webpage",
-        "url": "https://growthora.co.in/success-stories",
+        "@id": "https://growthoraadvisory.com/success-stories#webpage",
+        "url": "https://growthoraadvisory.com/success-stories",
         "name": "Client Success Stories & Case Studies | Growthora",
         "description": "See Growthora client success stories and case studies across CGTMSE funding, Startup India, subsidies, MSME registration and business growth support.",
         "isPartOf": {
-          "@id": "https://growthora.co.in/#website"
+          "@id": "https://growthoraadvisory.com/#website"
         },
         "about": {
-          "@id": "https://growthora.co.in/#organization"
+          "@id": "https://growthoraadvisory.com/#organization"
         },
         "inLanguage": "en-IN",
         "breadcrumb": {
-          "@id": "https://growthora.co.in/success-stories#breadcrumb"
+          "@id": "https://growthoraadvisory.com/success-stories#breadcrumb"
         },
         "mainEntity": {
-          "@id": "https://growthora.co.in/success-stories#stories-list"
+          "@id": "https://growthoraadvisory.com/success-stories#stories-list"
         }
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://growthora.co.in/success-stories#breadcrumb",
+        "@id": "https://growthoraadvisory.com/success-stories#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://growthora.co.in/"
+            "item": "https://growthoraadvisory.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Success Stories",
-            "item": "https://growthora.co.in/success-stories"
+            "item": "https://growthoraadvisory.com/success-stories"
           }
         ]
       },
       {
         "@type": "ItemList",
-        "@id": "https://growthora.co.in/success-stories#stories-list",
+        "@id": "https://growthoraadvisory.com/success-stories#stories-list",
         "name": "Growthora Client Success Stories",
         "numberOfItems": 6,
         "itemListElement": [

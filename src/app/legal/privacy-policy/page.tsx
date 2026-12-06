@@ -89,7 +89,7 @@ export default function PrivacyPolicyPage() {
               <p>
                 Growthora Advisory Private Limited (&quot;we&quot;, &quot;us&quot;) is committed to protecting your
                 personal data. This policy covers all information collected when you visit{" "}
-                <span className="font-medium text-ink">www.growthora.co.in</span>.
+                <span className="font-medium text-ink">www.growthoraadvisory.com</span>.
               </p>
               <p>
                 This policy applies only to our online activities. It does not cover information
@@ -144,7 +144,7 @@ export default function PrivacyPolicyPage() {
               <Callout type="info">
                 <strong>Consent basis:</strong> We process your data only with your explicit consent.
                 You can withdraw it at any time by emailing{" "}
-                <a href="mailto:info@growthora.co.in" className="font-semibold underline">info@growthora.co.in</a>{" "}
+                <a href="mailto:info@growthoraadvisory.com" className="font-semibold underline">info@growthoraadvisory.com</a>{" "}
                 and requesting deletion or restriction.
               </Callout>
             </Section>
@@ -188,8 +188,8 @@ export default function PrivacyPolicyPage() {
               </div>
               <p>
                 To exercise any right, email{" "}
-                <a href="mailto:info@growthora.co.in" className="font-semibold text-evergreen-700 hover:text-evergreen-900 underline">
-                  info@growthora.co.in
+                <a href="mailto:info@growthoraadvisory.com" className="font-semibold text-evergreen-700 hover:text-evergreen-900 underline">
+                  info@growthoraadvisory.com
                 </a>
                 . We respond within 5 working days.
               </p>
@@ -220,10 +220,10 @@ export default function PrivacyPolicyPage() {
                 <p className="font-semibold text-ink">Questions about this policy?</p>
                 <p className="mt-1 text-[0.93rem]">Email us at:</p>
                 <a
-                  href="mailto:info@growthora.co.in"
+                  href="mailto:info@growthoraadvisory.com"
                   className="mt-2 inline-block font-semibold text-evergreen-700 hover:text-evergreen-900 underline"
                 >
-                  info@growthora.co.in
+                  info@growthoraadvisory.com
                 </a>
                 <p className="mt-4 text-[0.85rem] text-neutral-500">
                   Last updated: June 2026. We may update this policy periodically - check back for changes.

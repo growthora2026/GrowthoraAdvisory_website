@@ -141,7 +141,7 @@ export const AGRICULTURE_PAGE_DATA = {
 
   schemes: {
     heading: 'Schemes that fit agriculture.',
-    allSchemesUrl: 'https://growthora.co.in/govtschemes',
+    allSchemesUrl: 'https://growthoraadvisory.com/govtschemes',
     items: [
       {
         id: 'scheme-1',
@@ -151,7 +151,7 @@ export const AGRICULTURE_PAGE_DATA = {
         authority: 'Private Investor scheme run by Zerodha.',
         coverage: 'Open pan-India.',
         amount: 'Up To INR 20 Lakh Grant',
-        externalUrl: 'https://growthora.co.in/govtschemes/young-innovators-grant',
+        externalUrl: 'https://growthoraadvisory.com/govtschemes/young-innovators-grant',
         route: '/services/finance-funding'
       },
       {
@@ -162,7 +162,7 @@ export const AGRICULTURE_PAGE_DATA = {
         authority: 'Government Scheme run by Ministry of Micro, Small & Medium Enterprises, Govt of India.',
         coverage: 'Open pan-India.',
         amount: 'MSME, 75% (Micro) and 60% (Small & Medium) of the total project cost',
-        externalUrl: 'https://growthora.co.in/govtschemes/msme-design',
+        externalUrl: 'https://growthoraadvisory.com/govtschemes/msme-design',
         route: '/services/msme-benefits'
       },
       {
@@ -173,7 +173,7 @@ export const AGRICULTURE_PAGE_DATA = {
         authority: 'Government Scheme run by MeitY: Ministry of Electronics and Information Technology.',
         coverage: 'Open pan-India.',
         amount: 'Non-refundable Grant up to INR 7 Lakh',
-        externalUrl: 'https://growthora.co.in/govtschemes/tide-20',
+        externalUrl: 'https://growthoraadvisory.com/govtschemes/tide-20',
         route: '/services/finance-funding'
       },
       {
@@ -184,7 +184,7 @@ export const AGRICULTURE_PAGE_DATA = {
         authority: 'Government Authorized Incubator Scheme run by GUIITAR Council.',
         coverage: 'Open to applicants in Gujarat Only.',
         amount: 'Grant support: Up to ₹30 lakh',
-        externalUrl: 'https://growthora.co.in/govtschemes/funding-support-guj',
+        externalUrl: 'https://growthoraadvisory.com/govtschemes/funding-support-guj',
         route: '/services/finance-funding'
       },
       {

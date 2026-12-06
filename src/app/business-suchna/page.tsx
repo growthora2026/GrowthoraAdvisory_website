@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "All MSME Schemes, Funding & Business Updates | Business Suchna Portal",
     description:
       "Find the right government schemes, loans, subsidies, registrations, compliance updates and growth opportunities for your MSME — with expert guidance.",
-    url: "https://growthora.co.in/business-suchna",
+    url: "https://growthoraadvisory.com/business-suchna",
     type: "website",
   },
 };

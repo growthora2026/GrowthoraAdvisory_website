@@ -108,7 +108,7 @@ export async function POST(req: Request) {
     const doc = {
       _type: 'lead',
       formName: formName || (schemeName ? `Scheme Enquiry: ${schemeName}` : 'Scheme Enquiry'),
-      sourceUrl: sourceUrl || 'https://growthora.co.in/business-suchna',
+      sourceUrl: sourceUrl || 'https://growthoraadvisory.com/business-suchna',
       slug: slug || (schemeName ? schemeName.toLowerCase().replace(/[^a-z0-9]+/g, "-") : "business-suchna"),
       name,
       phone,

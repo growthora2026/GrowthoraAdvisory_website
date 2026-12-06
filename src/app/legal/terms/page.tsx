@@ -87,7 +87,7 @@ export default function TermsPage() {
 
             <Section id="agreement" title="Agreement">
               <p>
-                By visiting <span className="font-medium text-ink">www.growthora.co.in</span>, signing
+                By visiting <span className="font-medium text-ink">www.growthoraadvisory.com</span>, signing
                 up, or using any of our services, you agree to these Terms and Conditions in full.
                 If you do not agree, please stop using our website immediately.
               </p>
@@ -128,7 +128,7 @@ export default function TermsPage() {
               </ul>
               <Callout type="info">
                 Processing is based on your consent. You can withdraw it at any time by emailing{" "}
-                <a href="mailto:info@growthora.co.in" className="font-semibold underline">info@growthora.co.in</a>.
+                <a href="mailto:info@growthoraadvisory.com" className="font-semibold underline">info@growthoraadvisory.com</a>.
               </Callout>
             </Section>
 
@@ -176,7 +176,7 @@ export default function TermsPage() {
               </p>
               <Callout type="warn">
                 If anyone claims to represent Growthora for payment purposes, verify with us at{" "}
-                <a href="mailto:info@growthora.co.in" className="font-semibold underline">info@growthora.co.in</a>{" "}
+                <a href="mailto:info@growthoraadvisory.com" className="font-semibold underline">info@growthoraadvisory.com</a>{" "}
                 before transferring any funds. We are not liable for losses from unauthorised
                 representatives.
               </Callout>
@@ -203,10 +203,10 @@ export default function TermsPage() {
               <div className="rounded-xl border border-neutral-200 bg-[#F1E9DF] p-6">
                 <p className="font-semibold text-ink">Questions about these terms?</p>
                 <a
-                  href="mailto:info@growthora.co.in"
+                  href="mailto:info@growthoraadvisory.com"
                   className="mt-2 inline-block font-semibold text-evergreen-700 hover:text-evergreen-900 underline"
                 >
-                  info@growthora.co.in
+                  info@growthoraadvisory.com
                 </a>
                 <p className="mt-4 text-[0.85rem] text-neutral-500">
                   Last updated: June 2026. Continued use of this site after any update constitutes acceptance.

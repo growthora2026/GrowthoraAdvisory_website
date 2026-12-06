@@ -241,16 +241,16 @@ export function BrandAmbassadorVideoSection() {
                   "name": "A Legacy That Inspires. A Vision That Builds. — Growthora & The Lohia Family",
                   "description":
                     "A powerful conversation with the family of Dr. Ram Manohar Lohia’s brother, welcoming the Lohia Family as Brand Ambassadors of Growthora Advisory.",
-                  "thumbnailUrl": "https://growthora.co.in/growthora_hero_ecosystem.jpg",
+                  "thumbnailUrl": "https://growthoraadvisory.com/growthora_hero_ecosystem.jpg",
                   "uploadDate": "2026-09-20T15:00:00+05:30",
-                  "contentUrl": "https://growthora.co.in/video/intro-video.mp4",
-                  "embedUrl": "https://growthora.co.in/about",
+                  "contentUrl": "https://growthoraadvisory.com/video/intro-video.mp4",
+                  "embedUrl": "https://growthoraadvisory.com/about",
                   "publisher": {
                     "@type": "Organization",
                     "name": "Growthora Advisory Private Limited",
                     "logo": {
                       "@type": "ImageObject",
-                      "url": "https://growthora.co.in/logo.png"
+                      "url": "https://growthoraadvisory.com/logo.png"
                     }
                   }
                 }),

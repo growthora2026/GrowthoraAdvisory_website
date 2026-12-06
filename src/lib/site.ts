@@ -9,10 +9,10 @@ export const SITE = {
   tagline: "The One Stop Growth Partner For Every Stage Of Business",
   description:
     "Funding, registration, compliance, and growth for Indian MSMEs and startups - handled end to end by one expert partner.",
-  url: "https://growthora.co.in",
+  url: "https://growthoraadvisory.com",
   phone: "+91 90054 27979",
   tollFree: "1800 410 2598",
-  email: "info@growthora.co.in",
+  email: "info@growthoraadvisory.com",
   offices: [
     {
       city: "Ahmedabad",

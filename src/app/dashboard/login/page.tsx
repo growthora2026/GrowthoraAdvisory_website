@@ -89,7 +89,7 @@ function LoginForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="w-full rounded-lg border border-neutral-300 px-4 py-2.5 outline-none focus:border-evergreen-700 focus:ring-1 focus:ring-evergreen-700 text-neutral-900"
-            placeholder="admin@growthora.co.in"
+            placeholder="admin@growthoraadvisory.com"
           />
         </div>
         

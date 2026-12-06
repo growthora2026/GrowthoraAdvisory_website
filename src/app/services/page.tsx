@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: "Business Advisory Services for MSMEs & Startups | Growthora",
     description:
       "Explore Growthora services for registration, finance and funding, certifications, branding, legal and CA support, operations, MSME benefits, IPO and valuation.",
-    url: "https://growthora.co.in/services",
+    url: "https://growthoraadvisory.com/services",
     type: "website",
   },
 };
@@ -20,11 +20,11 @@ const servicesJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://growthora.co.in/#organization",
+      "@id": "https://growthoraadvisory.com/#organization",
       "name": "Growthora",
       "legalName": "Growthora Advisory Private Limited",
-      "url": "https://growthora.co.in/",
-      "email": "info@growthora.co.in",
+      "url": "https://growthoraadvisory.com/",
+      "email": "info@growthoraadvisory.com",
       "telephone": "+91 90054 27979",
       "sameAs": [
         "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -36,55 +36,55 @@ const servicesJsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://growthora.co.in/#website",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#website",
+      "url": "https://growthoraadvisory.com/",
       "name": "Growthora",
       "publisher": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "CollectionPage",
-      "@id": "https://growthora.co.in/services#webpage",
-      "url": "https://growthora.co.in/services",
+      "@id": "https://growthoraadvisory.com/services#webpage",
+      "url": "https://growthoraadvisory.com/services",
       "name": "Business Advisory Services for MSMEs & Startups | Growthora",
       "description": "Explore Growthora services for registration, finance and funding, certifications, branding, legal and CA support, operations, MSME benefits, IPO and valuation.",
       "isPartOf": {
-        "@id": "https://growthora.co.in/#website"
+        "@id": "https://growthoraadvisory.com/#website"
       },
       "about": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN",
       "breadcrumb": {
-        "@id": "https://growthora.co.in/services#breadcrumb"
+        "@id": "https://growthoraadvisory.com/services#breadcrumb"
       },
       "mainEntity": {
-        "@id": "https://growthora.co.in/services#service-list"
+        "@id": "https://growthoraadvisory.com/services#service-list"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://growthora.co.in/services#breadcrumb",
+      "@id": "https://growthoraadvisory.com/services#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://growthora.co.in/"
+          "item": "https://growthoraadvisory.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Services",
-          "item": "https://growthora.co.in/services"
+          "item": "https://growthoraadvisory.com/services"
         }
       ]
     },
     {
       "@type": "ItemList",
-      "@id": "https://growthora.co.in/services#service-list",
+      "@id": "https://growthoraadvisory.com/services#service-list",
       "name": "Growthora Advisory Practice Areas",
       "numberOfItems": 9,
       "itemListElement": [

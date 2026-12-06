@@ -126,7 +126,7 @@ export default function RefundPolicyPage() {
               </ul>
               <Callout type="info">
                 All refund requests must be sent to{" "}
-                <a href="mailto:info@growthora.co.in" className="font-semibold underline">info@growthora.co.in</a>{" "}
+                <a href="mailto:info@growthoraadvisory.com" className="font-semibold underline">info@growthoraadvisory.com</a>{" "}
                 with a clear explanation and proof of payment.
               </Callout>
             </Section>
@@ -134,7 +134,7 @@ export default function RefundPolicyPage() {
             <Section id="process" title="Refund Process">
               <ol className="ml-1 space-y-4">
                 {[
-                  { step: "1", title: "Submit request", desc: "Email info@growthora.co.in with your company name, service details, and proof of payment." },
+                  { step: "1", title: "Submit request", desc: "Email info@growthoraadvisory.com with your company name, service details, and proof of payment." },
                   { step: "2", title: "Review", desc: "We assess the request and email you the refund terms - reason, amount, and conditions." },
                   { step: "3", title: "Acknowledge", desc: "You accept the refund terms via email reply." },
                   { step: "4", title: "Bank details", desc: "Provide your account number and IFSC code for the transfer." },
@@ -217,10 +217,10 @@ export default function RefundPolicyPage() {
               <div className="rounded-xl border border-neutral-200 bg-[#F1E9DF] p-6">
                 <p className="font-semibold text-ink">Questions about this policy?</p>
                 <a
-                  href="mailto:info@growthora.co.in"
+                  href="mailto:info@growthoraadvisory.com"
                   className="mt-2 inline-block font-semibold text-evergreen-700 hover:text-evergreen-900 underline"
                 >
-                  info@growthora.co.in
+                  info@growthoraadvisory.com
                 </a>
                 <p className="mt-1 text-[0.9rem] text-neutral-500">We respond within 3 business days.</p>
                 <p className="mt-4 text-[0.85rem] text-neutral-500">

@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "MSME & Startup Business Consulting in India | Growthora",
     description:
       "Growthora helps Indian startups and MSMEs with business registration, compliance, funding, government schemes, certifications, branding and growth advisory.",
-    url: "https://growthora.co.in/",
+    url: "https://growthoraadvisory.com/",
     type: "website",
   },
 };
@@ -50,11 +50,11 @@ const homeJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://growthora.co.in/#organization",
+      "@id": "https://growthoraadvisory.com/#organization",
       "name": "Growthora",
       "legalName": "Growthora Advisory Private Limited",
-      "url": "https://growthora.co.in/",
-      "email": "info@growthora.co.in",
+      "url": "https://growthoraadvisory.com/",
+      "email": "info@growthoraadvisory.com",
       "telephone": "+91 90054 27979",
       "sameAs": [
         "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -66,34 +66,34 @@ const homeJsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://growthora.co.in/#website",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#website",
+      "url": "https://growthoraadvisory.com/",
       "name": "Growthora",
       "publisher": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "WebPage",
-      "@id": "https://growthora.co.in/#webpage",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#webpage",
+      "url": "https://growthoraadvisory.com/",
       "name": "MSME & Startup Business Consulting in India | Growthora",
       "description": "Growthora helps Indian startups and MSMEs with business registration, compliance, funding, government schemes, certifications, branding and growth advisory.",
       "isPartOf": {
-        "@id": "https://growthora.co.in/#website"
+        "@id": "https://growthoraadvisory.com/#website"
       },
       "about": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN",
       "mainEntity": {
-        "@id": "https://growthora.co.in/#services-list"
+        "@id": "https://growthoraadvisory.com/#services-list"
       }
     },
     {
       "@type": "ItemList",
-      "@id": "https://growthora.co.in/#services-list",
+      "@id": "https://growthoraadvisory.com/#services-list",
       "name": "Growthora Services",
       "numberOfItems": 10,
       "itemListElement": [

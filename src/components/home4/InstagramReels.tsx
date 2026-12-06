@@ -24,7 +24,7 @@ export function InstagramReels() {
               <div className="relative shrink-0">
                 <div className="w-20 h-20 md:w-20 md:h-20 rounded-full p-1 bg-gradient-to-tr from-yellow-400 via-pink-500 to-teal-500">
                   <div className="w-full h-full bg-zinc-950 rounded-full flex items-center justify-center p-1 overflow-hidden">
-                    <img src="http://growthora.co.in/_next/image?url=%2Flogo.png&w=256&q=75" alt="logo" width={100} height={100} className="w-full h-full rounded-full object-cover" />
+                    <img src="https://growthoraadvisory.com/_next/image?url=%2Flogo.png&w=256&q=75" alt="logo" width={100} height={100} className="w-full h-full rounded-full object-cover" />
                   </div>
                 </div>
               </div>

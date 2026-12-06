@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: "Government Schemes for MSMEs & Startups | Growthora",
     description:
       "Explore 100+ verified government schemes, subsidies, grants and collateral-free credit support for Indian MSMEs, startups and growing businesses.",
-    url: "https://growthora.co.in/schemes",
+    url: "https://growthoraadvisory.com/schemes",
     type: "website",
   },
 };
@@ -20,11 +20,11 @@ const schemesJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://growthora.co.in/#organization",
+      "@id": "https://growthoraadvisory.com/#organization",
       "name": "Growthora",
       "legalName": "Growthora Advisory Private Limited",
-      "url": "https://growthora.co.in/",
-      "email": "info@growthora.co.in",
+      "url": "https://growthoraadvisory.com/",
+      "email": "info@growthoraadvisory.com",
       "telephone": "+91 90054 27979",
       "sameAs": [
         "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -36,55 +36,55 @@ const schemesJsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://growthora.co.in/#website",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#website",
+      "url": "https://growthoraadvisory.com/",
       "name": "Growthora",
       "publisher": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "CollectionPage",
-      "@id": "https://growthora.co.in/schemes#webpage",
-      "url": "https://growthora.co.in/schemes",
+      "@id": "https://growthoraadvisory.com/schemes#webpage",
+      "url": "https://growthoraadvisory.com/schemes",
       "name": "Government Schemes for MSMEs & Startups | Growthora",
       "description": "Explore 100+ verified government schemes, subsidies, grants and collateral-free credit support for Indian MSMEs, startups and growing businesses.",
       "isPartOf": {
-        "@id": "https://growthora.co.in/#website"
+        "@id": "https://growthoraadvisory.com/#website"
       },
       "about": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN",
       "breadcrumb": {
-        "@id": "https://growthora.co.in/schemes#breadcrumb"
+        "@id": "https://growthoraadvisory.com/schemes#breadcrumb"
       },
       "mainEntity": {
-        "@id": "https://growthora.co.in/schemes#scheme-list"
+        "@id": "https://growthoraadvisory.com/schemes#scheme-list"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://growthora.co.in/schemes#breadcrumb",
+      "@id": "https://growthoraadvisory.com/schemes#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://growthora.co.in/"
+          "item": "https://growthoraadvisory.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Schemes",
-          "item": "https://growthora.co.in/schemes"
+          "item": "https://growthoraadvisory.com/schemes"
         }
       ]
     },
     {
       "@type": "ItemList",
-      "@id": "https://growthora.co.in/schemes#scheme-list",
+      "@id": "https://growthoraadvisory.com/schemes#scheme-list",
       "name": "Popular Government Schemes",
       "numberOfItems": 12,
       "itemListElement": [

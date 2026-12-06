@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: post.title,
     description: post.summary,
     keywords: post.keywords,
-    authors: [{ name: "Growthora Advisory", url: "https://growthora.co.in" }],
+    authors: [{ name: "Growthora Advisory", url: "https://growthoraadvisory.com" }],
     alternates: { canonical: `/growthora-insights/${post.slug}` },
     openGraph: {
       title: post.title,
@@ -195,19 +195,19 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
     "author": {
       "@type": "Organization",
       "name": "Growthora Advisory",
-      "url": "https://growthora.co.in",
+      "url": "https://growthoraadvisory.com",
     },
     "publisher": {
       "@type": "Organization",
       "name": "Growthora Advisory Private Limited",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://growthora.co.in/favicon.png",
+        "url": "https://growthoraadvisory.com/favicon.png",
       },
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://growthora.co.in/blog/${post.slug}`,
+      "@id": `https://growthoraadvisory.com/blog/${post.slug}`,
     },
     "keywords": post.keywords.join(", "),
     "articleSection": post.category,

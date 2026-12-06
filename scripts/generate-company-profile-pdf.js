@@ -831,7 +831,7 @@ const htmlContent = `<!DOCTYPE html>
 
       <div class="cover-footer">
         <div><strong>Growthora Advisory Private Limited</strong> | CIN: Corporate Advisory Entity</div>
-        <div>🌐 <strong>www.growthora.co.in</strong> | 📞 <strong>+91 90054 27979</strong></div>
+        <div>🌐 <strong>www.growthoraadvisory.com</strong> | 📞 <strong>+91 90054 27979</strong></div>
       </div>
     </div>
   </div>
@@ -1167,7 +1167,7 @@ const htmlContent = `<!DOCTYPE html>
             </div>
             <div class="cta-contact-item">
               <div class="cta-contact-lbl">Email & Web</div>
-              <div class="cta-contact-val">info@growthora.co.in</div>
+              <div class="cta-contact-val">info@growthoraadvisory.com</div>
             </div>
           </div>
         </div>

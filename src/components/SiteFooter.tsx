@@ -361,12 +361,12 @@ export function SiteFooter() {
                 <span>Toll-Free Number</span>
               </div>
             </a>
-            <a href="mailto:info@growthora.co.in" className="contact-card">
+            <a href="mailto:info@growthoraadvisory.com" className="contact-card">
               <div className="contact-icon-wrapper">
                 <Mail size={18} />
               </div>
               <div className="contact-info">
-                <strong>info@growthora.co.in</strong>
+                <strong>info@growthoraadvisory.com</strong>
               </div>
             </a>
 

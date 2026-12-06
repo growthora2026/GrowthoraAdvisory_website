@@ -28,11 +28,11 @@ export default function ContactPage() {
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://growthora.co.in/#organization",
+        "@id": "https://growthoraadvisory.com/#organization",
         "name": "Growthora",
         "legalName": "Growthora Advisory Private Limited",
-        "url": "https://growthora.co.in/",
-        "email": "info@growthora.co.in",
+        "url": "https://growthoraadvisory.com/",
+        "email": "info@growthoraadvisory.com",
         "telephone": "+91 90054 27979",
         "sameAs": [
           "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -105,46 +105,46 @@ export default function ContactPage() {
       },
       {
         "@type": "WebSite",
-        "@id": "https://growthora.co.in/#website",
-        "url": "https://growthora.co.in/",
+        "@id": "https://growthoraadvisory.com/#website",
+        "url": "https://growthoraadvisory.com/",
         "name": "Growthora",
         "publisher": {
-          "@id": "https://growthora.co.in/#organization"
+          "@id": "https://growthoraadvisory.com/#organization"
         },
         "inLanguage": "en-IN"
       },
       {
         "@type": "ContactPage",
-        "@id": "https://growthora.co.in/contact#webpage",
-        "url": "https://growthora.co.in/contact",
+        "@id": "https://growthoraadvisory.com/contact#webpage",
+        "url": "https://growthoraadvisory.com/contact",
         "name": "Contact Growthora | MSME & Business Consulting India",
         "description": "Contact Growthora for MSME funding, government schemes, registrations and certifications. Call, email or visit our advisory offices across India.",
         "isPartOf": {
-          "@id": "https://growthora.co.in/#website"
+          "@id": "https://growthoraadvisory.com/#website"
         },
         "about": {
-          "@id": "https://growthora.co.in/#organization"
+          "@id": "https://growthoraadvisory.com/#organization"
         },
         "inLanguage": "en-IN",
         "breadcrumb": {
-          "@id": "https://growthora.co.in/contact#breadcrumb"
+          "@id": "https://growthoraadvisory.com/contact#breadcrumb"
         }
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://growthora.co.in/contact#breadcrumb",
+        "@id": "https://growthoraadvisory.com/contact#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://growthora.co.in/"
+            "item": "https://growthoraadvisory.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Contact",
-            "item": "https://growthora.co.in/contact"
+            "item": "https://growthoraadvisory.com/contact"
           }
         ]
       }

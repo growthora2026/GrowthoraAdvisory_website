@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Careers at Growthora | Join Our Business Advisory Team",
     description:
       "Explore careers at Growthora and introduce yourself if you have experience in funding, compliance, CA work, sales or growth marketing.",
-    url: "https://growthora.co.in/careers",
+    url: "https://growthoraadvisory.com/careers",
     type: "website",
   },
 };
@@ -22,11 +22,11 @@ const careersJsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://growthora.co.in/#organization",
+      "@id": "https://growthoraadvisory.com/#organization",
       "name": "Growthora",
       "legalName": "Growthora Advisory Private Limited",
-      "url": "https://growthora.co.in/",
-      "email": "info@growthora.co.in",
+      "url": "https://growthoraadvisory.com/",
+      "email": "info@growthoraadvisory.com",
       "telephone": "+91 90054 27979",
       "sameAs": [
         "https://www.linkedin.com/company/growthora-advisory-private-limited/"
@@ -38,46 +38,46 @@ const careersJsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://growthora.co.in/#website",
-      "url": "https://growthora.co.in/",
+      "@id": "https://growthoraadvisory.com/#website",
+      "url": "https://growthoraadvisory.com/",
       "name": "Growthora",
       "publisher": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "WebPage",
-      "@id": "https://growthora.co.in/careers#webpage",
-      "url": "https://growthora.co.in/careers",
+      "@id": "https://growthoraadvisory.com/careers#webpage",
+      "url": "https://growthoraadvisory.com/careers",
       "name": "Careers at Growthora | Join Our Business Advisory Team",
       "description": "Explore careers at Growthora and introduce yourself if you have experience in funding, compliance, CA work, sales or growth marketing.",
       "isPartOf": {
-        "@id": "https://growthora.co.in/#website"
+        "@id": "https://growthoraadvisory.com/#website"
       },
       "about": {
-        "@id": "https://growthora.co.in/#organization"
+        "@id": "https://growthoraadvisory.com/#organization"
       },
       "inLanguage": "en-IN",
       "breadcrumb": {
-        "@id": "https://growthora.co.in/careers#breadcrumb"
+        "@id": "https://growthoraadvisory.com/careers#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://growthora.co.in/careers#breadcrumb",
+      "@id": "https://growthoraadvisory.com/careers#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://growthora.co.in/"
+          "item": "https://growthoraadvisory.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Careers",
-          "item": "https://growthora.co.in/careers"
+          "item": "https://growthoraadvisory.com/careers"
         }
       ]
     }
@@ -111,9 +111,9 @@ export default function CareersPage() {
           Email{" "}
           <a
             className="font-semibold text-evergreen-700 underline decoration-brass-500 decoration-2 underline-offset-4 hover:decoration-[3px]"
-            href="mailto:info@growthora.co.in"
+            href="mailto:info@growthoraadvisory.com"
           >
-            info@growthora.co.in
+            info@growthoraadvisory.com
           </a>{" "}
           with a short note about the work you'd want to do here, and what you've shipped recently.
         </p>
