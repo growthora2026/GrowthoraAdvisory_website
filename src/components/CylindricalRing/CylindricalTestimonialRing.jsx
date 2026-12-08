@@ -22,7 +22,8 @@ const LOCAL_POSTER_MAP = {
   14: '/testimonial/14.png',
   15: '/testimonial/15.png',
   16: '/testimonial/16.png',
-  17: '/testimonial/17.png'
+  17: '/testimonial/17.png',
+  18: '/testimonial/18.webp'
 };
 
 // Fast local video fallbacks for all 16 client stories
@@ -43,7 +44,8 @@ const LOCAL_VIDEO_MAP = {
   14: '/testimonial/14.mov',
   15: '/testimonial/15.mov',
   16: '/testimonial/16.mov',
-  17: '/testimonial/17.mov'
+  17: '/testimonial/17.mov',
+  18: '/testimonial/18.mp4'
 };
 
 const HOLD_DURATION = 3000; // 3 seconds hold per card

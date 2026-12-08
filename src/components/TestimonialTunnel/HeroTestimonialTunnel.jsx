@@ -107,6 +107,22 @@ export const HERO_TUNNEL_CLIENTS = [
     videoSrc: '/testimonial/4.mp4',
     videoUrl: '/testimonial/4.mp4',
     quote: 'A highly dependable partner for business registrations, government subsidies, and scaling capital. Exceptional responsiveness and guidance.'
+  },
+  {
+    id: 'client-testimonial-18',
+    clientName: 'Client Testimonial',
+    name: 'Client Testimonial',
+    role: 'Founder, Growthora Client',
+    company: 'Growthora Client',
+    subtext: 'Growthora Client',
+    category: 'Client Testimonial',
+    categoryIcon: 'Award',
+    duration: '1:00',
+    poster: '/testimonial/18.webp',
+    image: '/testimonial/18.webp',
+    videoSrc: '/testimonial/18.mp4',
+    videoUrl: '/testimonial/18.mp4',
+    quote: 'Growthora helped us navigate business registration, compliance, and growth support smoothly with end-to-end guidance.'
   }
 ];
 
