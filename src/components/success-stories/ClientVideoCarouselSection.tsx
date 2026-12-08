@@ -238,11 +238,18 @@ export const CLIENT_TESTIMONIALS: ClientVideoTestimonial[] = [
     rating: 5,
     highlightTag: ""
   },
-  
-
-  
-
-
+  {
+    id: "18",
+    name: "",
+    role: "",
+    company: "",
+    category: "Client Testimonial",
+    quote: "",
+    thumbnail: "/testimonial/18.webp",
+    videoUrl: "/testimonial/18.mp4",
+    rating: 5,
+    highlightTag: ""
+  },
 ];
 
 export function ClientVideoCarouselSection() {
