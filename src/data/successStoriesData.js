@@ -231,6 +231,16 @@ export const CLIENT_VIDEOS = [
     quote: 'Growthora helped Saras Smart Commerce secure Startup India and Udyam certification smoothly with complete end-to-end guidance.',
     videoUrl: '/testimonial/17.mov',
     posterUrl: '/testimonial/17.png'
+  },
+  {
+    id: 18,
+    name: 'Client Testimonial',
+    role: 'Founder',
+    company: 'Growthora Client',
+    tag: 'Client Testimonial',
+    quote: 'Growthora helped us navigate business registration, compliance, and growth support smoothly with end-to-end guidance.',
+    videoUrl: '/testimonial/18.mp4',
+    posterUrl: '/testimonial/18.webp'
   }
 ];
 
