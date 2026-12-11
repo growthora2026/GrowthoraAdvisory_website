@@ -409,6 +409,10 @@ export default function NewSuccessStoriesPage() {
                     </span>
                     <span>Watch Client Experiences</span>
                   </a>
+                  <Link href="/success-stories/testimonials" className="ss-hero-btn-secondary">
+                    <span>View All Testimonials</span>
+                    <ArrowUpRight size={14} />
+                  </Link>
                 </div>
 
                 {/* Trust Indicator */}

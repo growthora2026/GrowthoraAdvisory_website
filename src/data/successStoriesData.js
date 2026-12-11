@@ -63,6 +63,36 @@ export const SUCCESS_METRICS = [
 
 export const CLIENT_VIDEOS = [
   {
+    id: 22,
+    name: 'Client Testimonial',
+    role: 'Growthora Client',
+    company: 'Growthora Client',
+    tag: 'Latest Client Story',
+    quote: 'Our experience with Growthora Advisory was smooth and professionally managed, with clear guidance at every step.',
+    videoUrl: '/testimonial/22.mov',
+    posterUrl: '/testimonial/22.png'
+  },
+  {
+    id: 21,
+    name: 'Client Testimonial',
+    role: 'Growthora Client',
+    company: 'Growthora Client',
+    tag: 'Latest Client Story',
+    quote: 'Growthora provided responsive support and practical guidance that helped us move forward confidently.',
+    videoUrl: '/testimonial/21.mov',
+    posterUrl: '/testimonial/21.png'
+  },
+  {
+    id: 20,
+    name: 'Client Testimonial',
+    role: 'Growthora Client',
+    company: 'Growthora Client',
+    tag: 'Latest Client Story',
+    quote: 'The Growthora team made the process easier with transparent communication and dependable end-to-end support.',
+    videoUrl: '/testimonial/20.mov',
+    posterUrl: '/testimonial/20.png'
+  },
+  {
     id: 1,
     name: 'Raj Shekhar',
     role: 'Founder & Entrepreneur',
