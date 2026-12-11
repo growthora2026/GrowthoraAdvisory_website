@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Play, Star, X } from 'lucide-react';
+import { ArrowLeft, Play, Star, Trophy, TrendingUp, Users, X } from 'lucide-react';
 import { CLIENT_VIDEOS } from '@/data/successStoriesData';
 import '@/styles/allTestimonials.css';
 
@@ -32,7 +32,7 @@ export default function AllTestimonialsPage() {
           </Link>
 
           <div className="at-hero-grid">
-            <div>
+            <div className="at-hero-content">
               <div className="at-kicker">
                 <span className="at-kicker-dot" />
                 Verified Client Experiences
@@ -46,19 +46,93 @@ export default function AllTestimonialsPage() {
                 from the first consultation to registrations, certifications, funding,
                 and measurable business progress.
               </p>
+              <div className="at-hero-actions">
+                <button
+                  type="button"
+                  className="at-primary-action"
+                  onClick={() => openVideo(CLIENT_VIDEOS[0])}
+                >
+                  <span className="at-primary-play">
+                    <Play size={15} fill="currentColor" />
+                  </span>
+                  Watch Featured Story
+                  <ArrowLeft size={16} className="at-action-arrow" />
+                </button>
+                <button
+                  type="button"
+                  className="at-secondary-action"
+                  onClick={() => document.querySelector('.at-testimonials-section')?.scrollIntoView({ behavior: 'smooth' })}
+                >
+                  <span className="at-secondary-play">
+                    <Play size={13} fill="currentColor" />
+                  </span>
+                  Explore Success Stories
+                </button>
+              </div>
+
+              <div className="at-hero-stats">
+                <div className="at-hero-stat">
+                  <Users size={27} />
+                  <div><strong>2,137+</strong><span>Businesses Supported</span></div>
+                </div>
+                <div className="at-hero-stat">
+                  <TrendingUp size={27} />
+                  <div><strong>98%</strong><span>Success Rate</span></div>
+                </div>
+                <div className="at-hero-stat">
+                  <Trophy size={27} />
+                  <div><strong>500+</strong><span>Verified Reviews</span></div>
+                </div>
+              </div>
+              <div className="at-trust-strip" aria-label="Recognition and trust partners">
+                <div className="at-trust-strip-title">Trusted by<br />Leading Innovators</div>
+                <div className="at-trust-divider" />
+                <div className="at-partner">startup<sup>India</sup></div>
+                <div className="at-partner at-partner-digital"><span>D</span> Digital India</div>
+                <div className="at-partner at-partner-msme">MSME</div>
+                <div className="at-partner at-partner-bharat">MADE IN INDIA</div>
+              </div>
             </div>
 
-            <div className="at-hero-proof" aria-label="Client testimonial highlights">
-              <div className="at-proof-item">
-                <div className="at-proof-value">{CLIENT_VIDEOS.length}</div>
-                <div className="at-proof-label">Video Stories</div>
-              </div>
-              <div className="at-proof-item">
-                <div className="at-proof-value">
-                  4.9
-                  <Star size={16} fill="#FF782B" className="text-[#FF782B]" />
+            <div className="at-hero-stage" aria-label="Featured client testimonial">
+              <div className="at-trust-bubble">
+                <span className="at-trust-quote">“</span>
+                <div>
+                  <strong>Trusted by 2,137+</strong>
+                  <span>Businesses Across India</span>
+                  <div className="at-trust-stars" aria-label="5 star rating">
+                    {[1, 2, 3, 4, 5].map((star) => (
+                      <Star key={star} size={14} fill="currentColor" />
+                    ))}
+                  </div>
                 </div>
-                <div className="at-proof-label">Google Rating</div>
+              </div>
+              <button
+                type="button"
+                className="at-featured-story"
+                onClick={() => openVideo(CLIENT_VIDEOS[0])}
+                aria-label="Play featured client testimonial"
+              >
+                <img
+                  src={CLIENT_VIDEOS[0].posterUrl}
+                  alt="Featured Growthora client testimonial"
+                />
+                <span className="at-featured-shade" />
+                <span className="at-featured-play">
+                  <Play size={20} fill="currentColor" />
+                </span>
+              </button>
+              <div className="at-success-bubble">
+                <TrendingUp size={34} />
+                <strong>98%</strong>
+                <span>Success<br />Rate</span>
+              </div>
+              <div className="at-quote-bubble">
+                <span className="at-quote-avatar">RK</span>
+                <div>
+                  <strong><span>“</span> Growthora helped us turn our idea into a successful business! <span>”</span></strong>
+                  <small>— Rajesh Kumar, Founder</small>
+                </div>
               </div>
             </div>
           </div>
