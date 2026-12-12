@@ -63,6 +63,36 @@ export const SUCCESS_METRICS = [
 
 export const CLIENT_VIDEOS = [
   {
+    id: 25,
+    name: 'Client Testimonial',
+    role: 'Growthora Client',
+    company: 'Growthora Client',
+    tag: 'Latest Client Story',
+    quote: 'Growthora Advisory guided us with clarity and patience, making every step of the process simple to follow.',
+    videoUrl: '/testimonial/25.mov',
+    posterUrl: '/testimonial/25.png'
+  },
+  {
+    id: 24,
+    name: 'Client Testimonial',
+    role: 'Growthora Client',
+    company: 'Growthora Client',
+    tag: 'Latest Client Story',
+    quote: 'The team at Growthora was supportive and professional, and kept us informed throughout the journey.',
+    videoUrl: '/testimonial/24.mov',
+    posterUrl: '/testimonial/24.png'
+  },
+  {
+    id: 23,
+    name: 'Client Testimonial',
+    role: 'Growthora Client',
+    company: 'Growthora Client',
+    tag: 'Latest Client Story',
+    quote: 'We received timely assistance and honest guidance from Growthora, which made the whole experience hassle-free.',
+    videoUrl: '/testimonial/23.mov',
+    posterUrl: '/testimonial/23.png'
+  },
+  {
     id: 22,
     name: 'Client Testimonial',
     role: 'Growthora Client',
