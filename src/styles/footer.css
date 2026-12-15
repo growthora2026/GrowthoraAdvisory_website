@@ -338,6 +338,12 @@
   left: 33.2%;
 }
 
+.pin-jaipur span {
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
 .pin-ahmedabad {
   top: 51.5%;
   left: 24.2%;
@@ -367,6 +373,11 @@
 .pin-chennai span {
   top: -5px;
   left: 15px;
+}
+
+.pin-lucknow {
+  top: 41.2%;
+  left: 47.2%;
 }
 
 .pan-india-badge {
@@ -430,7 +441,7 @@
 /* Middle Section: Newsletter & Offices */
 .footer-middle-section {
   display: grid;
-  grid-template-columns: minmax(320px, 350px) 1fr;
+    grid-template-columns: minmax(320px, 350px) 1fr;
   gap: 24px;
   align-items: stretch;
   max-width: 1400px;
@@ -546,6 +557,7 @@
 .offices-section {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   background: transparent;
   border-radius: 12px;
 }
@@ -564,9 +576,72 @@
 .offices-grid {
   flex: 1;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 12px;
   align-items: stretch;
+}
+
+/* Carousel arrows and loop copies: desktop only */
+.offices-nav,
+.office-card-clone {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .offices-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .offices-nav {
+    display: flex;
+    gap: 8px;
+    margin-right: 5px;
+  }
+
+  .offices-nav button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #fed7aa;
+    background: #fff;
+    color: #ea580c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .offices-nav button:hover {
+    background: #ea580c;
+    color: #fff;
+  }
+
+  /* Office cards become a horizontal carousel showing 4 at a time */
+  .offices-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 4px 2px 8px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .offices-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .offices-grid .office-card,
+  .offices-grid .office-card-clone {
+    display: flex;
+    flex: 0 0 calc((100% - 36px) / 4);
+    min-width: 0;
+    scroll-snap-align: start;
+    height: auto;
+  }
 }
 
 .office-card {

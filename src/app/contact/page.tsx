@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Contact2Hero } from "@/components/contact2/Contact2Hero";
 import { Contact2Form } from "@/components/contact2/Contact2Form";
 import { Contact2InfoCards } from "@/components/contact2/Contact2InfoCards";
+import { Contact2WhyUs } from "@/components/contact2/Contact2WhyUs";
 import { Contact2WaysToConnect } from "@/components/contact2/Contact2WaysToConnect";
 import { Contact2MapSection } from "@/components/contact2/Contact2MapSection";
 import { SITE } from "@/lib/site";
@@ -76,6 +77,14 @@ export default function ContactPage() {
             "streetAddress": "Plot No. 350, Ramkripa Tower, 3rd Floor, Tonk Road, Near Nagar, Raja Park",
             "addressLocality": "Jaipur",
             "addressRegion": "Rajasthan",
+            "addressCountry": "IN"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Unit No. 806A, 8th Floor, Levana Cyber Heights, Vibhuti Khand, Gomti Nagar",
+            "addressLocality": "Lucknow",
+            "addressRegion": "Uttar Pradesh",
+            "postalCode": "226010",
             "addressCountry": "IN"
           },
           {
@@ -171,7 +180,7 @@ export default function ContactPage() {
                 <Contact2Form />
               </div>
 
-              {/* Right Column: Info Cards (Why Us, Offices, Timings) */}
+              {/* Right Column: Office Locations */}
               <div className="lg:col-span-5">
                 <Contact2InfoCards />
               </div>
@@ -179,10 +188,13 @@ export default function ContactPage() {
           </div>
         </section>
 
-        {/* 3. Multiple Ways to Connect Section (3 White Cards) */}
+        {/* 3. Why Contact Us Section */}
+        <Contact2WhyUs />
+
+        {/* 4. Multiple Ways to Connect Section (3 White Cards) */}
         <Contact2WaysToConnect />
 
-        {/* 4. Find Us on the Map Section */}
+        {/* 5. Find Us on the Map Section */}
         <Contact2MapSection />
       </main>
     </>

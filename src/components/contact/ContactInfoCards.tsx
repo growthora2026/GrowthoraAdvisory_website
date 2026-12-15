@@ -53,6 +53,12 @@ const OFFICE_LOCATIONS: OfficeItem[] = [
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Plot+No+350+Ramkripa+Tower+Himmat+Nagar+Bajaj+Nagar+Tonk+Road+Jaipur",
   },
   {
+    city: "Lucknow",
+    address:
+      "Unit No. 806A, 8th Floor, Levana Cyber Heights, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh - 226010",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Levana+Cyber+Heights+Vibhuti+Khand+Gomti+Nagar+Lucknow+226010",
+  },
+  {
     city: "Bengaluru",
     address:
       "MFAR Silver Line Tech Park - Hub.iTrosys 3rd floor Plot No. 180, EPIP Zone, 2nd Phase, Whitefield Industrial Area (Brookefield/Chinnapanahalli), Bengaluru, Karnataka 560066",
@@ -138,7 +144,7 @@ export function ContactInfoCards() {
             </div>
           </div>
           <span className="text-xs font-semibold text-orange-600 bg-orange-50 px-2.5 py-1 rounded-full border border-orange-200/60">
-            5 Locations
+            6 Locations
           </span>
         </div>
 

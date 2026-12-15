@@ -45,6 +45,22 @@ export const HERO_TUNNEL_CLIENTS = [
     quote: 'Growthora helped Kastha Foundation navigate institutional support, grants, and compliance with utmost professionalism and speed.'
   },
   {
+    id: 'srinivas-rao',
+    clientName: 'Srinivas Rao',
+    name: 'Srinivas Rao',
+    role: 'Naira Chemicals & Crop Protection Pvt. Ltd.',
+    company: 'Naira Chemicals & Crop Protection Pvt. Ltd.',
+    subtext: 'Naira Chemicals & Crop Protection Pvt. Ltd.',
+    category: 'Startup India Certificate',
+    categoryIcon: 'Award',
+    duration: '1:12',
+    poster: '/testimonial/26.jpg',
+    image: '/testimonial/26.jpg',
+    videoSrc: '/testimonial/26.mp4',
+    videoUrl: '/testimonial/26.mp4',
+    quote: 'Got my Startup India Certificate in just 48 hours with Growthora Advisory.'
+  },
+  {
     id: 'raj-shekhar',
     clientName: 'Raj Shekhar',
     name: 'Raj Shekhar',
@@ -129,7 +145,7 @@ export const HERO_TUNNEL_CLIENTS = [
 const ANIMATION_INTERVAL = 4000; // 4 seconds
 
 export const HeroTestimonialTunnel = ({ onOpenVideo, isVideoModalOpen = false }) => {
-  // Center on Raj Shekhar (index 2) by default
+  // Center on Srinivas Rao (index 2, latest testimonial) by default
   const [activeIndex, setActiveIndex] = useState(2);
   const [isHovered, setIsHovered] = useState(false);
   const [hoveredCardIndex, setHoveredCardIndex] = useState(null);

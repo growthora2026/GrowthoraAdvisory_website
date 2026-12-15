@@ -4,7 +4,7 @@ import React, { useRef, useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter, usePathname } from "next/navigation";
-import { Phone, Mail, MapPin, ArrowRight, ArrowUpRight, Send } from "lucide-react";
+import { Phone, Mail, MapPin, ArrowRight, ArrowUpRight, Send, ChevronLeft, ChevronRight } from "lucide-react";
 
 interface Point {
   x: number;
@@ -18,6 +18,12 @@ interface LineData {
 }
 
 const OFFICES = [
+  {
+    id: "lucknow",
+    name: "Lucknow",
+    address: "Unit No. 806A, 8th Floor, Levana Cyber Heights, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh - 226010",
+    image: "/lucknow.jpg",
+  },
   {
     id: "jaipur",
     name: "Jaipur",
@@ -56,6 +62,7 @@ const OFFICE_PIN_POSITIONS: Record<string, { left: number; top: number }> = {
   pune: { left: 27.9, top: 64.0 },
   bengaluru: { left: 38.2, top: 79.2 },
   chennai: { left: 45.4, top: 77.6 },
+  lucknow: { left: 47.2, top: 41.2 },
 };
 
 const getFallbackPoints = (w: number, h: number): Point[] => {
@@ -76,6 +83,36 @@ export function SiteFooter() {
   const pathname = usePathname();
 
   const canvasRef = useRef<HTMLDivElement>(null);
+  const officesTrackRef = useRef<HTMLDivElement>(null);
+
+  // Desktop carousel: cards are rendered twice so it can loop forward endlessly.
+  // When we reach the copy, jump back silently by one set width, then animate.
+  const scrollOffices = (dir: 1 | -1) => {
+    const track = officesTrackRef.current;
+    if (!track) return;
+    const cards = track.querySelectorAll<HTMLElement>(".office-card");
+    if (cards.length < 2) return;
+    const step = cards[1].offsetLeft - cards[0].offsetLeft;
+    const setWidth = step * (cards.length / 2);
+    if (dir === 1 && track.scrollLeft >= setWidth - 2) {
+      track.scrollTo({ left: track.scrollLeft - setWidth, behavior: "auto" });
+    } else if (dir === -1 && track.scrollLeft <= 2) {
+      track.scrollTo({ left: track.scrollLeft + setWidth, behavior: "auto" });
+    }
+    track.scrollBy({ left: dir * step, behavior: "smooth" });
+  };
+
+  // Autoplay the office carousel on desktop; pause while hovered or focused
+  const [officesPaused, setOfficesPaused] = useState(false);
+  useEffect(() => {
+    if (officesPaused) return;
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const timer = setInterval(() => {
+      if (desktop.matches && !reduceMotion.matches && !document.hidden) scrollOffices(1);
+    }, 3000);
+    return () => clearInterval(timer);
+  }, [officesPaused]);
   const [lineData, setLineData] = useState<LineData>({
     w: 1000,
     h: 1050,
@@ -587,15 +624,33 @@ export function SiteFooter() {
           <div className="offices-section">
             <div className="offices-header-row">
               <h4>Our Offices</h4>
+              <div className="offices-nav">
+                <button type="button" aria-label="Previous offices" onClick={() => scrollOffices(-1)}>
+                  <ChevronLeft size={16} />
+                </button>
+                <button type="button" aria-label="Next offices" onClick={() => scrollOffices(1)}>
+                  <ChevronRight size={16} />
+                </button>
+              </div>
             </div>
-            <div className="offices-grid">
-              {["ahmedabad", "jaipur", "bengaluru", "pune", "chennai"].map((id) => {
+            <div
+              className="offices-grid"
+              ref={officesTrackRef}
+              onMouseEnter={() => setOfficesPaused(true)}
+              onMouseLeave={() => setOfficesPaused(false)}
+              onFocus={() => setOfficesPaused(true)}
+              onBlur={() => setOfficesPaused(false)}
+            >
+              {[0, 1].flatMap((copy) =>
+                ["ahmedabad", "jaipur", "lucknow", "bengaluru", "pune", "chennai"].map((id) => {
                 const office = OFFICES.find((o) => o.id === id);
                 if (!office) return null;
                 return (
                   <a
-                    key={id}
-                    className="office-card"
+                    key={`${copy}-${id}`}
+                    className={`office-card${copy ? " office-card-clone" : ""}`}
+                    aria-hidden={copy ? true : undefined}
+                    tabIndex={copy ? -1 : undefined}
                     href={mapsLink(office.address)}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -621,7 +676,7 @@ export function SiteFooter() {
                     </div>
                   </a>
                 );
-              })}
+              }))}
             </div>
           </div>
         </div>

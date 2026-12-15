@@ -63,6 +63,16 @@ export const SUCCESS_METRICS = [
 
 export const CLIENT_VIDEOS = [
   {
+    id: 26,
+    name: 'Srinivas Rao',
+    role: 'Growthora Client',
+    company: 'Naira Chemicals & Crop Protection Pvt. Ltd.',
+    tag: 'Startup India Certificate',
+    quote: 'Got my Startup India Certificate in just 48 hours with Growthora Advisory.',
+    videoUrl: '/testimonial/26.mp4',
+    posterUrl: '/testimonial/26.jpg'
+  },
+  {
     id: 25,
     name: 'Client Testimonial',
     role: 'Growthora Client',

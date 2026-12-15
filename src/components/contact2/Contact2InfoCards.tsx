@@ -1,43 +1,7 @@
 "use client";
 
-import {
-  Building2,
-  MapPin,
-  Award,
-  FileCheck2,
-  HelpCircle,
-  Clock,
-  ShieldCheck,
-  Globe2,
-} from "lucide-react";
+import { Building2, MapPin } from "lucide-react";
 
-const WHY_POINTS = [
-  {
-    icon: FileCheck2,
-    title: "End-to-End Consultation",
-    desc: "From scheme strategy to sanction — your funding & growth expedite.",
-  },
-  {
-    icon: HelpCircle,
-    title: "Expert Guidance on 500+ Schemes",
-    desc: "We help you identify the right central, state and private collateral-free for your business.",
-  },
-  {
-    icon: Clock,
-    title: "24-Hour Response Time",
-    desc: "Dedicated senior consultants to assist you with clarity.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "100% Transparent Process",
-    desc: "Clean documentation, no hidden fees, and clean industry compliance.",
-  },
-  {
-    icon: Globe2,
-    title: "Pan-India Service Network",
-    desc: "Physical advisory hubs and digital consulting across all 28+ Indian states.",
-  },
-];
 
 interface OfficeItem {
   city: string;
@@ -59,6 +23,12 @@ const OFFICE_LOCATIONS: OfficeItem[] = [
     address:
       "Plot No. 350, Ramkripa Tower, 3rd Floor, Tonk Road, Near Nagar, Raja Park, Jaipur, Rajasthan",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Plot+No+350+Ramkripa+Tower+Himmat+Nagar+Bajaj+Nagar+Tonk+Road+Jaipur",
+  },
+  {
+    city: "Lucknow",
+    address:
+      "Unit No. 806A, 8th Floor, Levana Cyber Heights, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh - 226010",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Levana+Cyber+Heights+Vibhuti+Khand+Gomti+Nagar+Lucknow+226010",
   },
   {
     city: "Bengaluru",
@@ -83,54 +53,7 @@ const OFFICE_LOCATIONS: OfficeItem[] = [
 export function Contact2InfoCards() {
   return (
     <div className="space-y-6">
-      {/* 1. Why Contact Us? - Deep Purple/Navy Card */}
-      <div className="relative overflow-hidden rounded-3xl bg-[#1D1435] p-7 sm:p-8 text-white shadow-xl border border-purple-900/40">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-20 -top-20 w-60 h-60 rounded-full bg-orange-500/10 blur-3xl"
-        />
-
-        <div className="relative z-10">
-          <div className="flex items-center gap-2 mb-2">
-            <span className="flex h-6 w-6 items-center justify-center rounded-md bg-orange-500/20 text-orange-400">
-              <Award className="h-3.5 w-3.5" />
-            </span>
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-orange-400">
-              GROWTHORA ADVANTAGE
-            </span>
-          </div>
-
-          <h3 className="font-display text-2xl font-bold text-white tracking-tight">
-            Why Contact Us?
-          </h3>
-          <p className="mt-1 text-xs text-slate-300">
-            Trusted by 2,170+ Indian MSMEs & startups for funding and statutory growth.
-          </p>
-
-          <ul className="mt-6 space-y-5">
-            {WHY_POINTS.map((item, idx) => {
-              const IconComp = item.icon;
-              return (
-                <li key={idx} className="flex items-start gap-3.5">
-                  <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-orange-500/15 text-orange-400 border border-orange-500/30">
-                    <IconComp className="h-4 w-4" />
-                  </div>
-                  <div>
-                    <div className="text-xs sm:text-sm font-bold text-white">
-                      {item.title}
-                    </div>
-                    <div className="text-[11px] text-slate-300 leading-relaxed mt-0.5">
-                      {item.desc}
-                    </div>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </div>
-
-      {/* 2. Office Locations Card */}
+      {/* Office Locations Card */}
       <div className="rounded-3xl bg-white p-7 sm:p-8 shadow-lg border border-[#ebdcd0]">
         <div className="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
           <div className="flex items-center gap-2.5">
@@ -145,7 +68,7 @@ export function Contact2InfoCards() {
             </div>
           </div>
           <span className="text-[11px] font-bold text-orange-600 bg-orange-50 px-2.5 py-0.5 rounded-full border border-orange-200/60">
-            5 Locations
+            6 Locations
           </span>
         </div>
 

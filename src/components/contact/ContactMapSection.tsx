@@ -21,8 +21,8 @@ interface OfficeLocation {
   hours: string;
   mapEmbedUrl: string;
   directionsUrl: string;
-  rating: string;
-  reviewCount: number;
+  rating?: string;
+  reviewCount?: number;
 }
 
 const OFFICES: OfficeLocation[] = [
@@ -57,6 +57,20 @@ const OFFICES: OfficeLocation[] = [
       "https://www.google.com/maps/search/?api=1&query=Plot+No+350+Ramkripa+Tower+Himmat+Nagar+Bajaj+Nagar+Tonk+Road+Jaipur",
     rating: "4.9",
     reviewCount: 165,
+  },
+  {
+    id: "lucknow",
+    name: "Growthora Consulting - Lucknow Branch",
+    tabLabel: "Lucknow Office",
+    fullAddress:
+      "Unit No. 806A, 8th Floor, Levana Cyber Heights, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh - 226010",
+    landmark: "Levana Cyber Heights, Vibhuti Khand, Gomti Nagar",
+    phone: SITE.phone,
+    hours: "Mon – Sat: 9:00 AM – 6:00 PM",
+    mapEmbedUrl:
+      "https://maps.google.com/maps?q=Levana+Cyber+Heights+Vibhuti+Khand+Gomti+Nagar+Lucknow+226010&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    directionsUrl:
+      "https://www.google.com/maps/search/?api=1&query=Levana+Cyber+Heights+Vibhuti+Khand+Gomti+Nagar+Lucknow+226010",
   },
   {
     id: "bengaluru",
@@ -191,6 +205,7 @@ export function ContactMapSection() {
             </div>
 
             {/* Rating */}
+            {activeOffice.rating && (
             <div className="mt-2 flex items-center gap-1.5 text-xs text-slate-600">
               <div className="flex items-center text-amber-500">
                 {[...Array(5)].map((_, i) => (
@@ -200,6 +215,7 @@ export function ContactMapSection() {
               <span className="font-bold text-[#0D1836]">{activeOffice.rating}</span>
               <span className="text-slate-400">({activeOffice.reviewCount}+ reviews)</span>
             </div>
+            )}
 
             {/* Address */}
             <a

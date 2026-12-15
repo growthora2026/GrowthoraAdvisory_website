@@ -115,7 +115,7 @@ export default function AllTestimonialsPage() {
               >
                 <img
                   src={CLIENT_VIDEOS[0].posterUrl}
-                  alt="Featured Growthora client testimonial"
+                  alt={`${CLIENT_VIDEOS[0].name} - Growthora client testimonial`}
                 />
                 <span className="at-featured-shade" />
                 <span className="at-featured-play">
@@ -128,10 +128,12 @@ export default function AllTestimonialsPage() {
                 <span>Success<br />Rate</span>
               </div>
               <div className="at-quote-bubble">
-                <span className="at-quote-avatar">RK</span>
+                <span className="at-quote-avatar">
+                  {CLIENT_VIDEOS[0].name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase()}
+                </span>
                 <div>
-                  <strong><span>“</span> Growthora helped us turn our idea into a successful business! <span>”</span></strong>
-                  <small>— Rajesh Kumar, Founder</small>
+                  <strong><span>“</span> {CLIENT_VIDEOS[0].quote} <span>”</span></strong>
+                  <small>— {CLIENT_VIDEOS[0].name}, {CLIENT_VIDEOS[0].company}</small>
                 </div>
               </div>
             </div>
