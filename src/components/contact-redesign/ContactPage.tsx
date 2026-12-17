@@ -1123,29 +1123,6 @@ export function ContactRedesignPage() {
         </div>
       </section>
 
-      {/* FLOATING WHATSAPP CTA */}
-      <a
-        className="cp-wa-float"
-        href="https://wa.me/919005427979"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Chat with Growthora Advisory on WhatsApp"
-      >
-        <svg
-          width="28"
-          height="28"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.4L3 21z" />
-          <path d="M9 9c0 3 3 6 6 6l1.2-1.4-2-1-.9.7c-.8-.3-1.7-1.2-2-2l.7-.9-1-2L9 9z" />
-        </svg>
-      </a>
     </div>
   );
 }
