@@ -1,10 +1,5 @@
-import type { Metadata } from "next";
-import { Contact2Hero } from "@/components/contact2/Contact2Hero";
-import { Contact2Form } from "@/components/contact2/Contact2Form";
-import { Contact2InfoCards } from "@/components/contact2/Contact2InfoCards";
-import { Contact2WhyUs } from "@/components/contact2/Contact2WhyUs";
-import { Contact2WaysToConnect } from "@/components/contact2/Contact2WaysToConnect";
-import { Contact2MapSection } from "@/components/contact2/Contact2MapSection";
+﻿import type { Metadata } from "next";
+import { ContactRedesignPage } from "@/components/contact-redesign/ContactPage";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -166,37 +161,7 @@ export default function ContactPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-
-      <main className="min-h-screen bg-[#FAF6F0] text-slate-900">
-        {/* 1. Hero Header Section with Plant/Block Growth Visual */}
-        <Contact2Hero />
-
-        {/* 2. Main Form & Info Grid Section */}
-        <section className="relative py-14 lg:py-20">
-          <div className="mx-auto max-w-[1280px] px-6">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-              {/* Left Column: Form */}
-              <div className="lg:col-span-7">
-                <Contact2Form />
-              </div>
-
-              {/* Right Column: Office Locations */}
-              <div className="lg:col-span-5">
-                <Contact2InfoCards />
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 3. Why Contact Us Section */}
-        <Contact2WhyUs />
-
-        {/* 4. Multiple Ways to Connect Section (3 White Cards) */}
-        <Contact2WaysToConnect />
-
-        {/* 5. Find Us on the Map Section */}
-        <Contact2MapSection />
-      </main>
+      <ContactRedesignPage />
     </>
   );
 }

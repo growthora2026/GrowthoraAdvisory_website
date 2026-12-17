@@ -1,0 +1,185 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600;1,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
+
+.cu-hero {
+  position: relative;
+  overflow: hidden;
+  background: #fff9f4;
+  border-bottom: 1px solid #ebdcd0;
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  color: #1f1a3a;
+}
+
+.cu-hero *,
+.cu-hero *::before,
+.cu-hero *::after {
+  box-sizing: border-box;
+}
+
+.cu-hero-wrap {
+  position: relative;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3.5vw, 40px);
+}
+
+.cu-hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 4vw, 56px);
+  padding: 88px 0 44px;
+}
+
+.cu-hl {
+  flex: 1 1 460px;
+  min-width: 0;
+  max-width: 640px;
+}
+
+.cu-hr {
+  position: relative;
+  flex: 0 1 460px;
+  min-width: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cu-hp {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  display: block;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.cu-hl h1 {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  margin: 0;
+  font-size: clamp(32px, 3.7vw, 52px);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #1f1a3a;
+}
+
+.cu-hl h1 span {
+  color: #ea580c;
+}
+
+.cu-ln {
+  width: 54px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: #f26b1d;
+  margin: 20px 0 16px;
+}
+
+.cu-sub {
+  font-family: "Playfair Display", "Source Serif 4", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(18px, 1.75vw, 23px);
+  line-height: 1.48;
+  max-width: 560px;
+  margin: 0 0 26px;
+  color: #334155;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.cu-sub b {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-style: normal;
+  color: #ea580c;
+  font-weight: 800;
+}
+
+.cu-cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.cu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 24px;
+  border-radius: 30px;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cu-btn:hover {
+  transform: translateY(-1px);
+}
+
+.cu-btn:focus-visible {
+  outline: 3px solid #1f1a3a;
+  outline-offset: 2px;
+}
+
+.cu-b1 {
+  background: #ea580c;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(234, 88, 12, 0.24);
+}
+
+.cu-b1:hover {
+  background: #c2410c;
+}
+
+.cu-b2 {
+  background: #ffffff;
+  color: #1f1a3a;
+  border: 2px solid #1f1a3a;
+}
+
+.cu-b2:hover {
+  background: #1f1a3a;
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .cu-hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 26px;
+    padding: 86px 0 40px;
+  }
+
+  .cu-hl {
+    flex: none;
+    width: 100%;
+    max-width: none;
+  }
+
+  .cu-hr {
+    flex: none;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .cu-hp {
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 640px) {
+  .cu-hero-wrap {
+    padding: 0 16px;
+  }
+
+  .cu-hero-inner {
+    padding: 82px 0 34px;
+    gap: 20px;
+  }
+
+  .cu-hp {
+    max-width: 270px;
+  }
+}
