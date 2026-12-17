@@ -138,6 +138,11 @@ const INDUSTRY_ICON_MAP = {
   code: Code2,
 };
 
+// Looked up by id, not position, so adding new testimonials never changes these cards
+const RAJ_SHEKHAR_VIDEO = CLIENT_VIDEOS.find((v) => v.id === 1);
+const YOSHITA_SAXENA_VIDEO = CLIENT_VIDEOS.find((v) => v.id === 2);
+const PRAGNESH_VIDEO = CLIENT_VIDEOS.find((v) => v.id === 3);
+
 export default function NewSuccessStoriesPage() {
   const router = useRouter();
 
@@ -623,9 +628,18 @@ export default function NewSuccessStoriesPage() {
                   <h3 className="ss-stage-name">{activeVideo.name}</h3>
                   <p className="ss-stage-role">{activeVideo.role}</p>
 
-                  <blockquote className="ss-stage-quote">
-                    &ldquo;{activeVideo.quote}&rdquo;
-                  </blockquote>
+                  {activeVideo.quote ? (
+                    <blockquote className="ss-stage-quote">
+                      &ldquo;{activeVideo.quote}&rdquo;
+                    </blockquote>
+                  ) : (
+                    // Reserve two quote lines so the ring below doesn't jump
+                    <div
+                      className="ss-stage-quote"
+                      style={{ visibility: 'hidden', minHeight: '3.1em' }}
+                      aria-hidden="true"
+                    />
+                  )}
                 </div>
 
                 {/* 3D Cylindrical Testimonial Ring */}
@@ -1723,13 +1737,13 @@ export default function NewSuccessStoriesPage() {
               <article className="ss-cs-card">
                 <div
                   className="ss-cs-card-media ss-cs-card-media-raj"
-                  onClick={() => setSelectedVideoModal(CLIENT_VIDEOS[0])}
+                  onClick={() => setSelectedVideoModal(RAJ_SHEKHAR_VIDEO)}
                   role="button"
                   tabIndex={0}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();
-                      setSelectedVideoModal(CLIENT_VIDEOS[0]);
+                      setSelectedVideoModal(RAJ_SHEKHAR_VIDEO);
                     }
                   }}
                   aria-label="Play Raj Shekhar video testimonial"
@@ -1782,7 +1796,7 @@ export default function NewSuccessStoriesPage() {
                       className="ss-cs-card-btn"
                       onClick={(e) => {
                         e.stopPropagation();
-                        setSelectedVideoModal(CLIENT_VIDEOS[0]);
+                        setSelectedVideoModal(RAJ_SHEKHAR_VIDEO);
                       }}
                       aria-label="Play Raj Shekhar video testimonial"
                     >
@@ -1796,13 +1810,13 @@ export default function NewSuccessStoriesPage() {
               <article className="ss-cs-card">
                 <div
                   className="ss-cs-card-media ss-cs-card-media-yoshita"
-                  onClick={() => setSelectedVideoModal(CLIENT_VIDEOS[1])}
+                  onClick={() => setSelectedVideoModal(YOSHITA_SAXENA_VIDEO)}
                   role="button"
                   tabIndex={0}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();
-                      setSelectedVideoModal(CLIENT_VIDEOS[1]);
+                      setSelectedVideoModal(YOSHITA_SAXENA_VIDEO);
                     }
                   }}
                   aria-label="Play Yoshita Saxena video testimonial"
@@ -1854,7 +1868,7 @@ export default function NewSuccessStoriesPage() {
                       className="ss-cs-card-btn"
                       onClick={(e) => {
                         e.stopPropagation();
-                        setSelectedVideoModal(CLIENT_VIDEOS[1]);
+                        setSelectedVideoModal(YOSHITA_SAXENA_VIDEO);
                       }}
                       aria-label="Play Yoshita Saxena video testimonial"
                     >
@@ -1868,13 +1882,13 @@ export default function NewSuccessStoriesPage() {
               <article className="ss-cs-card">
                 <div
                   className="ss-cs-card-media ss-cs-card-media-pragnesh"
-                  onClick={() => setSelectedVideoModal(CLIENT_VIDEOS[2])}
+                  onClick={() => setSelectedVideoModal(PRAGNESH_VIDEO)}
                   role="button"
                   tabIndex={0}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();
-                      setSelectedVideoModal(CLIENT_VIDEOS[2]);
+                      setSelectedVideoModal(PRAGNESH_VIDEO);
                     }
                   }}
                   aria-label="Play Pragnesh video testimonial"
@@ -1926,7 +1940,7 @@ export default function NewSuccessStoriesPage() {
                       className="ss-cs-card-btn"
                       onClick={(e) => {
                         e.stopPropagation();
-                        setSelectedVideoModal(CLIENT_VIDEOS[2]);
+                        setSelectedVideoModal(PRAGNESH_VIDEO);
                       }}
                       aria-label="Play Pragnesh video testimonial"
                     >

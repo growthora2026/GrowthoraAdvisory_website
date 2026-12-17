@@ -498,8 +498,12 @@ export const CylindricalTestimonialRing = ({
 
                   {/* Card Quote Snippet */}
                   <div className="ctr-card-quote-box">
-                    <span className="ctr-quote-mark" aria-hidden="true">“</span>
-                    <p className="ctr-quote-text">{quoteSnippet}</p>
+                    {quoteSnippet && (
+                      <>
+                        <span className="ctr-quote-mark" aria-hidden="true">“</span>
+                        <p className="ctr-quote-text">{quoteSnippet}</p>
+                      </>
+                    )}
                   </div>
 
                   {/* Center Frosted Play Button Trigger */}

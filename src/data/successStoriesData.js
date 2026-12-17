@@ -73,6 +73,15 @@ export const CLIENT_VIDEOS = [
     posterUrl: '/testimonial/26.jpg'
   },
   {
+    id: 27,
+    name: 'Client Testimonial',
+    role: 'Growthora Client',
+    company: 'Growthora Client',
+    tag: 'Latest Client Story',
+    videoUrl: '/testimonial/27.mov',
+    posterUrl: '/testimonial/27.jpg'
+  },
+  {
     id: 25,
     name: 'Client Testimonial',
     role: 'Growthora Client',
