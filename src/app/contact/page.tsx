@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { ContactRedesignPage } from "@/components/contact-redesign/ContactPage";
 import { SITE } from "@/lib/site";
 
@@ -29,7 +29,7 @@ export default function ContactPage() {
         "legalName": "Growthora Advisory Private Limited",
         "url": "https://growthoraadvisory.com/",
         "email": "info@growthoraadvisory.com",
-        "telephone": "+91 90054 27979",
+        "telephone": "+91 74860 59798",
         "sameAs": [
           "https://www.linkedin.com/company/growthora-advisory-private-limited/"
         ],
@@ -40,7 +40,7 @@ export default function ContactPage() {
         "contactPoint": [
           {
             "@type": "ContactPoint",
-            "telephone": "+91 90054 27979",
+            "telephone": "+91 74860 59798",
             "contactType": "customer support",
             "areaServed": "IN",
             "availableLanguage": [

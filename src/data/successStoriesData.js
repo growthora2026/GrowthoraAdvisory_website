@@ -878,7 +878,7 @@ export const FAQS = [
   },
   {
     q: 'How do I get started with Growthora?',
-    a: 'You can book a free 30-minute consultation online or call our toll-free helpline at 1800 410 2598 (direct: +91 90054 27979). We review your business profile, check eligible schemes at zero upfront cost, and only provide a transparent quotation once we establish the exact scope of work.'
+    a: 'You can book a free 30-minute consultation online or call our toll-free helpline at 1800 410 2598 (direct: +91 74860 59798). We review your business profile, check eligible schemes at zero upfront cost, and only provide a transparent quotation once we establish the exact scope of work.'
   }
 ];
 

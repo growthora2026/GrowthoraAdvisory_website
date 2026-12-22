@@ -31,7 +31,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -92,7 +92,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -153,7 +153,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -214,7 +214,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -275,7 +275,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -336,7 +336,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -397,7 +397,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -461,7 +461,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -519,7 +519,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -577,7 +577,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -635,7 +635,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -693,7 +693,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -751,7 +751,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -809,7 +809,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -867,7 +867,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -925,7 +925,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -983,7 +983,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1041,7 +1041,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1099,7 +1099,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],"areaServed":{"@type":"Country","name":"India"}
         },
         {
@@ -1156,7 +1156,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1214,7 +1214,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1272,7 +1272,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1333,7 +1333,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1390,7 +1390,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1447,7 +1447,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1504,7 +1504,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1561,7 +1561,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1618,7 +1618,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1675,7 +1675,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1732,7 +1732,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1789,7 +1789,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1846,7 +1846,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1903,7 +1903,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -1960,7 +1960,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2017,7 +2017,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2074,7 +2074,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2131,7 +2131,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2188,7 +2188,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2245,7 +2245,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2302,7 +2302,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2359,7 +2359,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2416,7 +2416,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2473,7 +2473,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2530,7 +2530,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2587,7 +2587,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2644,7 +2644,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2701,7 +2701,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2758,7 +2758,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2815,7 +2815,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2872,7 +2872,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },
@@ -2929,7 +2929,7 @@ export const SEO_DATA_51: Record<string, PageSeoConfig> = {
           "alternateName": "Growthora",
           "url": "https://growthoraadvisory.com/",
           "email": "info@growthoraadvisory.com",
-          "telephone": "+91 90054 27979",
+          "telephone": "+91 74860 59798",
           "sameAs": ["https://www.linkedin.com/company/growthora-advisory-private-limited/"],
           "areaServed": { "@type": "Country", "name": "India" }
         },

@@ -45,12 +45,12 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenConsultation }) =>
             </button>
 
             <a
-              href="tel:+919005427979"
+              href="tel:+917486059798"
               className="inline-flex items-center gap-2 text-[12.5px] font-bold text-orange-300 hover:text-white transition-colors bg-white/5 hover:bg-white/10 px-3.5 py-1.5 rounded-full border border-white/10"
             >
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
               <PhoneCall className="w-3.5 h-3.5 text-orange-400" />
-              <span>+91 90054 27979 · Instant Callback</span>
+              <span>+91 74860 59798 · Instant Callback</span>
             </a>
           </div>
 

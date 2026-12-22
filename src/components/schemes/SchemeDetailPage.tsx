@@ -88,7 +88,7 @@ export const SchemeDetailPage: React.FC<SchemeDetailPageProps> = ({
                   </button>
 
                   <a
-                    href="tel:+919005427979"
+                    href="tel:+917486059798"
                     className="inline-flex items-center justify-center gap-2 bg-white hover:bg-orange-50 text-slate-900 font-bold text-[13.5px] px-5 py-3.5 rounded-xl border border-orange-300 hover:border-orange-500 transition-colors shadow-sm"
                   >
                     <Phone className="w-4 h-4 text-orange-600" />

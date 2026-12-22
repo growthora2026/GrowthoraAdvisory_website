@@ -10,7 +10,7 @@ export const SITE = {
   description:
     "Funding, registration, compliance, and growth for Indian MSMEs and startups - handled end to end by one expert partner.",
   url: "https://growthoraadvisory.com",
-  phone: "+91 90054 27979",
+  phone: "+91 74860 59798",
   tollFree: "1800 410 2598",
   email: "info@growthoraadvisory.com",
   offices: [

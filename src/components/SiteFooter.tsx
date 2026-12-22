@@ -380,12 +380,12 @@ export function SiteFooter() {
           {/* 5. Contact & Socials */}
           <div className="footer-contact-col">
             <h4>Get in Touch</h4>
-            <a href="tel:+919005427979" className="contact-card">
+            <a href="tel:+917486059798" className="contact-card">
               <div className="contact-icon-wrapper">
                 <Phone size={18} />
               </div>
               <div className="contact-info">
-                <strong>+91 90054 27979</strong>
+                <strong>+91 74860 59798</strong>
                 <span>Direct Helpline</span>
               </div>
             </a>

@@ -1,4 +1,4 @@
-﻿// @ts-nocheck
+// @ts-nocheck
 "use client";
 import { useId, useRef, useState } from "react";
 import {
@@ -297,7 +297,7 @@ export function ContactRedesignPage() {
       .join("\n");
 
     window.open(
-      `https://wa.me/919005427979?text=${encodeURIComponent(waText)}`,
+      `https://wa.me/917486059798?text=${encodeURIComponent(waText)}`,
       "_blank",
       "noopener,noreferrer"
     );
@@ -470,10 +470,10 @@ export function ContactRedesignPage() {
                 <p>
                   Helpline :{" "}
                   <a
-                    href="tel:+919005427979"
+                    href="tel:+917486059798"
                     onClick={(e) => e.stopPropagation()}
                   >
-                    +91 90054 27979
+                    +91 74860 59798
                   </a>
                 </p>
                 <span className="cp-ci-hint">
@@ -679,11 +679,11 @@ export function ContactRedesignPage() {
 
                                   <a
                                     className="cp-hover-item"
-                                    href="tel:+919005427979"
+                                    href="tel:+917486059798"
                                     onClick={(e) => e.stopPropagation()}
                                   >
                                     <Phone size={16} aria-hidden="true" />
-                                    <span>+91 90054 27979</span>
+                                    <span>+91 74860 59798</span>
                                   </a>
 
                                   <a
@@ -754,7 +754,7 @@ export function ContactRedesignPage() {
                         </p>
                         <a
                           className="cp-pwa-btn"
-                          href={`https://wa.me/919005427979?text=${encodeURIComponent(
+                          href={`https://wa.me/917486059798?text=${encodeURIComponent(
                             `Hello Growthora Advisory, Name: ${submitted.name}, Phone: ${submitted.phone}, State: ${submitted.state}, Service: ${submitted.service}`
                           )}`}
                           target="_blank"
@@ -1113,7 +1113,7 @@ export function ContactRedesignPage() {
                   <Navigation size={12} aria-hidden="true" />
                   <span>Get Directions</span>
                 </a>
-                <a className="cp-btn-outline" href="tel:+919005427979">
+                <a className="cp-btn-outline" href="tel:+917486059798">
                   <Phone size={12} aria-hidden="true" />
                   <span>Call Office</span>
                 </a>
