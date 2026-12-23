@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { SEO_DATA_51 } from '@/data/seoData51';
-import BrandingClient from './BrandingClient';
+import BrandingClient from './BrandingClientLegacy';
 
 const config = SEO_DATA_51['services/branding'];
 

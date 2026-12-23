@@ -100,7 +100,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticServiceSlugs = [
     "msme-benefits",
     "finance-funding",
-    "branding",
+    "digital-marketing",
     "registration",
     "certifications",
     "ipo",

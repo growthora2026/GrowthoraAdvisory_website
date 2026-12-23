@@ -54,7 +54,8 @@ const nextConfig = {
       // Services redirects
       { source: "/services/msme-support", destination: "/services/msme-benefits", permanent: true },
       { source: "/services/non-refundable-grant-support", destination: "/services/finance-funding", permanent: true },
-      { source: "/services/digital-marketing", destination: "/services/branding", permanent: true },
+      { source: "/services/branding", destination: "/services/digital-marketing", permanent: true },
+      { source: "/branding", destination: "/services/digital-marketing", permanent: true },
       { source: "/services/company-registration", destination: "/services/registration", permanent: true },
       { source: "/services/business-certification", destination: "/services/certifications", permanent: true },
       { source: "/services/business-strategy", destination: "/services/certifications", permanent: true },

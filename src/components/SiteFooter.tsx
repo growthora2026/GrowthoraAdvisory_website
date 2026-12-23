@@ -281,8 +281,8 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="/services/branding">
-                  Branding <ArrowRight size={14} />
+                <Link href="/services/digital-marketing">
+                  Digital Marketing <ArrowRight size={14} />
                 </Link>
               </li>
               <li>

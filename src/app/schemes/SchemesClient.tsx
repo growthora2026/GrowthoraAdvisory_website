@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { HeroSection } from "@/components/schemes/HeroSection";
-import { Trustbar } from "@/components/schemes/Trustbar";
+import { SchemesHeroSection } from "@/components/schemes/SchemesHeroSection";
+// import { Trustbar } from "@/components/schemes/Trustbar";
 import { SchemeFinder } from "@/components/schemes/SchemeFinder";
 import { CategoriesSection } from "@/components/schemes/CategoriesSection";
 import { SchemesGrid } from "@/components/schemes/SchemesGrid";
@@ -50,13 +50,13 @@ export function SchemesClient() {
     <div className="min-h-screen flex flex-col bg-[#FAFAFA]">
       <main className="flex-1">
         {/* 1. Hero Section */}
-        <HeroSection
+        <SchemesHeroSection
           onFindScheme={handleFindSchemeClick}
           onOpenConsultation={() => setIsConsultationOpen(true)}
         />
 
-        {/* 2. Trustbar */}
-        <Trustbar />
+        {/* 2. Trustbar (hidden — already covered in SchemesHeroSection) */}
+        {/* <Trustbar /> */}
 
         {/* 3. Interactive 3-Step Scheme Finder */}
         <SchemeFinder onFilterChange={handleFinderFilter} />

@@ -66,7 +66,7 @@ export const PRIMARY_NAV: { label: string; href: string; children?: NavLink[] }[
     children: [
       { label: "MSME Support", href: "/services/msme-benefits" },
       { label: "Non-refundable Grant support", href: "/services/finance-funding" },
-      { label: "Digital Marketing", href: "/services/branding" },
+      { label: "Digital Marketing", href: "/services/digital-marketing" },
       { label: "Company Registration", href: "/services/registration" },
       { label: "Business Certification", href: "/services/certifications" },
       { label: "IPO", href: "/services/ipo" },
@@ -112,10 +112,9 @@ export const PRIMARY_NAV: { label: string; href: string; children?: NavLink[] }[
   //   label: "Growthora Insights",
   //   href: "/growthora-insights",
   // },
-  {label:"Business Suchna", href:"/business-suchna"},
   {label:"Success Stories", href:"/success-stories"},
   // { label: "Blog", href: "/blog" },
-  // { label: "About", href: "/about" },   
+  { label: "About", href: "/about" },
   { label: "Contact Us", href: "/contact" },
 ];
 
