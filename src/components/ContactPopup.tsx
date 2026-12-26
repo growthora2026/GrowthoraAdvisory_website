@@ -5,7 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { SITE } from "@/lib/site";
 import { isRestrictedBlogPath } from "@/lib/restrictedBlogSlugs";
-import ContectpopupLeftImage from "./ContectpopupLeftImage";
+import GrowthoraPopupBanner from "./popup/GrowthoraPopupBanner";
 
 const SEEN_KEY = "growthora-intro-seen";
 const INITIAL_DELAY_MS = 12000; // 12 seconds default delay on every page
@@ -420,18 +420,10 @@ export function ContactPopup() {
         }}
       >
         {/* ══════════════════════════════════════════════════════════
-            LEFT COLUMN: Branded Graphic Panel Image (Desktop)
+            LEFT COLUMN: Interactive India Growth Journey Panel (Desktop)
         ══════════════════════════════════════════════════════════ */}
-        <div className="hidden md:block md:w-[340px] lg:w-[450px] h-full shrink-0 relative overflow-hidden bg-[#0A1026] border-r border-purple-100 select-none">
-          {/* <Image
-            src="/popup4.jpeg"
-            alt="Growthora - India's Growth Partner for Businesses"
-            fill
-            sizes="(max-width: 1024px) 340px, 390px"
-            priority
-            className="object-[100%_100%] object-top"
-          /> */}
-          <ContectpopupLeftImage/>
+        <div className="hidden md:block md:w-[340px] lg:w-[450px] h-full shrink-0 relative overflow-hidden bg-[#FFFAF3] border-r border-orange-100 select-none">
+          <GrowthoraPopupBanner variant="embedded" isActive={isVisible} onClose={closePopup} />
         </div>
 
         {/* ══════════════════════════════════════════════════════════

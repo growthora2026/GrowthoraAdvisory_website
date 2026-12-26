@@ -1,0 +1,1360 @@
+/* ==========================================================================
+   GROWTHORA — INDIA GROWTH JOURNEY INTERACTIVE POPUP CSS
+   Theme Palette:
+   - Primary Orange:   #FF6B00
+   - Golden Orange:    #FF9500
+   - Light Gold:       #FFD28A
+   - Map Surface:      #FFE2C6
+   - Cream Background: #FFFAF3
+   - Dark Navy:        #101B35
+   - White:            #FFFFFF
+   ========================================================================== */
+
+.gpm-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: clamp(10px, 2vw, 18px) clamp(8px, 2vw, 12px);
+  box-sizing: border-box;
+  background: linear-gradient(145deg, #FFFAF3 0%, #FFF3E4 100%);
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.gpm-card {
+  isolation: isolate;
+  position: relative;
+  width: 449.2px;
+  max-width: 100%;
+  height: 528.4px;
+  max-height: min(528.4px, 92dvh);
+  min-height: 0;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFAF3 42%, #FFF0DF 100%);
+  border: 1px solid rgba(255, 107, 0, 0.22);
+  box-shadow:
+    0 18px 42px rgba(16, 27, 53, 0.11),
+    0 4px 14px rgba(255, 107, 0, 0.09);
+  color: #101B35;
+  font-family: var(--font-plus-jakarta), 'DM Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* When embedded inside ContactPopup left column */
+.gpm-card.is-embedded {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  border-radius: 0;
+  border: 0;
+  box-shadow: none;
+  padding: 12px 13px;
+}
+
+/* Screen-reader / keyboard-focus-only accessible animation toggle (zero visual space) */
+.gpm-sr-pause {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.gpm-sr-pause:focus-visible {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 3px 10px;
+  clip: auto;
+  z-index: 20;
+  border-radius: 999px;
+  background: #101B35;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Soft Warm Ambient Wave & Architectural Skyline Silhouette */
+.gpm-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.gpm-backdrop-glow {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  left: 50%;
+  top: 56%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(255, 149, 0, 0.14) 0%, rgba(255, 240, 223, 0) 70%);
+}
+
+.gpm-backdrop-skyline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 112px;
+  display: block;
+}
+
+.gpm-skyline-silhouette {
+  transition: fill 0.6s ease, transform 0.6s ease;
+}
+
+.gpm-backdrop-skyline.is-skyline-revealed .gpm-skyline-silhouette {
+  animation: gpmSkylineRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes gpmSkylineRise {
+  from {
+    opacity: 0.45;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Main 5-row Card Grid (Desktop / Tablet) */
+.gpm-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: 34px 92px 38px minmax(0, 1fr) 47px;
+  gap: 4px;
+}
+
+.gpm-header {
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.gpm-header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+}
+
+.gpm-logo {
+  display: block;
+  width: auto;
+  max-width: 50%;
+  height: 38px;
+  object-fit: contain;
+  object-position: left center;
+  background: transparent;
+  mix-blend-mode: multiply;
+  transform: scale(1.16);
+  transform-origin: left center;
+}
+
+.gpm-hindi {
+  color: #101B35;
+  font-size: clamp(10.5px, 1.4vw, 12px);
+  font-weight: 800;
+  text-decoration: none;
+  text-align: right;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.gpm-hindi:hover {
+  color: #FF6B00;
+}
+
+.gpm-mobile-modal-close {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(16, 27, 53, 0.12);
+  background: #FFFFFF;
+  color: #101B35;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(16, 27, 53, 0.08);
+}
+
+.gpm-mobile-modal-close:hover {
+  background: #FF6B00;
+  color: #FFFFFF;
+  border-color: #FF6B00;
+}
+
+/* Headlines & Supporting Text */
+.gpm-title {
+  grid-row: 2;
+  min-width: 0;
+}
+
+.gpm-headline {
+  display: grid;
+  grid-template-columns: minmax(0, 44fr) minmax(0, 56fr);
+  align-items: start;
+  gap: 6px;
+  width: 100%;
+  margin: 0;
+  font-family: var(--font-plus-jakarta), 'DM Sans', system-ui, -apple-system, sans-serif;
+  font-size: clamp(16px, 2vw, 20.5px);
+  letter-spacing: -0.45px;
+  line-height: 1.03;
+  font-weight: 900;
+  text-wrap: initial;
+  color: #101B35;
+}
+
+.gpm-headline-left,
+.gpm-headline-right {
+  display: block;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.gpm-headline-right {
+  text-align: right;
+}
+
+.gpm-orange {
+  color: #FF6B00;
+}
+
+.gpm-supporting {
+  margin: 5px 0 0;
+  font-size: clamp(8.5px, 1vw, 9.5px);
+  font-weight: 600;
+  line-height: 1.26;
+  color: #334155;
+}
+
+.gpm-promise {
+  color: #FF6B00;
+  font-weight: 800;
+}
+
+/* Presence Pill Header & Interactive City Strip (explicit grid-row 3 on desktop) */
+.gpm-presence {
+  grid-row: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 0;
+  padding: 3px 8px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 107, 0, 0.16);
+  border-radius: 11px;
+  box-shadow: 0 2px 8px rgba(16, 27, 53, 0.04);
+}
+
+.gpm-presence strong {
+  font-size: clamp(8.5px, 1vw, 9.5px);
+  font-weight: 800;
+  letter-spacing: 0.45px;
+  color: #101B35;
+  text-align: center;
+}
+
+.gpm-names {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2px 6px;
+}
+
+.gpm-city-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: clamp(8px, 1vw, 8.8px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #101B35;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.gpm-city-chip:hover,
+.gpm-city-chip.is-active {
+  color: #FF6B00;
+}
+
+.gpm-city-chip.is-active {
+  font-weight: 800;
+}
+
+.gpm-city-chip + .gpm-city-chip::before {
+  content: '•';
+  color: #FF9500;
+  margin-right: 3px;
+}
+
+/* Collapsible Map Toggle (Hidden on Desktop/Tablet, shown inside mobile embedded modal) */
+.gpm-mobile-map-toggle {
+  display: none;
+}
+
+/* Interactive India SVG Map Stage (explicit grid-row 4 on desktop) */
+.gpm-map-stage {
+  grid-row: 4;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.gpm-map-canvas-wrap {
+  width: 100%;
+  height: 100%;
+}
+
+.gpm-svg-map-shell {
+  width: 100%;
+  height: 100%;
+  animation: gpmMapReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.gpm-svg-map-shell.is-floating {
+  animation:
+    gpmMapReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) both,
+    gpmMapFloat 4.8s ease-in-out 0.9s infinite;
+}
+
+@keyframes gpmMapReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.93) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes gpmMapFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.gpm-map-ground-shadow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gpmGroundShadowPulse 4.8s ease-in-out infinite;
+}
+
+@keyframes gpmGroundShadowPulse {
+  0%, 100% {
+    opacity: 0.9;
+    transform: scaleX(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scaleX(0.92);
+  }
+}
+
+.gpm-dust-mote {
+  animation: gpmDustDrift 4.4s ease-in-out infinite;
+}
+
+@keyframes gpmDustDrift {
+  0%, 100% {
+    opacity: 0.15;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 0.72;
+    transform: translateY(-7px);
+  }
+}
+
+.gpm-india-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.gpm-state-path {
+  transition: fill 0.35s ease, stroke-width 0.35s ease;
+}
+
+/* Interactive City Markers & Pulses */
+.gpm-city-marker {
+  cursor: pointer;
+  outline: none;
+}
+
+.gpm-city-marker:focus-visible .gpm-marker-core {
+  stroke: #101B35;
+  stroke-width: 2.5;
+}
+
+.gpm-marker-label {
+  pointer-events: none;
+  paint-order: stroke;
+  stroke: #FFFFFF;
+  stroke-width: 3.1px;
+  stroke-linejoin: round;
+  transition: fill 0.25s ease, font-size 0.25s ease;
+}
+
+.gpm-marker-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gpmMarkerPulse 2s ease-out infinite;
+}
+
+@keyframes gpmMarkerPulse {
+  0% {
+    opacity: 0.55;
+    transform: scale(0.55);
+  }
+  80%, 100% {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+}
+
+/* Push-Pin Touch Ripples & Visibility */
+.gpm-pushpin-layer {
+  transition: opacity 0.28s ease;
+}
+
+.gpm-pushpin-layer.is-hidden {
+  opacity: 0;
+}
+
+.gpm-pushpin-layer.is-visible {
+  opacity: 1;
+}
+
+.gpm-impact-ripple {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gpmImpactRipple 1.15s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.gpm-impact-ripple-2 {
+  animation-delay: 0.38s;
+}
+
+@keyframes gpmImpactRipple {
+  0% {
+    opacity: 0.78;
+    transform: scale(0.4);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.8);
+  }
+}
+
+/* Step 2 Radar Waves & Hub Orbit Sparks + Step 3/4 Fading Energy Trails */
+.gpm-radar-wave {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gpmRadarExpand 1.45s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.gpm-radar-wave-2 {
+  animation-delay: 0.42s;
+}
+
+.gpm-radar-wave-3 {
+  animation-delay: 0.84s;
+}
+
+@keyframes gpmRadarExpand {
+  0% {
+    opacity: 0.85;
+    transform: scale(0.75);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(3.4);
+  }
+}
+
+.gpm-hub-spark {
+  animation: gpmSparkBlink 1.3s ease-in-out infinite;
+}
+
+@keyframes gpmSparkBlink {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.75);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.25);
+  }
+}
+
+.gpm-energy-pulse-trail {
+  stroke-dasharray: 0.55 1;
+  stroke-dashoffset: 0.55;
+  animation: gpmEnergyShoot 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes gpmEnergyShoot {
+  0% {
+    opacity: 0.25;
+    stroke-dashoffset: 0.55;
+  }
+  55% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0.12;
+    stroke-dashoffset: -0.95;
+  }
+}
+
+.gpm-energy-wave-path {
+  opacity: 0.18;
+  animation: gpmEnergyGlowPulse 1.85s ease-in-out infinite;
+}
+
+@keyframes gpmEnergyGlowPulse {
+  0%, 100% {
+    opacity: 0.14;
+  }
+  45% {
+    opacity: 0.72;
+  }
+}
+
+/* ==========================================================================
+   STEP 5 — SIX-CITY LANDMARK SHOWCASE GRID (3x2 Desktop, Responsive Mobile)
+   ========================================================================== */
+.gpm-showcase-grid {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  align-content: center;
+  gap: 20px 8px;
+  padding: 6px 4px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-items: center;
+  animation: gpmShowcaseIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes gpmShowcaseIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.gpm-showcase-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  animation: gpmShowcaseCardPop 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: transform 0.2s ease;
+}
+
+.gpm-showcase-item:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes gpmShowcaseCardPop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.gpm-showcase-pedestal-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 118px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.gpm-showcase-platform {
+  position: absolute;
+  bottom: -4px;
+  width: 88%;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, #FFF5E6 15%, #FFD28A 68%, #FF9500 100%);
+  border: 1px solid rgba(255, 107, 0, 0.38);
+  box-shadow:
+    0 5px 12px rgba(16, 27, 53, 0.16),
+    0 2px 6px rgba(255, 107, 0, 0.18);
+  z-index: 0;
+}
+
+.gpm-showcase-photo-frame {
+  position: relative;
+  z-index: 1;
+  width: 92%;
+  height: 76px;
+  border-radius: 11px;
+  overflow: hidden;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 6px 14px rgba(16, 27, 53, 0.14);
+  background: #FFF0DF;
+}
+
+.gpm-showcase-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gpm-showcase-pill {
+  position: relative;
+  z-index: 2;
+  margin-top: -8px;
+  padding: 2.5px 10px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: #101B35;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: -0.1px;
+  border: 1px solid rgba(255, 107, 0, 0.2);
+  box-shadow: 0 3px 8px rgba(16, 27, 53, 0.14);
+  white-space: nowrap;
+}
+
+/* Final Overview Illuminated Network Stage, Hub & Teardrop Markers */
+.gpm-network-stage {
+  transition: opacity 0.35s ease;
+}
+
+.gpm-network-stage.is-fading-out,
+.gpm-network-marker.is-fading-out {
+  opacity: 0 !important;
+  transition: opacity 0.35s ease !important;
+}
+
+.gpm-central-hub {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gpmHubAppear 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes gpmHubAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.gpm-hub-aura {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gpmHubPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes gpmHubPulse {
+  0%, 100% {
+    opacity: 0.78;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+.gpm-network-marker {
+  animation: gpmPinAppear 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes gpmPinAppear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.gpm-network-ripple {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gpmNetworkRipple 2.2s ease-out infinite;
+}
+
+@keyframes gpmNetworkRipple {
+  0% {
+    opacity: 0.78;
+    transform: scale(0.5);
+  }
+  80%, 100% {
+    opacity: 0;
+    transform: scale(1.85);
+  }
+}
+
+/* Floating Glassmorphism City Landmark Card (Desktop / Tablet) */
+.gpm-city-card {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 8;
+  width: 196px;
+  max-width: 53%;
+  border-radius: 13px;
+  overflow: hidden;
+  background: rgba(255, 250, 243, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 107, 0, 0.3);
+  box-shadow:
+    0 14px 28px rgba(16, 27, 53, 0.16),
+    0 4px 10px rgba(255, 107, 0, 0.12);
+  animation: gpmCardIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.gpm-city-card.is-closing {
+  animation: gpmCardOut 0.28s ease forwards;
+}
+
+@keyframes gpmCardIn {
+  from {
+    opacity: 0;
+    transform: translate3d(14px, -48%, 0) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, -50%, 0) scale(1);
+  }
+}
+
+@keyframes gpmCardOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, -50%, 0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(10px, -48%, 0) scale(0.96);
+  }
+}
+
+.gpm-city-card-media {
+  position: relative;
+  height: 76px;
+  width: 100%;
+  overflow: hidden;
+  background: #FFF0DF;
+}
+
+.gpm-city-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gpm-city-card-media-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(16, 27, 53, 0.64) 0%,
+    rgba(16, 27, 53, 0.1) 55%,
+    transparent 100%
+  );
+}
+
+.gpm-city-card-landmark-tag {
+  position: absolute;
+  left: 6px;
+  bottom: 5px;
+  font-size: 7.8px;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: 0.2px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  max-width: calc(100% - 14px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gpm-city-card-close {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid rgba(16, 27, 53, 0.14);
+  background: rgba(255, 255, 255, 0.94);
+  color: #101B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(16, 27, 53, 0.14);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.gpm-city-card-close:hover {
+  background: #FF6B00;
+  color: #FFFFFF;
+  transform: scale(1.06);
+}
+
+.gpm-city-card-body {
+  padding: 8px 9px 9px;
+}
+
+.gpm-city-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.gpm-city-card-pin-badge {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #FFF0DF;
+  color: #FF6B00;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.gpm-city-card-titles h3 {
+  margin: 0;
+  font-family: var(--font-plus-jakarta), 'DM Sans', system-ui, -apple-system, sans-serif;
+  font-size: 11.5px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #101B35;
+}
+
+.gpm-city-card-org {
+  display: block;
+  font-size: 8.6px;
+  font-weight: 700;
+  color: #FF6B00;
+  margin-top: 1px;
+}
+
+.gpm-city-card-services {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5px;
+}
+
+.gpm-city-card-services li {
+  display: flex;
+  align-items: flex-start;
+  gap: 4.5px;
+  font-size: 8.3px;
+  font-weight: 600;
+  line-height: 1.22;
+  color: #1E293B;
+}
+
+.gpm-service-check {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: rgba(255, 107, 0, 0.13);
+  color: #FF6B00;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.5px;
+}
+
+/* Bottom Nationwide Growth Badge */
+.gpm-bottom-badge {
+  grid-row: 5;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 4px 12px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #FFF0DF 0%, #FFE4C7 100%);
+  border: 1px solid rgba(255, 107, 0, 0.28);
+  box-shadow: 0 3px 10px rgba(255, 107, 0, 0.09);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gpm-bottom-badge.is-final {
+  background: linear-gradient(135deg, #FF6B00 0%, #FF9500 100%);
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 6px 16px rgba(255, 107, 0, 0.25);
+}
+
+.gpm-bottom-badge strong {
+  display: block;
+  font-size: clamp(10.5px, 1.3vw, 12px);
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  color: #101B35;
+}
+
+.gpm-bottom-badge small {
+  display: block;
+  margin-top: 2px;
+  font-size: clamp(7.8px, 1vw, 8.8px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #7C2D12;
+}
+
+.gpm-bottom-badge.is-final strong {
+  color: #FFFFFF;
+}
+
+.gpm-bottom-badge.is-final small {
+  color: #FFF7ED;
+}
+
+/* Subtle Golden Light Sweep across Bottom Final Brand Badge */
+.gpm-badge-sheen {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -45%;
+  width: 42%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 210, 138, 0.45) 45%,
+    rgba(255, 255, 255, 0.65) 52%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  animation: gpmBadgeSheen 2.4s ease-in-out 0.25s 1 forwards;
+  pointer-events: none;
+}
+
+@keyframes gpmBadgeSheen {
+  from {
+    left: -45%;
+  }
+  to {
+    left: 135%;
+  }
+}
+
+.gpm-progress-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.5px;
+  background: rgba(255, 107, 0, 0.14);
+}
+
+.gpm-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #FF6B00, #FF9500);
+  transition: width 0.4s ease;
+}
+
+.gpm-bottom-badge.is-final .gpm-progress-track {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.gpm-bottom-badge.is-final .gpm-progress-fill {
+  background: #FFFFFF;
+}
+
+/* ==========================================================================
+   TABLET ADJUSTMENTS (768px – 1023px)
+   ========================================================================== */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .gpm-card.is-embedded .gpm-inner {
+    grid-template-rows: 30px 84px 36px minmax(0, 1fr) 44px;
+    gap: 3px;
+  }
+
+  .gpm-card.is-embedded .gpm-headline {
+    font-size: clamp(13.5px, 1.8vw, 17px);
+  }
+
+  .gpm-card.is-embedded .gpm-city-card {
+    width: 176px;
+  }
+
+  .gpm-card.is-embedded .gpm-city-card-media {
+    height: 58px;
+  }
+}
+
+@media (max-width: 879px) {
+  .gpm-card.is-embedded .gpm-mobile-modal-close {
+    display: inline-flex;
+  }
+}
+
+/* ==========================================================================
+   DEDICATED MOBILE LAYOUT (Below 768px: 320px, 360px, 375px, 390px, 414px, 430px)
+   ========================================================================== */
+@media (max-width: 767px) {
+  .gpm-page {
+    padding: 12px 10px;
+    align-items: flex-start;
+  }
+
+  .gpm-card,
+  .gpm-card.is-embedded {
+    width: min(95vw, 460px);
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    padding: 11px 12px;
+    border-radius: 16px;
+  }
+
+  .gpm-card.is-embedded {
+    width: 100%;
+    border-radius: 0;
+    padding: 12px 14px 10px;
+    border-bottom: 1px solid rgba(255, 107, 0, 0.14);
+  }
+
+  .gpm-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    height: auto;
+  }
+
+  .gpm-header {
+    gap: 6px;
+  }
+
+  .gpm-logo {
+    height: 30px;
+    max-width: 44%;
+    transform: scale(1.1);
+  }
+
+  .gpm-hindi {
+    font-size: clamp(9.5px, 2.7vw, 11.5px);
+  }
+
+  .gpm-card.is-embedded .gpm-mobile-modal-close {
+    display: inline-flex;
+  }
+
+  .gpm-headline {
+    font-size: clamp(14.5px, 4.4vw, 19px);
+    gap: 4px;
+    letter-spacing: -0.3px;
+  }
+
+  .gpm-supporting {
+    margin-top: 3px;
+    font-size: clamp(9px, 2.6vw, 10.5px);
+    line-height: 1.25;
+  }
+
+  .gpm-card.is-embedded .gpm-mobile-map-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 7px 11px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 107, 0, 0.24);
+    background: rgba(255, 255, 255, 0.9);
+    color: #101B35;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .gpm-mobile-map-toggle-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .gpm-mobile-map-toggle-label svg {
+    color: #FF6B00;
+  }
+
+  .gpm-map-stage {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    overflow: visible;
+    border-radius: 12px;
+  }
+
+  .gpm-map-canvas-wrap {
+    width: 100%;
+    height: clamp(195px, 52vw, 255px);
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  .gpm-card.is-embedded .gpm-map-canvas-wrap {
+    height: clamp(165px, 44vw, 215px);
+  }
+
+  .gpm-showcase-grid {
+    gap: 10px 6px;
+    padding: 4px 2px;
+  }
+
+  .gpm-showcase-photo-frame {
+    height: 62px;
+  }
+
+  .gpm-city-card {
+    position: relative;
+    top: auto;
+    right: auto;
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(16, 27, 53, 0.1);
+    animation: gpmMobileCardIn 0.3s ease both;
+  }
+
+  .gpm-city-card.is-closing {
+    animation: gpmMobileCardOut 0.22s ease forwards;
+  }
+
+  @keyframes gpmMobileCardIn {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes gpmMobileCardOut {
+    from {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+  }
+
+  .gpm-city-card-media {
+    width: 96px;
+    min-width: 96px;
+    height: auto;
+    min-height: 82px;
+  }
+
+  .gpm-city-card-close {
+    top: 4px;
+    right: 4px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .gpm-city-card-body {
+    flex: 1;
+    min-width: 0;
+    padding: 7px 10px;
+  }
+
+  .gpm-city-card-heading {
+    margin-bottom: 4px;
+  }
+
+  .gpm-city-card-titles h3 {
+    font-size: 11.5px;
+  }
+
+  .gpm-city-card-org {
+    font-size: 8.5px;
+  }
+
+  .gpm-city-card-services {
+    gap: 2.5px;
+  }
+
+  .gpm-city-card-services li {
+    font-size: 8.5px;
+  }
+
+  .gpm-presence {
+    padding: 5px 8px;
+  }
+
+  .gpm-presence strong {
+    font-size: clamp(8.5px, 2.4vw, 9.5px);
+  }
+
+  .gpm-city-chip {
+    font-size: clamp(8.5px, 2.5vw, 9.8px);
+    padding: 2px 3px;
+  }
+
+  .gpm-bottom-badge {
+    min-height: 40px;
+    padding: 6px 10px;
+  }
+
+  .gpm-card.is-embedded .gpm-bottom-badge {
+    display: none;
+  }
+}
+
+/* Narrow phones <= 360px (iPhone SE 320px / 360px Android) */
+@media (max-width: 360px) {
+  .gpm-showcase-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+  }
+
+  .gpm-headline {
+    font-size: 13.5px;
+  }
+
+  .gpm-city-card-media {
+    width: 82px;
+    min-width: 82px;
+  }
+
+  .gpm-city-chip {
+    font-size: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gpm-svg-map-shell,
+  .gpm-svg-map-shell.is-floating,
+  .gpm-map-ground-shadow,
+  .gpm-dust-mote,
+  .gpm-radar-wave,
+  .gpm-hub-spark,
+  .gpm-energy-pulse-trail,
+  .gpm-energy-wave-path,
+  .gpm-showcase-grid,
+  .gpm-showcase-item,
+  .gpm-badge-sheen,
+  .gpm-skyline-silhouette,
+  .gpm-marker-pulse,
+  .gpm-impact-ripple,
+  .gpm-hub-aura,
+  .gpm-central-hub,
+  .gpm-network-marker,
+  .gpm-network-ripple,
+  .gpm-city-card {
+    animation: none !important;
+  }
+
+  .gpm-map-camera,
+  .gpm-state-path,
+  .gpm-progress-fill {
+    transition: none !important;
+  }
+}
