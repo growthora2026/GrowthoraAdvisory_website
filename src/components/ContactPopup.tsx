@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { SITE } from "@/lib/site";
 import { isRestrictedBlogPath } from "@/lib/restrictedBlogSlugs";
