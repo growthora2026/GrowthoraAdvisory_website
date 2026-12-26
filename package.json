@@ -24,6 +24,7 @@
     "next-sanity": "^13.4.0",
     "nodemailer": "^10.6.7",
     "postprocessing": "^6.39.5",
+    "qrcode": "^1.5.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-simple-maps": "^5.0.5",

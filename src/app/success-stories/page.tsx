@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import NewSuccessStoriesPage from "@/components/success-stories/NewSuccessStoriesPage";
+import SuccessStoriesRedesignPage from "@/components/success-stories-redesign/SuccessStoriesPage";
+// import NewSuccessStoriesPage from "@/components/success-stories/NewSuccessStoriesPage";
 import { SuccessStoriesHero } from "@/components/success-stories/SuccessStoriesHero";
 import { ClientVideoCarouselSection } from "@/components/success-stories/ClientVideoCarouselSection";
 import { FeaturedStorySection } from "@/components/success-stories/FeaturedStorySection";
@@ -162,8 +163,10 @@ export default function SuccessStoriesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* New Success Stories UI imported from Growthora */}
-      <NewSuccessStoriesPage />
+      {/* Success Stories UI ported from Growthora-Redesign */}
+      <SuccessStoriesRedesignPage />
+
+      {/* Previous Success Stories UI kept for rollback: <NewSuccessStoriesPage /> */}
 
       {/* Legacy sections kept hidden for future reference / rollback */}
       {SHOW_LEGACY_SECTIONS && (
