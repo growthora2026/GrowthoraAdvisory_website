@@ -102,14 +102,13 @@ export function SiteFooter() {
     track.scrollBy({ left: dir * step, behavior: "smooth" });
   };
 
-  // Autoplay the office carousel on desktop; pause while hovered or focused
+  // Autoplay the office carousel across all viewports; pause while hovered or focused
   const [officesPaused, setOfficesPaused] = useState(false);
   useEffect(() => {
     if (officesPaused) return;
-    const desktop = window.matchMedia("(min-width: 1024px)");
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const timer = setInterval(() => {
-      if (desktop.matches && !reduceMotion.matches && !document.hidden) scrollOffices(1);
+      if (!reduceMotion.matches && !document.hidden) scrollOffices(1);
     }, 3000);
     return () => clearInterval(timer);
   }, [officesPaused]);
