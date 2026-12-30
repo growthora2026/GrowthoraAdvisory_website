@@ -12051,49 +12051,7 @@
   margin-top: 2px
 }
 
-.offices-section {
-  background: 0 0;
-  border-radius: 12px;
-  flex-direction: column;
-  display: flex
-}
-
-.offices-header-row {
-  margin-bottom: 10px;
-  margin-left: 5px
-}
-
-.offices-header-row h4 {
-  color: #1a153a;
-  font-size: 17px;
-  font-weight: 800
-}
-
-.offices-grid {
-  flex: 1;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 12px;
-  display: grid
-}
-
-.office-card {
-  height: 100%;
-  color: inherit;
-  background: #fff;
-  border-radius: 12px;
-  flex-direction: column;
-  padding: 8px;
-  text-decoration: none;
-  transition: transform .3s, box-shadow .3s;
-  display: flex;
-  box-shadow: 0 4px 15px #0000000a
-}
-
-.office-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 15px #00000014
-}
+/* Footer office carousel styles are managed by src/styles/footer.css */
 
 .office-image {
   border-radius: 8px;
@@ -12286,10 +12244,6 @@
     flex: auto
   }
 
-  .offices-grid {
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr))
-  }
-
   .hindi-bottom-tagline {
     font-size: clamp(22px, 5vw, 34px)
   }
@@ -12395,10 +12349,6 @@
   .map-pin-icon {
     width: 13px;
     height: 17px
-  }
-
-  .offices-grid {
-    grid-template-columns: 1fr
   }
 
   .footer-middle-section {
