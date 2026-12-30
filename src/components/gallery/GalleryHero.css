@@ -1,0 +1,66 @@
+.gal-wheel {
+  position: absolute;
+  left: 50%;
+  top: 520px;
+  width: 0;
+  height: 0;
+  --arc-r: 330px;
+  animation: gal-spin 55s linear infinite;
+  will-change: transform;
+}
+
+@media (min-width: 640px) {
+  .gal-wheel {
+    top: 590px;
+    --arc-r: 440px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .gal-wheel {
+    top: 660px;
+    --arc-r: 555px;
+  }
+}
+
+.gal-wheel-card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%) rotate(var(--deg)) translateY(calc(-1 * var(--arc-r)));
+}
+
+@keyframes gal-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gal-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gal-stagger {
+  opacity: 0;
+  animation: gal-fade-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gal-wheel {
+    animation: none;
+  }
+  .gal-stagger {
+    opacity: 1;
+    animation: none;
+  }
+}

@@ -23,6 +23,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE.url}/growthora-insights`, lastModified: now, changeFrequency: "daily", priority: 0.8 },
     { url: `${SITE.url}/blog`, lastModified: now, changeFrequency: "daily", priority: 0.8 },
     { url: `${SITE.url}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE.url}/gallery`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE.url}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE.url}/book-a-consultation`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE.url}/case-studies`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
