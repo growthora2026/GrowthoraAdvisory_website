@@ -351,6 +351,9 @@ export function SiteFooter() {
                 <Link href="/success-stories">Success Stories</Link>
               </li>
               <li>
+                <Link href="/gallery">Gallery</Link>
+              </li>
+              <li>
                 <Link href="/growthora-insights">Growthora Insights</Link>
               </li>
               <li>
