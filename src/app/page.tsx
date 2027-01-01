@@ -8,6 +8,7 @@ import { ProcessSteps } from "@/components/home2/ProcessSteps";
 import { CTABanner } from "@/components/home2/CTABanner";
 import { CompanyIntro } from "@/components/home2/CompanyIntro";
 import { HomeRecognition } from "@/components/home2/HomeRecognition";
+import { NationalAwardSection } from "@/components/home4/NationalAwardSection";
 import { TopSchemes } from "@/components/home2/TopSchemes";
 import { FinalCTA } from "@/components/home2/FinalCTA";
 import { getSanityBlogs, getSanitySchemes } from "@/lib/sanity";
@@ -202,6 +203,7 @@ export default async function HomePage() {
       <CompanyIntro />
       <ServicesGrid />
       <HomeRecognition />
+      <NationalAwardSection />
       <TopSchemes schemes={schemes} />
       <EcosystemHubsSection />
       <ProcessSteps />
